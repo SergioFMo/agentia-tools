@@ -1,0 +1,332 @@
+'use client';
+import { createContext, useContext, useState, useEffect, ReactNode } from 'react';
+
+export type Locale = 'es' | 'en';
+
+const STORAGE_KEY = 'agentia-lang';
+
+const translations = {
+  es: {
+    nav: {
+      tools: 'Herramientas',
+      recommender: 'Recomendador',
+      comparisons: 'Comparativas',
+      pricing: 'Precios',
+    },
+    cta: {
+      tryRecommender: 'Probar Recomendador',
+      viewPricing: 'Ver Precios',
+    },
+    home: {
+      heroTitle: 'Encuentra la herramienta de IA perfecta para tu negocio',
+      heroSubtitle: 'Nuestro recomendador inteligente analiza miles de herramientas para sugerirte las más adecuadas según tus necesidades específicas.',
+      recommenderActive: 'El Recomendador Inteligente está activo',
+      tryRecommender: 'Probar el Recomendador',
+      exploreDirectory: 'Explorar Directorio',
+      exploreByCategory: 'Explora por categoría',
+      tools: 'herramientas',
+      featuredTools: 'Herramientas Destacadas',
+      mostValued: 'Las más valoradas por nuestra comunidad',
+      verTodas: 'Ver todas',
+      howItWorks: 'Cómo funciona',
+      describeNeed: '1. Describe tu necesidad',
+      describeNeedDesc: 'Usa el Wizard guiado o habla en lenguaje natural sobre qué necesitas resolver.',
+      aiAnalyzes: '2. IA analiza opciones',
+      aiAnalyzesDesc: 'Nuestro algoritmo evalúa cientos de herramientas considerando precios, features y opiniones.',
+      getRecommendations: '3. Recibe recomendaciones',
+      getRecommendationsDesc: 'Obtén un stack personalizado con comparativas, costes y enlaces de afiliado.',
+      readyToFind: '¿Listo para encontrar tu herramienta ideal?',
+      joinProfessionals: 'Únete a miles de profesionales que ya usan nuestro recomendador para ahorrar tiempo y dinero.',
+      startNow: 'Comenzar ahora — Es gratis',
+      intelligentRecommender: 'Recomendador Inteligente',
+    },
+    homeCategories: {
+      agents: 'Agentes IA',
+      marketing: 'Marketing',
+      support: 'Soporte',
+      productivity: 'Productividad',
+      analytics: 'Análisis',
+      code: 'Código',
+      content: 'Contenido',
+      design: 'Diseño',
+      video: 'Video',
+      audio: 'Audio',
+      writing: 'Escritura',
+      research: 'Investigación',
+      sales: 'Ventas',
+      hr: 'RRHH',
+      finance: 'Finanzas',
+    },
+    categories: {
+      all: 'Todas',
+      agents: 'Agentes',
+      marketing: 'Marketing',
+      support: 'Soporte',
+      productivity: 'Productividad',
+      analytics: 'Análisis',
+      code: 'Código',
+      content: 'Contenido',
+      design: 'Diseño',
+      video: 'Video',
+      audio: 'Audio',
+      writing: 'Escritura',
+      research: 'Investigación',
+      sales: 'Ventas',
+      hr: 'RRHH',
+      finance: 'Finanzas',
+    },
+    toolsPage: {
+      directoryTitle: 'Directorio de Herramientas IA',
+      filters: 'Filtros',
+      allPrices: 'Todos los precios',
+      sortBy: 'Ordenar por',
+      popularity: 'Popularidad',
+      rating: 'Valoración',
+      newest: 'Más recientes',
+      name: 'Nombre',
+      searchPlaceholder: 'Buscar herramientas...',
+      noResults: 'No se encontraron herramientas',
+      clearFilters: 'Limpiar filtros',
+    },
+    pricing: {
+      title: 'Planes y Precios',
+      subtitle: 'Elige el plan que mejor se adapte a tus necesidades. Todos los planes incluyen acceso al directorio.',
+      monthly: 'Mensual',
+      yearly: 'Anual',
+      save: 'Ahorra',
+      perMonth: '/mes',
+      perYear: '/año',
+      features: 'Características',
+      recommendations: 'recomendaciones',
+      unlimited: 'Ilimitadas',
+      popular: 'Popular',
+      getStarted: 'Empezar',
+      faqTitle: 'Preguntas Frecuentes',
+    },
+    recommender: {
+      guidedWizard: 'Wizard guiado',
+      conversationalMode: 'Modo conversacional',
+      describeSituation: 'Describe tu situación',
+      naturalLanguageHint: 'Escribe en lenguaje natural qué necesitas resolver. Cuanto más detalles, mejores recomendaciones.',
+      analyzing: 'Analizando...',
+      getRecommendations: 'Obtener recomendaciones',
+      previous: 'Anterior',
+      next: 'Siguiente',
+      stepOf: 'Paso %d de %d',
+      exampleQueries: 'Ejemplos de consultas:',
+    },
+    footer: {
+      quickLinks: 'Enlaces rápidos',
+      legal: 'Legal',
+      contact: 'Contacto',
+      directory: 'El directorio inteligente de herramientas de IA para empresas y profesionales.',
+      privacy: 'Privacidad',
+      terms: 'Términos',
+      cookies: 'Cookies',
+      aboutUs: 'Sobre nosotros',
+      blog: 'Blog',
+    },
+    common: {
+      free: 'Gratis',
+      perMonth: '/mes',
+    },
+  },
+  en: {
+    nav: {
+      tools: 'Tools',
+      recommender: 'Recommender',
+      comparisons: 'Comparisons',
+      pricing: 'Pricing',
+    },
+    cta: {
+      tryRecommender: 'Try Recommender',
+      viewPricing: 'View Pricing',
+    },
+    home: {
+      heroTitle: 'Find the perfect AI tool for your business',
+      heroSubtitle: 'Our intelligent recommender analyzes thousands of tools to suggest the most suitable ones based on your specific needs.',
+      recommenderActive: 'The Intelligent Recommender is active',
+      tryRecommender: 'Try the Recommender',
+      exploreDirectory: 'Explore Directory',
+      exploreByCategory: 'Explore by category',
+      tools: 'tools',
+      featuredTools: 'Featured Tools',
+      mostValued: 'Most valued by our community',
+      verTodas: 'View all',
+      howItWorks: 'How it works',
+      describeNeed: '1. Describe your need',
+      describeNeedDesc: 'Use the guided Wizard or speak in natural language about what you need to solve.',
+      aiAnalyzes: '2. AI analyzes options',
+      aiAnalyzesDesc: 'Our algorithm evaluates hundreds of tools considering prices, features and reviews.',
+      getRecommendations: '3. Get recommendations',
+      getRecommendationsDesc: 'Get a personalized stack with comparisons, costs and affiliate links.',
+      readyToFind: 'Ready to find your ideal tool?',
+      joinProfessionals: 'Join thousands of professionals who already use our recommender to save time and money.',
+      startNow: "Start now — It's free",
+      intelligentRecommender: 'Intelligent Recommender',
+    },
+    homeCategories: {
+      agents: 'AI Agents',
+      marketing: 'Marketing',
+      support: 'Support',
+      productivity: 'Productivity',
+      analytics: 'Analytics',
+      code: 'Code',
+      content: 'Content',
+      design: 'Design',
+      video: 'Video',
+      audio: 'Audio',
+      writing: 'Writing',
+      research: 'Research',
+      sales: 'Sales',
+      hr: 'HR',
+      finance: 'Finance',
+    },
+    categories: {
+      all: 'All',
+      agents: 'Agents',
+      marketing: 'Marketing',
+      support: 'Support',
+      productivity: 'Productivity',
+      analytics: 'Analytics',
+      code: 'Code',
+      content: 'Content',
+      design: 'Design',
+      video: 'Video',
+      audio: 'Audio',
+      writing: 'Writing',
+      research: 'Research',
+      sales: 'Sales',
+      hr: 'HR',
+      finance: 'Finance',
+    },
+    toolsPage: {
+      directoryTitle: 'AI Tools Directory',
+      filters: 'Filters',
+      allPrices: 'All prices',
+      sortBy: 'Sort by',
+      popularity: 'Popularity',
+      rating: 'Rating',
+      newest: 'Newest',
+      name: 'Name',
+      searchPlaceholder: 'Search tools...',
+      noResults: 'No tools found',
+      clearFilters: 'Clear filters',
+    },
+    pricing: {
+      title: 'Plans & Pricing',
+      subtitle: 'Choose the plan that best fits your needs. All plans include directory access.',
+      monthly: 'Monthly',
+      yearly: 'Yearly',
+      save: 'Save',
+      perMonth: '/mo',
+      perYear: '/yr',
+      features: 'Features',
+      recommendations: 'recommendations',
+      unlimited: 'Unlimited',
+      popular: 'Popular',
+      getStarted: 'Get Started',
+      faqTitle: 'Frequently Asked Questions',
+    },
+    recommender: {
+      guidedWizard: 'Guided wizard',
+      conversationalMode: 'Conversational mode',
+      describeSituation: 'Describe your situation',
+      naturalLanguageHint: 'Write in natural language what you need to solve. The more details, the better recommendations.',
+      analyzing: 'Analyzing...',
+      getRecommendations: 'Get recommendations',
+      previous: 'Previous',
+      next: 'Next',
+      stepOf: 'Step %d of %d',
+      exampleQueries: 'Example queries:',
+    },
+    footer: {
+      quickLinks: 'Quick links',
+      legal: 'Legal',
+      contact: 'Contact',
+      directory: 'The intelligent directory of AI tools for businesses and professionals.',
+      privacy: 'Privacy',
+      terms: 'Terms',
+      cookies: 'Cookies',
+      aboutUs: 'About us',
+      blog: 'Blog',
+    },
+    common: {
+      free: 'Free',
+      perMonth: '/mo',
+    },
+  },
+} as const;
+
+type Translations = typeof translations.es | typeof translations.en;
+
+interface LanguageContextType {
+  locale: Locale;
+  setLocale: (locale: Locale) => void;
+  t: Translations;
+  isSpanish: boolean;
+  isEnglish: boolean;
+}
+
+const LanguageContext = createContext<LanguageContextType | null>(null);
+
+export function LanguageProvider({ children }: { children: ReactNode }) {
+  const [locale, setLocaleState] = useState<Locale>('es');
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved === 'en' || saved === 'es') {
+      setLocaleState(saved);
+    } else {
+      const browserLang = navigator.language.startsWith('en') ? 'en' : 'es';
+      setLocaleState(browserLang);
+    }
+  }, []);
+
+  const setLocale = (newLocale: Locale) => {
+    setLocaleState(newLocale);
+    localStorage.setItem(STORAGE_KEY, newLocale);
+    document.cookie = `${STORAGE_KEY}=${newLocale};path=/;max-age=31536000`;
+    window.dispatchEvent(new Event('langchange'));
+  };
+
+  // Always render with 'es' on server to prevent hydration mismatch
+  const safeLocale = mounted ? locale : 'es';
+  const t = translations[safeLocale];
+
+  return (
+    <LanguageContext.Provider value={{
+      locale: safeLocale,
+      setLocale,
+      t,
+      isSpanish: safeLocale === 'es',
+      isEnglish: safeLocale === 'en',
+    }}>
+      {children}
+    </LanguageContext.Provider>
+  );
+}
+
+export function useLanguage() {
+  const context = useContext(LanguageContext);
+  if (!context) {
+    return {
+      locale: 'es' as Locale,
+      lang: 'es' as Locale,
+      setLocale: () => {},
+      setLang: () => {},
+      t: translations.es,
+      isSpanish: true,
+      isEnglish: false,
+    };
+  }
+  return {
+    ...context,
+    lang: context.locale,
+    setLang: context.setLocale,
+  };
+}
+
+export { translations };
