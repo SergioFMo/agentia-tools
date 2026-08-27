@@ -1,0 +1,542 @@
+'use client';
+
+import { useState, useMemo, useEffect } from 'react';
+import { Card, CardContent } from '@/components/ui/card';
+import { Badge } from '@/components/ui/badge';
+import { Button } from '@/components/ui/button';
+import { Input } from '@/components/ui/input';
+import { X, Plus, ArrowRight, Sparkles, Star, Zap, Check, Minus, ExternalLink } from 'lucide-react';
+import { useLanguage } from '@/lib/i18n';
+import { CATEGORIES, getCategoryLabel, getCategoryIcon } from '@/lib/categories';
+import Link from 'next/link';
+import type { Tool, ToolCategory } from '@/lib/types';
+
+type Lite = { id: string; slug: string; name: string; logo_url?: string };
+
+const MIN_COMPARE = 2;
+const MAX_COMPARE = 5;
+
+export default function ComparativasClient() {
+  const { locale } = useLanguage();
+  const [availableTools, setAvailableTools] = useState<Lite[]>([]);
+  const [selectedIds, setSelectedIds] = useState<string[]>([]);
+  const [search, setSearch] = useState('');
+  const [showDropdown, setShowDropdown] = useState(false);
+  const [detailedTools, setDetailedTools] = useState<Record<string, Tool>>({});
+  const [loading, setLoading] = useState(false);
+  const [toolsLoaded, setToolsLoaded] = useState(false);
+
+  // Fetch inicial de tools desde Supabase (client-side)
+  useEffect(() => {
+    let cancelled = false;
+    (async () => {
+      try {
+        const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!;
+        const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!;
+        const res = await fetch(
+          `${supabaseUrl}/rest/v1/tools?select=id,slug,name,logo_url&order=name&limit=2000`,
+          { headers: { apikey: supabaseKey, Authorization: `Bearer ${supabaseKey}` } }
+        );
+        if (res.ok && !cancelled) {
+          const data: Lite[] = await res.json();
+          setAvailableTools(data);
+          setToolsLoaded(true);
+        }
+      } catch (e) {
+        console.error('Fetch tools error:', e);
+        setToolsLoaded(true);
+      }
+    })();
+    return () => { cancelled = true; };
+  }, []);
+
+  // Leer ?ids= de la URL al montar (compartir link) — solo cuando hay tools
+  useEffect(() => {
+    if (typeof window === 'undefined' || !toolsLoaded) return;
+    const params = new URLSearchParams(window.location.search);
+    const idsParam = params.get('ids');
+    if (idsParam) {
+      const slugs = idsParam.split(',').filter(Boolean).slice(0, MAX_COMPARE);
+      const ids: string[] = [];
+      for (const slug of slugs) {
+        const t = availableTools.find(x => x.slug === slug || x.id === slug);
+        if (t && !ids.includes(t.id)) ids.push(t.id);
+      }
+      if (ids.length >= MIN_COMPARE) setSelectedIds(ids);
+    }
+  }, [availableTools, toolsLoaded]);
+
+  // Cuando cambian los selectedIds, cargar detalle completo de cada tool
+  useEffect(() => {
+    if (selectedIds.length === 0) {
+      setDetailedTools({});
+      return;
+    }
+    const toFetch = selectedIds.filter(id => !detailedTools[id]);
+    if (toFetch.length === 0) return;
+    setLoading(true);
+    (async () => {
+      try {
+        const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!;
+        const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!;
+        const res = await fetch(
+          `${supabaseUrl}/rest/v1/tools?id=in.(${toFetch.join(',')})`,
+          { headers: { apikey: supabaseKey, Authorization: `Bearer ${supabaseKey}` } }
+        );
+        if (res.ok) {
+          const data: Tool[] = await res.json();
+          const map: Record<string, Tool> = { ...detailedTools };
+          for (const t of data) map[t.id] = t;
+          setDetailedTools(map);
+        }
+      } catch (e) {
+        console.error('Fetch detail error:', e);
+      } finally {
+        setLoading(false);
+      }
+    })();
+  }, [selectedIds]);
+
+  const filteredSuggestions = useMemo(() => {
+    if (!search.trim()) return availableTools.slice(0, 8);
+    const q = search.toLowerCase();
+    return availableTools
+      .filter(t => t.name.toLowerCase().includes(q) && !selectedIds.includes(t.id))
+      .slice(0, 8);
+  }, [search, availableTools, selectedIds]);
+
+  const selectedLite = useMemo(
+    () => selectedIds.map(id => availableTools.find(t => t.id === id)).filter(Boolean) as Lite[],
+    [selectedIds, availableTools]
+  );
+
+  const addTool = (id: string) => {
+    if (selectedIds.includes(id)) return;
+    if (selectedIds.length >= MAX_COMPARE) return;
+    setSelectedIds(prev => [...prev, id]);
+    setSearch('');
+    setShowDropdown(false);
+  };
+
+  const removeTool = (id: string) => {
+    setSelectedIds(prev => prev.filter(x => x !== id));
+  };
+
+  const swapUrl = useMemo(() => {
+    if (selectedIds.length < MIN_COMPARE) return '';
+    const slugs = selectedIds
+      .map(id => availableTools.find(t => t.id === id)?.slug)
+      .filter(Boolean);
+    const base = typeof window !== 'undefined' ? window.location.origin + '/comparativas' : '/comparativas';
+    return `${base}?ids=${slugs.join(',')}`;
+  }, [selectedIds, availableTools]);
+
+  const copyShareLink = () => {
+    if (typeof navigator !== 'undefined' && navigator.clipboard) {
+      navigator.clipboard.writeText(swapUrl);
+    }
+  };
+
+  const t = (es: string, en: string) => (locale === 'es' ? es : en);
+  const canCompare = selectedIds.length >= MIN_COMPARE;
+
+  return (
+    <div className="min-h-screen bg-background">
+      <div className="bg-dark text-white py-12">
+        <div className="container mx-auto px-4">
+          <h1 className="text-3xl md:text-4xl font-bold mb-2">
+            {t('Comparar herramientas', 'Compare tools')}
+          </h1>
+          <p className="text-gray-300">
+            {t(
+              `Selecciona entre ${MIN_COMPARE} y ${MAX_COMPARE} herramientas de IA y compáralas lado a lado`,
+              `Select between ${MIN_COMPARE} and ${MAX_COMPARE} AI tools and compare them side by side`
+            )}
+          </p>
+        </div>
+      </div>
+
+      <div className="container mx-auto px-4 py-8">
+        {/* Selector */}
+        <Card className="mb-8">
+          <CardContent className="p-6">
+            <h2 className="font-semibold mb-4">{t('Herramientas a comparar', 'Tools to compare')}</h2>
+
+            {/* Chips de seleccionadas */}
+            <div className="flex flex-wrap gap-2 mb-4">
+              {selectedLite.map(t => (
+                <div
+                  key={t.id}
+                  className="flex items-center gap-2 bg-primary/10 border border-primary/30 rounded-full px-3 py-1.5"
+                >
+                  {t.logo_url ? (
+                    <img src={t.logo_url} alt="" className="h-5 w-5 rounded object-contain bg-white" />
+                  ) : (
+                    <div className="h-5 w-5 rounded bg-primary/20 flex items-center justify-center text-xs font-bold text-primary">
+                      {t.name.charAt(0)}
+                    </div>
+                  )}
+                  <span className="text-sm font-medium">{t.name}</span>
+                  <button
+                    onClick={() => removeTool(t.id)}
+                    className="ml-1 text-muted-foreground hover:text-destructive"
+                    aria-label="Remove"
+                  >
+                    <X className="h-3.5 w-3.5" />
+                  </button>
+                </div>
+              ))}
+              {selectedIds.length < MAX_COMPARE && (
+                <div className="relative flex-1 min-w-[200px]">
+                  <div className="flex items-center gap-2 border border-dashed border-input rounded-full px-3 py-1.5">
+                    <Plus className="h-4 w-4 text-muted-foreground" />
+                    <Input
+                      value={search}
+                      onChange={(e) => { setSearch(e.target.value); setShowDropdown(true); }}
+                      onFocus={() => setShowDropdown(true)}
+                      placeholder={t('Añadir herramienta...', 'Add tool...')}
+                      className="border-0 bg-transparent h-7 p-0 focus-visible:ring-0"
+                    />
+                  </div>
+                  {showDropdown && filteredSuggestions.length > 0 && (
+                    <div className="absolute z-50 mt-1 w-full bg-popover border rounded-md shadow-lg max-h-80 overflow-auto">
+                      {filteredSuggestions.map(s => (
+                        <button
+                          key={s.id}
+                          onClick={() => addTool(s.id)}
+                          className="w-full flex items-center gap-2 px-3 py-2 hover:bg-muted text-left"
+                        >
+                          {s.logo_url ? (
+                            <img src={s.logo_url} alt="" className="h-6 w-6 rounded object-contain bg-white" />
+                          ) : (
+                            <div className="h-6 w-6 rounded bg-primary/10 flex items-center justify-center text-xs font-bold">
+                              {s.name.charAt(0)}
+                            </div>
+                          )}
+                          <span className="text-sm">{s.name}</span>
+                        </button>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              )}
+            </div>
+
+            {/* Acciones */}
+            <div className="flex flex-wrap gap-3 items-center justify-between">
+              <div className="text-sm text-muted-foreground">
+                {selectedIds.length === 0 && t(`Selecciona al menos ${MIN_COMPARE} herramientas`, `Select at least ${MIN_COMPARE} tools`)}
+                {selectedIds.length === 1 && t(`Necesitas ${MIN_COMPARE - 1} más`, `${MIN_COMPARE - 1} more needed`)}
+                {selectedIds.length >= MIN_COMPARE && t(`✓ ${selectedIds.length} herramientas listas`, `✓ ${selectedIds.length} tools ready`)}
+              </div>
+              <div className="flex gap-2">
+                {canCompare && (
+                  <Button variant="outline" size="sm" onClick={copyShareLink}>
+                    <ExternalLink className="h-4 w-4 mr-1" />
+                    {t('Copiar enlace', 'Copy link')}
+                  </Button>
+                )}
+                <Button
+                  variant="outline"
+                  size="sm"
+                  onClick={() => setSelectedIds([])}
+                  disabled={selectedIds.length === 0}
+                >
+                  {t('Limpiar', 'Clear')}
+                </Button>
+              </div>
+            </div>
+          </CardContent>
+        </Card>
+
+        {/* Sugerencias rápidas cuando no hay selección */}
+        {selectedIds.length === 0 && (
+          <Card className="mb-8 border-dashed">
+            <CardContent className="p-6">
+              <div className="flex items-center gap-2 mb-4">
+                <Sparkles className="h-5 w-5 text-accent" />
+                <h3 className="font-semibold">{t('Comparativas populares', 'Popular comparisons')}</h3>
+              </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                {popularComparisons.map((comp, i) => (
+                  <button
+                    key={i}
+                    onClick={() => {
+                      const ids: string[] = [];
+                      for (const slug of comp.slugs) {
+                        const t = availableTools.find(x => x.slug === slug);
+                        if (t && !ids.includes(t.id)) ids.push(t.id);
+                        if (ids.length >= MAX_COMPARE) break;
+                      }
+                      if (ids.length >= MIN_COMPARE) setSelectedIds(ids);
+                    }}
+                    className="text-left p-4 rounded-lg border hover:border-accent hover:bg-muted/30 transition-colors"
+                  >
+                    <div className="font-medium">{t(comp.titleEs, comp.titleEn)}</div>
+                    <div className="text-sm text-muted-foreground mt-1">
+                      {comp.slugs.length} {t('herramientas', 'tools')}
+                    </div>
+                  </button>
+                ))}
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {/* Tabla comparativa */}
+        {canCompare && (
+          <ComparisonTable tools={selectedIds.map(id => detailedTools[id]).filter(Boolean) as Tool[]} loading={loading} />
+        )}
+
+        {/* CTA al recomendador si no hay selección */}
+        {selectedIds.length === 0 && (
+          <div className="text-center mt-8 text-muted-foreground">
+            <p className="mb-3">{t('¿No sabes cuáles comparar? Prueba el', "Don't know which to compare? Try the")}</p>
+            <Link
+              href="/recomendador"
+              className="inline-flex items-center text-accent hover:underline"
+            >
+              {t('Recomendador inteligente', 'Intelligent Recommender')}
+              <ArrowRight className="ml-1 h-4 w-4" />
+            </Link>
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
+
+function ComparisonTable({ tools, loading }: { tools: Tool[]; loading: boolean }) {
+  const { locale } = useLanguage();
+  const tn = (es: string, en: string) => (locale === 'es' ? es : en);
+
+  // Helper para campos localizados
+  const loc = (t: Tool, base: string, suffix: '_es' | '_en'): string => {
+    const k1 = `${base}${suffix}` as keyof Tool;
+    const k2 = base as keyof Tool;
+    const v1 = t[k1];
+    const v2 = t[k2];
+    if (typeof v1 === 'string' && v1) return v1;
+    if (typeof v2 === 'string' && v2) return v2;
+    return '';
+  };
+
+  const locArr = (t: Tool, base: string, suffix: '_es' | '_en'): string[] => {
+    const k1 = `${base}${suffix}` as keyof Tool;
+    const k2 = base as keyof Tool;
+    const v1 = t[k1];
+    const v2 = t[k2];
+    if (Array.isArray(v1) && v1.length) return v1;
+    if (Array.isArray(v2) && v2.length) return v2;
+    return [];
+  };
+
+  const getPricingLabel = (t: Tool) => {
+    if (t.pricing_type === 'free') return tn('Gratis', 'Free');
+    if (t.pricing_type === 'freemium') return 'Freemium';
+    if (t.pricing_type === 'paid') {
+      if (t.price_monthly) return `€${t.price_monthly}/${tn('mes', 'mo')}`;
+      return tn('De pago', 'Paid');
+    }
+    if (t.pricing_type === 'contact') return tn('Consultar', 'Contact');
+    if (t.pricing_type === 'open-source') return tn('Código abierto', 'Open Source');
+    return t.pricing_type;
+  };
+
+  return (
+    <Card>
+      <CardContent className="p-0 overflow-x-auto">
+        <table className="w-full">
+          {/* Header con logos */}
+          <thead>
+            <tr className="border-b">
+              <th className="sticky left-0 z-10 bg-card p-4 text-left font-medium text-sm text-muted-foreground w-32 align-bottom">
+                {tn('Herramienta', 'Tool')}
+              </th>
+              {tools.map(t => (
+                <th key={t.id} className="p-4 text-left align-top min-w-[220px]">
+                  <Link href={`/herramienta/${t.slug}`} className="flex items-start gap-3 hover:text-accent group">
+                    {t.logo_url ? (
+                      <img src={t.logo_url} alt="" className="h-12 w-12 rounded-lg object-contain bg-white border" />
+                    ) : (
+                      <div className="h-12 w-12 rounded-lg bg-primary/10 flex items-center justify-center text-xl font-bold text-primary">
+                        {t.name.charAt(0)}
+                      </div>
+                    )}
+                    <div className="flex-1 min-w-0">
+                      <div className="font-bold group-hover:text-accent truncate">{t.name}</div>
+                      <div className="text-xs text-muted-foreground line-clamp-2 mt-0.5">
+                        {loc(t, 'tagline', '_es')}
+                      </div>
+                    </div>
+                  </Link>
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {/* Categoría */}
+            <Row label={tn('Categoría', 'Category')} tools={tools}>
+              {(t) => (
+                <Badge variant="outline" className="gap-1">
+                  <span>{getCategoryIcon(t.category)}</span>
+                  {getCategoryLabel(t.category, locale as 'es' | 'en')}
+                </Badge>
+              )}
+            </Row>
+            {/* Pricing */}
+            <Row label={tn('Precio', 'Price')} tools={tools}>
+              {(t) => (
+                <Badge
+                  className={
+                    t.pricing_type === 'free' ? 'bg-green-100 text-green-800' :
+                    t.pricing_type === 'freemium' ? 'bg-blue-100 text-blue-800' :
+                    t.pricing_type === 'paid' ? 'bg-purple-100 text-purple-800' :
+                    t.pricing_type === 'contact' ? 'bg-gray-100 text-gray-800' :
+                    'bg-orange-100 text-orange-800'
+                  }
+                >
+                  {getPricingLabel(t)}
+                </Badge>
+              )}
+            </Row>
+            {/* Rating */}
+            <Row label={tn('Valoración', 'Rating')} tools={tools}>
+              {(t) => t.avg_rating ? (
+                <div className="flex items-center gap-1">
+                  <Star className="h-4 w-4 fill-yellow-400 text-yellow-400" />
+                  <span className="font-semibold">{t.avg_rating.toFixed(1)}</span>
+                  {t.review_count && (
+                    <span className="text-xs text-muted-foreground">({t.review_count.toLocaleString()})</span>
+                  )}
+                </div>
+              ) : <Minus className="h-4 w-4 text-muted-foreground" />}
+            </Row>
+            {/* API */}
+            <Row label={tn('API', 'API')} tools={tools}>
+              {(t) => t.api_available ? (
+                <div className="flex items-center gap-1 text-green-700">
+                  <Check className="h-4 w-4" />
+                  <span className="text-sm">{tn('Disponible', 'Available')}</span>
+                </div>
+              ) : (
+                <span className="text-sm text-muted-foreground">{tn('No', 'No')}</span>
+              )}
+            </Row>
+            {/* Tagline */}
+            <Row label={tn('Descripción', 'Description')} tools={tools}>
+              {(t) => (
+                <p className="text-sm text-muted-foreground line-clamp-3">
+                  {loc(t, 'description', '_es')}
+                </p>
+              )}
+            </Row>
+            {/* Features */}
+            <Row label={tn('Características', 'Features')} tools={tools}>
+              {(t) => {
+                const fs = locArr(t, 'features', '_es');
+                return fs.length > 0 ? (
+                  <ul className="space-y-1 text-sm">
+                    {fs.slice(0, 4).map((f, i) => (
+                      <li key={i} className="flex items-start gap-1.5">
+                        <Check className="h-3.5 w-3.5 mt-0.5 text-green-600 flex-shrink-0" />
+                        <span className="line-clamp-2">{f}</span>
+                      </li>
+                    ))}
+                    {fs.length > 4 && <li className="text-xs text-muted-foreground">+{fs.length - 4} más...</li>}
+                  </ul>
+                ) : <Minus className="h-4 w-4 text-muted-foreground" />;
+              }}
+            </Row>
+            {/* Pros */}
+            <Row label={tn('Pros', 'Pros')} tools={tools}>
+              {(t) => {
+                const ps = locArr(t, 'pros', '_es');
+                return ps.length > 0 ? (
+                  <ul className="space-y-1 text-sm">
+                    {ps.slice(0, 3).map((p, i) => (
+                      <li key={i} className="flex items-start gap-1.5">
+                        <span className="text-green-600 font-bold">+</span>
+                        <span className="line-clamp-2">{p}</span>
+                      </li>
+                    ))}
+                  </ul>
+                ) : <Minus className="h-4 w-4 text-muted-foreground" />;
+              }}
+            </Row>
+            {/* Cons */}
+            <Row label={tn('Contras', 'Cons')} tools={tools}>
+              {(t) => {
+                const cs = locArr(t, 'cons', '_es');
+                return cs.length > 0 ? (
+                  <ul className="space-y-1 text-sm">
+                    {cs.slice(0, 3).map((c, i) => (
+                      <li key={i} className="flex items-start gap-1.5">
+                        <span className="text-red-600 font-bold">−</span>
+                        <span className="line-clamp-2">{c}</span>
+                      </li>
+                    ))}
+                  </ul>
+                ) : <Minus className="h-4 w-4 text-muted-foreground" />;
+              }}
+            </Row>
+            {/* Use cases */}
+            <Row label={tn('Casos de uso', 'Use cases')} tools={tools}>
+              {(t) => {
+                const uc = locArr(t, 'use_cases', '_es');
+                return uc.length > 0 ? (
+                  <div className="flex flex-wrap gap-1">
+                    {uc.slice(0, 3).map((u, i) => (
+                      <Badge key={i} variant="secondary" className="text-xs">{u}</Badge>
+                    ))}
+                  </div>
+                ) : <Minus className="h-4 w-4 text-muted-foreground" />;
+              }}
+            </Row>
+            {/* Ver detalle */}
+            <Row label={tn('Ver detalle', 'View detail')} tools={tools}>
+              {(t) => (
+                <Link
+                  href={`/herramienta/${t.slug}`}
+                  className="inline-flex items-center text-sm text-accent hover:underline"
+                >
+                  {tn('Ir a ficha', 'Open')}
+                  <ArrowRight className="ml-1 h-3.5 w-3.5" />
+                </Link>
+              )}
+            </Row>
+          </tbody>
+        </table>
+        {loading && (
+          <div className="text-center py-4 text-sm text-muted-foreground">
+            {tn('Cargando detalles...', 'Loading details...')}
+          </div>
+        )}
+      </CardContent>
+    </Card>
+  );
+}
+
+function Row({ label, tools, children }: { label: string; tools: Tool[]; children: (t: Tool) => React.ReactNode }) {
+  return (
+    <tr className="border-b last:border-0 hover:bg-muted/30">
+      <td className="sticky left-0 z-10 bg-card p-4 text-sm font-medium text-muted-foreground align-top">
+        {label}
+      </td>
+      {tools.map(t => (
+        <td key={t.id} className="p-4 align-top text-sm">
+          {children(t)}
+        </td>
+      ))}
+    </tr>
+  );
+}
+
+const popularComparisons: { titleEs: string; titleEn: string; slugs: string[] }[] = [
+  { titleEs: 'ChatGPT vs Claude vs Google Gemini', titleEn: 'ChatGPT vs Claude vs Google Gemini', slugs: ['chatgpt', 'claude', 'google-gemini'] },
+  { titleEs: 'Midjourney vs DALL-E vs Stable Diffusion', titleEn: 'Midjourney vs DALL-E vs Stable Diffusion', slugs: ['midjourney', 'dall-e-3', 'stable-diffusion'] },
+  { titleEs: 'GitHub Copilot vs Cursor vs Windsurf', titleEn: 'GitHub Copilot vs Cursor vs Windsurf', slugs: ['copilot', 'cursor', 'windsurf'] },
+  { titleEs: 'Notion AI vs ClickUp vs Asana', titleEn: 'Notion AI vs ClickUp vs Asana', slugs: ['notion-ai', 'clickup', 'asana'] },
+  { titleEs: 'Runway vs Pika vs Synthesia', titleEn: 'Runway vs Pika vs Synthesia', slugs: ['runway', 'pika', 'synthesia'] },
+  { titleEs: 'Jasper vs Rytr vs Writesonic', titleEn: 'Jasper vs Rytr vs Writesonic', slugs: ['jasper', 'rytr', 'writesonic'] },
+];

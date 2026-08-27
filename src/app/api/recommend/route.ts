@@ -8,18 +8,28 @@ const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
 );
 
-// Get OpenRouter key from ~/.hermes/.env
+// Get OpenRouter key from ~/.hermes/.env or process.env
 function getOpenRouterKey(): string | null {
+  // Try ~/.hermes/.env first (legacy location)
   try {
     const homeDir = process.env.HOME || path.join(process.env.HOMEDRIVE || 'C:', '\\Users\\', process.env.USERNAME || '');
     const envPath = path.join(homeDir, '.hermes', '.env');
     const envContent = fs.readFileSync(envPath, 'utf8');
-    const match = envContent.match(/OPENROUTER_API_KEY=(.+)/);
-    return match ? match[1].trim() : null;
-  } catch {
-    // Fallback to env var
-    return process.env.OPENROUTER_API_KEY || null;
-  }
+    // Match only NON-commented lines: line must NOT start with #
+    for (const line of envContent.split('\n')) {
+      const trimmed = line.trim();
+      if (trimmed.startsWith('#')) continue;
+      const m = trimmed.match(/^OPENROUTER_API_KEY=(.+)$/);
+      if (m) {
+        const k = m[1].trim().replace(/^["']|["']$/g, ''); // strip quotes
+        if (k && k !== '***' && k.length > 10) return k;
+      }
+    }
+  } catch { /* ignore */ }
+  // Fallback to process.env (Next.js loads .env.local into process.env automatically)
+  const fb = process.env.OPENROUTER_API_KEY;
+  if (fb && fb !== '***' && fb.length > 10) return fb;
+  return null;
 }
 
 // Z.ai Configuration (for re-ranking AND translation)
@@ -215,6 +225,27 @@ async function rerankWithZai(query: string, results: any[], locale: string): Pro
 
 const OPENROUTER_API_KEY = getOpenRouterKey();
 const EMBEDDING_MODEL = 'qwen/qwen3-embedding-8b';
+
+/**
+ * Helper de módulo: defensiva contra campos array que llegan como string en BD.
+ * Algunos tools tienen features_es como JSON stringificado por bugs del script
+ * de traducción masiva. Normaliza a array de strings.
+ */
+function toArr(v: any): string[] {
+  if (Array.isArray(v)) return v.filter(x => typeof x === 'string');
+  if (v == null) return [];
+  if (typeof v === 'string') {
+    const trimmed = v.trim();
+    if (trimmed.startsWith('[')) {
+      try {
+        const parsed = JSON.parse(trimmed);
+        if (Array.isArray(parsed)) return parsed.filter(x => typeof x === 'string');
+      } catch { /* ignore */ }
+    }
+    return [v];
+  }
+  return [];
+}
 
 // Spanish to English term mapping for better search
 const SPANISH_TO_ENGLISH: Record<string, string[]> = {
@@ -429,9 +460,13 @@ async function textSearch(query: string, limit: number, locale: string): Promise
   const scored = advancedScoreTools(allTools, query, normalizedQuery, queryIsSpanish, englishMappings);
   scored.sort((a, b) => b.score - a.score);
 
+  // Calibrar similarity: el score máximo del batch = 100%, el resto proporcional
+  // Esto evita que todos los resultados salgan a 95-98%
+  const maxScore = Math.max(1, scored[0]?.score || 1);
+
   console.log(`[textSearch] Scored ${allTools.length} tools, top scores:`, scored.slice(0, 3).map(s => `${s.tool.name}:${s.score}`));
 
-  const results = scored.slice(0, limit).map(({ tool, score }) => formatTool({ tool, score }, locale));
+  const results = scored.slice(0, limit).map(({ tool, score }) => formatTool({ tool, score, maxScore }, locale));
   console.log(`[textSearch] Returning ${results.length} results`);
   return { tools: results, method: 'text' };
 }
@@ -445,17 +480,49 @@ function advancedScoreTools(tools: any[], originalQuery: string, normalizedQuery
   const normalizedTerms = normalizedQuery.split(/\s+/).filter(w => w.length > 2);
   const allTerms = [...new Set([...searchTerms, ...normalizedTerms, ...englishMappings])];
 
+  // Detect intent from query: pricing and category hints
+  const QUERY_INTENT_PRICING: Record<string, string[]> = {
+    'free': ['gratis', 'gratuito', 'gratuita', 'sin costo', 'sin pagar', 'free', 'no cost', '0', 'cero'],
+    'freemium': ['freemium', 'prueba', 'trial', 'gratis con limite'],
+    'paid': ['pago', 'de pago', 'premium', 'pro', 'paid', 'premium', 'suscripcion', 'mensual'],
+  };
+  const QUERY_INTENT_CATEGORY: Record<string, string[]> = {
+    'image': ['imagen', 'imágenes', 'imagenes', 'foto', 'fotos', 'image', 'images', 'photo', 'dibujo', 'ilustrac', 'picture'],
+    'video': ['video', 'vídeo', 'videos', 'vídeos', 'animation', 'animacion'],
+    'audio': ['audio', 'musica', 'música', 'voz', 'voice', 'music', 'sonido', 'sound'],
+    'code': ['codigo', 'código', 'programacion', 'programación', 'developer', 'desarrollador', 'python', 'javascript', 'code', 'coding'],
+    'writing': ['escribir', 'texto', 'redaccion', 'redacción', 'copywriting', 'articulo', 'artículo', 'blog', 'content', 'writing', 'copy'],
+    'chatbots': ['chatbot', 'chat', 'asistente', 'assistant', 'conversation', 'conversac'],
+    'productivity': ['productividad', 'organizar', 'tarea', 'notas', 'productivity', 'notes', 'task'],
+    'marketing': ['marketing', 'seo', 'anuncio', 'publicidad', 'redes sociales', 'social media', 'ads'],
+    'research': ['investigacion', 'investigación', 'research', 'analisis', 'análisis', 'data', 'datos'],
+    'design': ['diseño', 'diseno', 'design', 'creative', 'creativo', 'grafico', 'gráfico', 'ui', 'ux'],
+    'analytics': ['analytics', 'metricas', 'métricas', 'dashboard', 'estadistica', 'estadística', 'bi'],
+    'business': ['negocio', 'ventas', 'sales', 'crm', 'cliente', 'empresa'],
+  };
+
+  const lowerQ = originalQuery.toLowerCase();
+  const pricingIntent = Object.entries(QUERY_INTENT_PRICING).find(([_, kws]) => kws.some(k => lowerQ.includes(k)))?.[0];
+  const categoryIntents: string[] = [];
+  for (const [cat, kws] of Object.entries(QUERY_INTENT_CATEGORY)) {
+    if (kws.some(k => lowerQ.includes(k))) categoryIntents.push(cat);
+  }
+
+  // Generic-tagline detector: penalizar taglines placeholder que no aportan info
+  const GENERIC_TAGLINE_PATTERNS = /^(text generation with ai|image creation with ai|video production with ai|intelligent chatbots with ai|creative design with ai|ai[-\s]powered)/i;
+
   return tools.map(tool => {
     const name = tool.name.toLowerCase();
     const tagline = (tool.tagline || '').toLowerCase();
+    const taglineOriginal = (tool.tagline || '');
     const description = (tool.description || '').toLowerCase();
     const descriptionAgentia = (tool.description_agentia || '').toLowerCase();
     const descriptionEs = (tool.description_es || '').toLowerCase();
     const bestFor = (tool.best_for || '').toLowerCase();
     const bestForAgentia = (tool.best_for_agentia || '').toLowerCase();
     const bestForEs = (tool.best_for_es || '').toLowerCase();
-    const features = (tool.features || []).map((f: string) => f.toLowerCase());
-    const featuresEs = (tool.features_es || []).map((f: string) => f.toLowerCase());
+    const features = toArr(tool.features).map((f: string) => (f || '').toLowerCase());
+    const featuresEs = toArr(tool.features_es).map((f: string) => (f || '').toLowerCase());
 
     let score = 0;
 
@@ -485,6 +552,18 @@ function advancedScoreTools(tools: any[], originalQuery: string, normalizedQuery
       if (category.includes(term)) score += 5;
     }
 
+    // Intent-based scoring boost
+    if (pricingIntent && tool.pricing_type === pricingIntent) {
+      score += 25; // Strong boost for matching pricing intent
+    }
+    if (categoryIntents.length > 0 && categoryIntents.includes((tool.category || '').toLowerCase())) {
+      score += 30; // Very strong boost for exact category match
+    }
+    // Penalize if user wants 'free' but tool is paid
+    if (pricingIntent === 'free' && tool.pricing_type === 'paid') {
+      score -= 20;
+    }
+
     // Bonus for exact phrase matches
     const fullQuery = originalQuery.toLowerCase();
     if (name.includes(fullQuery)) score += 20;
@@ -501,6 +580,10 @@ function advancedScoreTools(tools: any[], originalQuery: string, normalizedQuery
     if (descriptionAgentia.startsWith('placeholder') || descriptionAgentia.includes('undefined')) {
       score -= 20;
     }
+    // Penalty for generic taglines (no info for relevance)
+    if (GENERIC_TAGLINE_PATTERNS.test(taglineOriginal)) {
+      score -= 8;
+    }
 
     return { tool, score };
   });
@@ -516,7 +599,7 @@ function looksLikeRealSpanish(text: string) {
   return hasAccents && !startsWithEnglish;
 }
 
-function formatTool({ tool, score }: { tool: any; score: number }, locale: string) {
+function formatTool({ tool, score, maxScore = 100 }: { tool: any; score: number; maxScore?: number }, locale: string) {
   const isSpanish = locale === 'es';
 
   // For Spanish: use description_es ONLY if it has real Spanish (accents + no EN patterns)
@@ -528,26 +611,33 @@ function formatTool({ tool, score }: { tool: any; score: number }, locale: strin
     }
     return t.description_agentia || t.description || '';
   };
-  const getFeatures = (t: any) => {
+  // Helper: defensiva contra campos que llegan como string en lugar de array.
+  // Usa la función `toArr` del módulo (definida arriba).
+  const getFeatures = (t: any): string[] => {
     if (isSpanish) {
-      if (t.features_es?.length && looksLikeRealSpanish(t.features_es.join(' '))) return t.features_es;
-      return t.features_agentia || t.features || [];
+      const esFeatures = toArr(t.features_es);
+      if (esFeatures.length > 0 && looksLikeRealSpanish(esFeatures.join(' '))) {
+        return esFeatures;
+      }
+      return toArr(t.features_agentia || t.features);
     }
-    return t.features_agentia || t.features || [];
+    return toArr(t.features_agentia || t.features);
   };
   const getPros = (t: any) => {
     if (isSpanish) {
-      if (t.pros_es?.length && looksLikeRealSpanish(t.pros_es.join(' '))) return t.pros_es;
-      return t.pros_agentia || t.pros || [];
+      const esPros = toArr(t.pros_es);
+      if (esPros.length > 0 && looksLikeRealSpanish(esPros.join(' '))) return esPros;
+      return toArr(t.pros_agentia || t.pros);
     }
-    return t.pros_agentia || t.pros || [];
+    return toArr(t.pros_agentia || t.pros);
   };
   const getCons = (t: any) => {
     if (isSpanish) {
-      if (t.cons_es?.length && looksLikeRealSpanish(t.cons_es.join(' '))) return t.cons_es;
-      return t.cons_agentia || t.cons || [];
+      const esCons = toArr(t.cons_es);
+      if (esCons.length > 0 && looksLikeRealSpanish(esCons.join(' '))) return esCons;
+      return toArr(t.cons_agentia || t.cons);
     }
-    return t.cons_agentia || t.cons || [];
+    return toArr(t.cons_agentia || t.cons);
   };
   const getBestFor = (t: any) => {
     if (isSpanish) return t.best_for_es || t.best_for_agentia || t.best_for || '';
@@ -575,7 +665,11 @@ function formatTool({ tool, score }: { tool: any; score: number }, locale: strin
     category: tool.category,
     is_featured: tool.is_featured,
     rating: tool.avg_rating,
-    similarity: Math.min(95, Math.round(score * 3))
+    // similarity: si maxScore es 1 (modo vector), mostrar el valor crudo (0..1) como %.
+    // Si maxScore > 1 (modo text), calibrar relativo al maxScore del batch.
+    similarity: maxScore <= 1
+      ? Math.round(score * 100)
+      : Math.max(40, Math.min(98, Math.round((score / Math.max(1, maxScore)) * 80 + 18)))
   };
 }
 
@@ -626,7 +720,8 @@ export async function POST(request: NextRequest) {
             const similarity = tools.find((t: { id: string }) => t.id === id)?.similarity || 0;
             const tool = fullTools?.find(t => t.id === id);
             if (!tool) return null;
-            return formatTool({ tool, score: similarity / 100 }, locale);
+            // similarity viene como cosine similarity (0..1). Lo pasamos tal cual como score.
+            return formatTool({ tool, score: similarity, maxScore: 1 }, locale);
           }).filter(Boolean);
           searchMethod = 'vector';
 
