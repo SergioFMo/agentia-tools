@@ -561,14 +561,14 @@ async function textSearch(query: string, limit: number, locale: string): Promise
     const { data: broadTools } = await supabase
       .from('tools')
       .select(`
-        id, name, slug, tagline,
+        id, name, slug, tagline, tagline_es,
         description, description_agentia, description_es,
         features, features_es, features_agentia,
         pros, pros_es, pros_agentia,
         cons, cons_es, cons_agentia, use_cases,
         category, pricing_type, price_monthly, price_yearly,
         logo_url, website_url, affiliate_url, is_featured, avg_rating,
-        best_for, best_for_agentia
+        best_for, best_for_es, best_for_agentia
       `)
       .order('is_featured', { ascending: false })
       .order('avg_rating', { ascending: false })
@@ -589,14 +589,14 @@ async function textSearch(query: string, limit: number, locale: string): Promise
   const { data: allTools, error } = await supabase
     .from('tools')
     .select(`
-      id, name, slug, tagline,
+      id, name, slug, tagline, tagline_es,
       description, description_agentia, description_es,
       features, features_es, features_agentia,
       pros, pros_es, pros_agentia,
       cons, cons_es, cons_agentia, use_cases,
       category, pricing_type, price_monthly, price_yearly,
       logo_url, website_url, affiliate_url, is_featured, avg_rating,
-      best_for, best_for_agentia
+      best_for, best_for_es, best_for_agentia
     `)
     .order('is_featured', { ascending: false })
     .order('avg_rating', { ascending: false })
@@ -861,8 +861,22 @@ function formatTool({ tool, score, maxScore = 100, matchReasons }: { tool: any; 
     }
     return toArr(t.cons_agentia || t.cons);
   };
+  const getTagline = (t: any) => {
+    if (isSpanish) {
+      if (looksLikeRealSpanish(t.tagline_es || '')) return t.tagline_es;
+      return t.tagline || t.name;
+    }
+    return t.tagline || t.name;
+  };
+
   const getBestFor = (t: any) => {
-    if (isSpanish) return t.best_for_es || t.best_for_agentia || t.best_for || '';
+    if (isSpanish) {
+      if (looksLikeRealSpanish(t.best_for_es || '')) return t.best_for_es;
+      if (looksLikeRealSpanish(t.best_for_agentia || '')) return t.best_for_agentia;
+      if (looksLikeRealSpanish(t.best_for || '')) return t.best_for;
+      // Si todo falla, devolver vacío (no mostrar EN en español)
+      return '';
+    }
     return t.best_for_agentia || t.best_for || '';
   };
 
@@ -870,7 +884,7 @@ function formatTool({ tool, score, maxScore = 100, matchReasons }: { tool: any; 
     id: tool.id,
     name: tool.name,
     slug: tool.slug,
-    tagline: tool.tagline || tool.name,
+    tagline: getTagline(tool),
     description: getDescription(tool),
     features: getFeatures(tool),
     pros: getPros(tool),
@@ -960,7 +974,7 @@ export async function POST(request: NextRequest) {
           const { data: fullTools } = await supabase
             .from('tools')
             .select(`
-              id, name, slug, tagline,
+              id, name, slug, tagline, tagline_es,
               description, description_agentia, description_es,
               features, features_es, features_agentia,
               pros, pros_es, pros_agentia,
@@ -968,7 +982,7 @@ export async function POST(request: NextRequest) {
               pricing_type, price_monthly, price_yearly,
               logo_url, website_url, affiliate_url,
               category, is_featured, avg_rating,
-              best_for, best_for_agentia
+              best_for, best_for_es, best_for_agentia
             `)
             .in('id', toolIds);
 
