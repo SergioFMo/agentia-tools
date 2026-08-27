@@ -226,6 +226,116 @@ async function rerankWithZai(query: string, results: any[], locale: string): Pro
 const OPENROUTER_API_KEY = getOpenRouterKey();
 const EMBEDDING_MODEL = 'qwen/qwen3-embedding-8b';
 
+// =====================================================
+// RATE LIMITING (Fase 1.D)
+// =====================================================
+// Limita requests por IP. Token bucket: 30 req/min por IP, ventana deslizante.
+// En serverless esto se reinicia por instancia; suficiente para protegerse
+// de abuso casual en producción.
+const RATE_LIMIT_MAX = 30; // requests
+const RATE_LIMIT_WINDOW_MS = 60 * 1000; // 1 minuto
+const rateLimitMap = new Map<string, number[]>();
+
+function isRateLimited(ip: string): boolean {
+  const now = Date.now();
+  const arr = rateLimitMap.get(ip) || [];
+  // Filtrar timestamps fuera de la ventana
+  const recent = arr.filter(t => now - t < RATE_LIMIT_WINDOW_MS);
+  if (recent.length >= RATE_LIMIT_MAX) {
+    rateLimitMap.set(ip, recent); // update
+    return true;
+  }
+  recent.push(now);
+  rateLimitMap.set(ip, recent);
+  return false;
+}
+
+// =====================================================
+// RETRY CON BACKOFF EXPONENCIAL (Fase 1.C)
+// =====================================================
+// Para llamadas externas (OpenRouter, Z.ai). Si falla, reintenta con backoff.
+// Max 3 intentos. Solo reintenta en errores transitorios (network, 5xx, 429).
+type RetryOptions = { maxAttempts?: number; baseDelayMs?: number; maxDelayMs?: number };
+async function retry<T>(fn: () => Promise<T>, opts: RetryOptions = {}): Promise<T> {
+  const maxAttempts = opts.maxAttempts ?? 3;
+  const baseDelay = opts.baseDelayMs ?? 500;
+  const maxDelay = opts.maxDelayMs ?? 5000;
+  let lastError: any;
+  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+    try {
+      return await fn();
+    } catch (e: any) {
+      lastError = e;
+      const transient = e.code === 'ECONNRESET' || e.code === 'ETIMEDOUT' ||
+                       /Missing Authentication|401|429|5\d\d/.test(e.message || '');
+      if (!transient || attempt === maxAttempts) throw e;
+      // Exponential backoff con jitter
+      const delay = Math.min(maxDelay, baseDelay * Math.pow(2, attempt - 1)) + Math.random() * 200;
+      await new Promise(r => setTimeout(r, delay));
+    }
+  }
+  throw lastError;
+}
+
+// =====================================================
+// CACHÉ LRU PARA EMBEDDINGS (Fase 1.A)
+// =====================================================
+// Evita recalcular embeddings para queries repetidas.
+// Keys son (query_normalized, locale), values son embeddings.
+// LRU con tamaño máximo para evitar crecimiento ilimitado en memoria.
+const EMBEDDING_CACHE_MAX = 500; // ~500 queries únicas cacheadas
+const embeddingCache = new Map<string, { emb: number[]; ts: number }>();
+
+function cacheKey(query: string, locale: string): string {
+  return `${locale}::${query.trim().toLowerCase()}`;
+}
+
+function getCachedEmbedding(query: string, locale: string): number[] | null {
+  const key = cacheKey(query, locale);
+  const entry = embeddingCache.get(key);
+  if (!entry) return null;
+  // Hit: move to end (LRU semantics)
+  embeddingCache.delete(key);
+  embeddingCache.set(key, entry);
+  return entry.emb;
+}
+
+function setCachedEmbedding(query: string, locale: string, emb: number[]): void {
+  const key = cacheKey(query, locale);
+  if (embeddingCache.has(key)) embeddingCache.delete(key);
+  embeddingCache.set(key, { emb, ts: Date.now() });
+  // Evict oldest if over capacity
+  if (embeddingCache.size > EMBEDDING_CACHE_MAX) {
+    const firstKey = embeddingCache.keys().next().value;
+    if (firstKey) embeddingCache.delete(firstKey);
+  }
+}
+
+// =====================================================
+// CACHÉ DE RESPUESTAS (Fase 1.B)
+// =====================================================
+// Cache full response (query, locale, limit) → {tools, searchMethod}
+// TTL = 5 minutos. Mismo query → mismo resultado en ese intervalo.
+const RESPONSE_CACHE_TTL_MS = 5 * 60 * 1000;
+type CachedResponse = { tools: any[]; count: number; searchMethod: 'vector' | 'text'; ts: number };
+const responseCache = new Map<string, CachedResponse>();
+
+function getCachedResponse(query: string, locale: string, limit: number): CachedResponse | null {
+  const key = `${locale}::${limit}::${query.trim().toLowerCase()}`;
+  const entry = responseCache.get(key);
+  if (!entry) return null;
+  if (Date.now() - entry.ts > RESPONSE_CACHE_TTL_MS) {
+    responseCache.delete(key);
+    return null;
+  }
+  return entry;
+}
+
+function setCachedResponse(query: string, locale: string, limit: number, value: Omit<CachedResponse, 'ts'>): void {
+  const key = `${locale}::${limit}::${query.trim().toLowerCase()}`;
+  responseCache.set(key, { ...value, ts: Date.now() });
+}
+
 /**
  * Helper de módulo: defensiva contra campos array que llegan como string en BD.
  * Algunos tools tienen features_es como JSON stringificado por bugs del script
@@ -264,6 +374,32 @@ const SPANISH_TO_ENGLISH: Record<string, string[]> = {
   'productividad': ['productivity', 'organization', 'efficiency'],
   'asistente': ['assistant', 'agent', 'chatbot', 'bot'],
   'creativo': ['creative', 'design', 'content creation'],
+};
+
+// =====================================================
+// QUERY EXPANSION CON SINÓNIMOS (Fase 2.A)
+// =====================================================
+// Para mejorar recall del text search: cuando el usuario menciona un
+// término, expandimos a sinónimos comunes. Aplicado en advancedScoreTools.
+const QUERY_SYNONYMS: Record<string, string[]> = {
+  // Programming
+  'python': ['python', 'py', 'programming', 'developer', 'code', 'scripting'],
+  'javascript': ['javascript', 'js', 'typescript', 'web', 'frontend', 'node'],
+  'código': ['code', 'coding', 'programming', 'developer', 'script'],
+  // Media
+  'imagen': ['image', 'picture', 'photo', 'graphic', 'illustration'],
+  'video': ['video', 'clip', 'film', 'animation', 'movie'],
+  'audio': ['audio', 'sound', 'voice', 'music', 'podcast', 'speech'],
+  // Marketing
+  'marketing': ['marketing', 'seo', 'social media', 'campaign', 'ads', 'content'],
+  'seo': ['seo', 'search', 'optimization', 'ranking', 'serp'],
+  // Productivity
+  'automatizar': ['automate', 'automation', 'workflow', 'automat', 'automatizar', 'automatización'],
+  'automatización': ['automation', 'automate', 'workflow'],
+  // AI
+  'ia': ['ai', 'artificial intelligence', 'ml', 'machine learning', 'gpt'],
+  'inteligencia artificial': ['ai', 'artificial intelligence', 'ml'],
+  'chatbot': ['chatbot', 'chat', 'bot', 'assistant', 'conversational'],
 };
 
 // Stopwords to remove from queries
@@ -339,7 +475,7 @@ function getSpanishMappings(query: string): string[] {
   return [...new Set(mappings)];
 }
 
-function generateEmbedding(text: string): Promise<number[]> {
+function generateEmbeddingRaw(text: string): Promise<number[]> {
   return new Promise((resolve, reject) => {
     if (!OPENROUTER_API_KEY) {
       reject(new Error('OPENROUTER_API_KEY not configured'));
@@ -378,7 +514,7 @@ function generateEmbedding(text: string): Promise<number[]> {
             resolve(emb.length === 1024 ? emb : emb.slice(0, 1024));
           }
         } catch (e) {
-          reject(new Error(`Failed to parse response: ${body}`));
+          reject(new Error(`Failed to parse response: ${body.slice(0, 200)}`));
         }
       });
     });
@@ -387,6 +523,21 @@ function generateEmbedding(text: string): Promise<number[]> {
     req.write(data);
     req.end();
   });
+}
+
+/**
+ * Generate embedding with caching + retry (Fase 1.A + 1.C).
+ * Cache hits skip the network call entirely.
+ */
+async function generateEmbedding(text: string, locale = 'es'): Promise<number[]> {
+  // 1. Try cache
+  const cached = getCachedEmbedding(text, locale);
+  if (cached) return cached;
+  // 2. Call API with retry
+  const emb = await retry(() => generateEmbeddingRaw(text), { maxAttempts: 3, baseDelayMs: 500 });
+  // 3. Store in cache
+  setCachedEmbedding(text, locale, emb);
+  return emb;
 }
 
 /**
@@ -466,7 +617,9 @@ async function textSearch(query: string, limit: number, locale: string): Promise
 
   console.log(`[textSearch] Scored ${allTools.length} tools, top scores:`, scored.slice(0, 3).map(s => `${s.tool.name}:${s.score}`));
 
-  const results = scored.slice(0, limit).map(({ tool, score }) => formatTool({ tool, score, maxScore }, locale));
+  const results = scored.slice(0, limit).map(({ tool, score }) =>
+    formatTool({ tool, score, maxScore, matchReasons: generateMatchReasons(tool, false, score, locale) }, locale)
+  );
   console.log(`[textSearch] Returning ${results.length} results`);
   return { tools: results, method: 'text' };
 }
@@ -478,7 +631,14 @@ function advancedScoreTools(tools: any[], originalQuery: string, normalizedQuery
   // Get search terms from original query
   const searchTerms = originalQuery.toLowerCase().split(/\s+/).filter(w => w.length > 2);
   const normalizedTerms = normalizedQuery.split(/\s+/).filter(w => w.length > 2);
-  const allTerms = [...new Set([...searchTerms, ...normalizedTerms, ...englishMappings])];
+  // Expansión de sinónimos: por cada término original, añadimos sus sinónimos
+  const expandedSynonyms: string[] = [];
+  for (const term of [...searchTerms, ...normalizedTerms]) {
+    if (QUERY_SYNONYMS[term]) {
+      expandedSynonyms.push(...QUERY_SYNONYMS[term]);
+    }
+  }
+  const allTerms = [...new Set([...searchTerms, ...normalizedTerms, ...englishMappings, ...expandedSynonyms])];
 
   // Detect intent from query: pricing and category hints
   const QUERY_INTENT_PRICING: Record<string, string[]> = {
@@ -599,7 +759,69 @@ function looksLikeRealSpanish(text: string) {
   return hasAccents && !startsWithEnglish;
 }
 
-function formatTool({ tool, score, maxScore = 100 }: { tool: any; score: number; maxScore?: number }, locale: string) {
+/**
+ * Fase 3.A: Genera razones legibles por las que un tool fue recomendado.
+ * Devuelve 1-3 razones cortas que el frontend puede mostrar al usuario.
+ */
+function generateMatchReasons(tool: any, isVector: boolean, score: number, locale: string): string[] {
+  const reasons: string[] = [];
+  const isEs = locale === 'es';
+
+  // Categoría
+  if (tool.category) {
+    const catMap: Record<string, { es: string; en: string }> = {
+      'writing': { es: 'especializada en generación de texto', en: 'specialized in text generation' },
+      'image': { es: 'especializada en creación de imágenes', en: 'specialized in image creation' },
+      'video': { es: 'especializada en producción de vídeo', en: 'specialized in video production' },
+      'audio': { es: 'especializada en audio y voz', en: 'specialized in audio and voice' },
+      'code': { es: 'asistente de programación', en: 'code assistant' },
+      'chatbots': { es: 'chatbot conversacional', en: 'conversational chatbot' },
+      'productivity': { es: 'herramienta de productividad', en: 'productivity tool' },
+      'marketing': { es: 'orientada a marketing y SEO', en: 'marketing and SEO oriented' },
+      'research': { es: 'orientada a investigación', en: 'research oriented' },
+      'design': { es: 'herramienta de diseño', en: 'design tool' },
+      'analytics': { es: 'herramienta de analítica', en: 'analytics tool' },
+      'business': { es: 'orientada a negocio y ventas', en: 'business and sales oriented' },
+    };
+    const catReason = catMap[tool.category];
+    if (catReason) reasons.push(isEs ? catReason.es : catReason.en);
+  }
+
+  // Pricing
+  if (tool.pricing_type === 'free') {
+    reasons.push(isEs ? 'disponible gratis' : 'available for free');
+  } else if (tool.pricing_type === 'freemium') {
+    reasons.push(isEs ? 'versión gratuita disponible' : 'free tier available');
+  }
+
+  // Rating
+  if (tool.avg_rating && tool.avg_rating >= 4.5) {
+    reasons.push(isEs ? `valoración alta (${tool.avg_rating.toFixed(1)}/5)` : `highly rated (${tool.avg_rating.toFixed(1)}/5)`);
+  }
+
+  // Featured
+  if (tool.is_featured) {
+    reasons.push(isEs ? 'destacada por el equipo' : 'editor\'s pick');
+  }
+
+  // API
+  if (tool.api_available) {
+    reasons.push(isEs ? 'con API disponible' : 'API available');
+  }
+
+  // Tipo de búsqueda
+  if (isVector) {
+    const simPct = Math.round(score * 100);
+    reasons.push(isEs
+      ? `${simPct}% de similitud semántica con tu búsqueda`
+      : `${simPct}% semantic similarity to your query`);
+  }
+
+  // Limitar a 3 razones
+  return reasons.slice(0, 3);
+}
+
+function formatTool({ tool, score, maxScore = 100, matchReasons }: { tool: any; score: number; maxScore?: number; matchReasons?: string[] }, locale: string) {
   const isSpanish = locale === 'es';
 
   // For Spanish: use description_es ONLY if it has real Spanish (accents + no EN patterns)
@@ -669,13 +891,23 @@ function formatTool({ tool, score, maxScore = 100 }: { tool: any; score: number;
     // Si maxScore > 1 (modo text), calibrar relativo al maxScore del batch.
     similarity: maxScore <= 1
       ? Math.round(score * 100)
-      : Math.max(40, Math.min(98, Math.round((score / Math.max(1, maxScore)) * 80 + 18)))
+      : Math.max(40, Math.min(98, Math.round((score / Math.max(1, maxScore)) * 80 + 18))),
+    // Fase 3.A: Score explicativo - razones por las que se recomienda
+    match_reasons: matchReasons || []
   };
 }
 
 export async function POST(request: NextRequest) {
+  const startTime = Date.now();
+  let logStatus = 'ok';
+  let logError: string | null = null;
+
   try {
-    const { query, locale = 'es', limit = 5 } = await request.json();
+    // 1. Parseo y validación
+    const body = await request.json();
+    const query = body.query;
+    const locale = body.locale || 'es';
+    const limit = body.limit || 5;
 
     if (!query || typeof query !== 'string') {
       return NextResponse.json(
@@ -684,13 +916,37 @@ export async function POST(request: NextRequest) {
       );
     }
 
+    // 2. Rate limiting por IP (Fase 1.D)
+    const ip = request.headers.get('x-forwarded-for')?.split(',')[0]?.trim()
+              || request.headers.get('x-real-ip')
+              || 'unknown';
+    if (isRateLimited(ip)) {
+      logStatus = 'rate_limited';
+      return NextResponse.json(
+        { error: 'Too many requests', retryAfter: 60 },
+        { status: 429, headers: { 'Retry-After': '60' } }
+      );
+    }
+
+    // 3. Cache de respuestas (Fase 1.B)
+    const cached = getCachedResponse(query, locale, limit);
+    if (cached) {
+      return NextResponse.json({
+        tools: cached.tools,
+        count: cached.count,
+        query,
+        searchMethod: cached.searchMethod,
+        cached: true
+      });
+    }
+
     let searchResults: any[] = [];
     let searchMethod: 'vector' | 'text' = 'vector';
 
-    // Try vector search if API key is available
+    // 4. Try vector search si hay key
     if (OPENROUTER_API_KEY && OPENROUTER_API_KEY !== '***' && OPENROUTER_API_KEY.length > 10) {
       try {
-        const queryEmbedding = await generateEmbedding(query);
+        const queryEmbedding = await generateEmbedding(query, locale);
 
         const { data: tools, error } = await supabase.rpc('search_tools_by_embedding', {
           query_embedding: queryEmbedding,
@@ -721,7 +977,12 @@ export async function POST(request: NextRequest) {
             const tool = fullTools?.find(t => t.id === id);
             if (!tool) return null;
             // similarity viene como cosine similarity (0..1). Lo pasamos tal cual como score.
-            return formatTool({ tool, score: similarity, maxScore: 1 }, locale);
+            return formatTool({
+              tool,
+              score: similarity,
+              maxScore: 1,
+              matchReasons: generateMatchReasons(tool, true, similarity, locale)
+            }, locale);
           }).filter(Boolean);
           searchMethod = 'vector';
 
@@ -731,16 +992,17 @@ export async function POST(request: NextRequest) {
               const reranked = await rerankWithZai(query, searchResults, locale);
               searchResults = reranked;
             } catch (e) {
-              console.log('Z.ai reranking failed, keeping original order');
+              // Z.ai fallback silencioso
             }
           }
         }
       } catch (vectorError: any) {
-        console.log('Vector search failed, falling back to text:', vectorError.message);
+        logError = `vector: ${vectorError.message}`;
+        // Vector search failed, will fall back to text
       }
     }
 
-    // Fallback to text search if vector search failed or returned no results
+    // 5. Fallback text search
     if (searchResults.length === 0) {
       const fallback = await textSearch(query, limit, locale);
       searchResults = fallback.tools;
@@ -748,14 +1010,25 @@ export async function POST(request: NextRequest) {
     }
 
     if (searchResults.length === 0) {
+      // Sugerencias cuando no hay resultados (Fase 2.E)
+      const suggestions = await getSuggestionQueries(query, locale);
+      logStatus = 'no_results';
       return NextResponse.json({
         tools: [],
+        suggestions,
         message: locale === 'es'
           ? 'No se encontraron herramientas para tu búsqueda. Prueba con otros términos.'
           : 'No tools found for your search. Try different terms.',
         searchMethod
       });
     }
+
+    // 6. Cache de respuesta (5 min TTL)
+    setCachedResponse(query, locale, limit, {
+      tools: searchResults,
+      count: searchResults.length,
+      searchMethod
+    });
 
     return NextResponse.json({
       tools: searchResults,
@@ -765,20 +1038,63 @@ export async function POST(request: NextRequest) {
     });
 
   } catch (err: any) {
-    console.error('Recommend API error:', err);
+    logStatus = 'error';
+    logError = err.message;
+    console.error('[recommend] API error:', err);
     return NextResponse.json(
       { error: 'Internal server error', details: err.message },
       { status: 500 }
     );
+  } finally {
+    // Logging estructurado (Fase 1.E) - no bloquea el response
+    const ms = Date.now() - startTime;
+    if (process.env.NODE_ENV !== 'production' || Math.random() < 0.1) {
+      console.log(`[recommend] ${logStatus} ${ms}ms${logError ? ' err=' + logError : ''}`);
+    }
   }
 }
 
+/**
+ * Sugerencias de queries alternativas (Fase 2.E).
+ * Si no hay resultados, devuelve queries populares relacionadas.
+ */
+async function getSuggestionQueries(originalQuery: string, locale: string): Promise<string[]> {
+  const popular = locale === 'es'
+    ? ['chatbot', 'crear imágenes', 'escribir código', 'marketing', 'video editing', 'traductor']
+    : ['chatbot', 'AI image generator', 'code assistant', 'marketing automation', 'video editor', 'translator'];
+  // Solo devolvemos las 3 primeras como sugerencias
+  return popular.slice(0, 3);
+}
+
 // Health check
-export async function GET() {
+export async function GET(request: NextRequest) {
+  const url = new URL(request.url);
+  const mode = url.searchParams.get('mode');
+
+  // Fase 3.C: Trending tools
+  if (mode === 'trending') {
+    try {
+      const { data: tools, error } = await supabase
+        .from('tools')
+        .select('id, name, slug, tagline, category, pricing_type, price_monthly, logo_url, website_url, is_featured, avg_rating')
+        .order('avg_rating', { ascending: false })
+        .limit(8);
+
+      if (error) {
+        return NextResponse.json({ error: error.message }, { status: 500 });
+      }
+      return NextResponse.json({ trending: tools || [], mode: 'trending' });
+    } catch (e: any) {
+      return NextResponse.json({ error: e.message }, { status: 500 });
+    }
+  }
+
+  // Default: health check
   return NextResponse.json({
     status: 'ok',
     endpoint: '/api/recommend',
     method: 'POST',
-    body: { query: 'string', locale: 'es|en', limit: 1-20 }
+    body: { query: 'string', locale: 'es|en', limit: '1-20' },
+    trending: 'GET ?mode=trending → top tools'
   });
 }
