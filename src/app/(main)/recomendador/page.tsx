@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
@@ -21,6 +21,7 @@ import {
   Lightbulb,
   ExternalLink,
   Zap,
+  Sliders,
 } from 'lucide-react';
 import Link from 'next/link';
 import { useLanguage } from '@/lib/i18n';
@@ -276,6 +277,9 @@ export default function RecommenderPage() {
   const [wizardStep, setWizardStep] = useState(0);
   const [wizardAnswers, setWizardAnswers] = useState<Record<string, string>>({});
   const [conversationalInput, setConversationalInput] = useState('');
+  const [interpretedQuery, setInterpretedQuery] = useState('');
+  const [autoSubmitEnabled, setAutoSubmitEnabled] = useState(true);
+  const [selectedForCompare, setSelectedForCompare] = useState<string[]>([]);
   const [isLoading, setIsLoading] = useState(false);
   const [showResults, setShowResults] = useState(false);
 
@@ -418,9 +422,32 @@ export default function RecommenderPage() {
     setWizardStep(0);
     setWizardAnswers({});
     setConversationalInput('');
+    setInterpretedQuery('');
     setShowResults(false);
     setIsLoading(false);
   };
+
+  // =====================================================
+  // Debounce auto-submit (Fase 2.C) + query interpretada (Fase 2.D)
+  // =====================================================
+  // Cuando el usuario deja de escribir 1.5s, auto-envía la búsqueda.
+  // Muestra la query que se enviará al backend para que el usuario vea
+  // exactamente cómo se interpreta su texto.
+  useEffect(() => {
+    if (!autoSubmitEnabled) return;
+    if (!conversationalInput.trim()) {
+      setInterpretedQuery('');
+      return;
+    }
+    setInterpretedQuery(conversationalInput); // Mostrar mientras escribe
+    const timer = setTimeout(() => {
+      // Auto-enviar solo si tiene más de 8 chars y no está loading
+      if (conversationalInput.trim().length >= 8 && !isLoading) {
+        handleConversationalSubmit();
+      }
+    }, 1500);
+    return () => clearTimeout(timer);
+  }, [conversationalInput, autoSubmitEnabled]);
 
   // Results View - use client-side only access to window
   // IMPORTANT: Don't fall back to hardcoded sampleRecommendations - show empty state instead
@@ -492,10 +519,33 @@ export default function RecommenderPage() {
               </Card>
             ) : (
               <div className="space-y-6">
-                {recommendations.map((rec, index) => (
-                  <Card key={rec.tool.id} className="overflow-hidden">
+                {recommendations.map((rec, index) => {
+                  const isSelected = selectedForCompare.includes(rec.tool.id);
+                  return (
+                  <Card key={rec.tool.id} className={`overflow-hidden ${isSelected ? 'ring-2 ring-accent' : ''}`}>
                     <div className="flex flex-col md:flex-row">
                       <div className="md:w-1/3 bg-muted/30 p-6">
+                        {/* Checkbox de comparación */}
+                        <div className="flex items-center gap-2 mb-3">
+                          <input
+                            type="checkbox"
+                            id={`compare-${rec.tool.id}`}
+                            checked={isSelected}
+                            onChange={() => {
+                              setSelectedForCompare(prev =>
+                                prev.includes(rec.tool.id)
+                                  ? prev.filter(id => id !== rec.tool.id)
+                                  : prev.length < 5
+                                    ? [...prev, rec.tool.id]
+                                    : prev
+                              );
+                            }}
+                            className="rounded w-4 h-4 accent-accent"
+                          />
+                          <label htmlFor={`compare-${rec.tool.id}`} className="text-xs cursor-pointer select-none">
+                            {lang === 'es' ? 'Seleccionar para comparar' : 'Select to compare'}
+                          </label>
+                        </div>
                         <div className="flex items-start gap-4">
                           <div className="h-14 w-14 rounded-xl bg-primary flex items-center justify-center text-2xl font-bold text-white">
                             {rec.tool.name.charAt(0)}
@@ -541,6 +591,16 @@ export default function RecommenderPage() {
                           {translations.whyThisTool}
                         </h4>
                         <p className="text-muted-foreground mb-4">{rec.reason}</p>
+                        {/* Fase 3.A: Match reasons */}
+                        {((rec.tool as any).match_reasons || []).length > 0 && (
+                          <div className="flex flex-wrap gap-2 mb-4">
+                            {((rec.tool as any).match_reasons as string[]).map((reason: string, i: number) => (
+                              <span key={i} className="text-xs bg-accent/10 text-accent border border-accent/20 rounded-full px-2 py-1">
+                                ✓ {reason}
+                              </span>
+                            ))}
+                          </div>
+                        )}
                         <h4 className="font-semibold mb-2">{translations.mainFeatures}</h4>
                         <ul className="grid grid-cols-2 gap-2 mb-4">
                           {rec.tool.features.slice(0, 4).map((feature: string, i: number) => (
@@ -562,10 +622,26 @@ export default function RecommenderPage() {
                       </div>
                     </div>
                   </Card>
-                ))}
+                );
+                })}
               </div>
             )}
           </div>
+
+          {/* Botón flotante comparar (Fase 3.B) */}
+          {selectedForCompare.length >= 2 && (
+            <div className="fixed bottom-6 right-6 z-50">
+              <a
+                href={`/comparativas?tools=${selectedForCompare.join(',')}`}
+                className="inline-flex items-center gap-2 bg-accent text-dark font-semibold rounded-full px-6 py-3 shadow-lg hover:bg-accent/90 transition-colors"
+              >
+                <Sliders className="h-5 w-5" />
+                {lang === 'es'
+                  ? `Comparar ${selectedForCompare.length} herramientas`
+                  : `Compare ${selectedForCompare.length} tools`}
+              </a>
+            </div>
+          )}
 
           {/* Affiliate Disclaimer */}
           <Card className="mt-8 bg-muted/50">
@@ -713,6 +789,28 @@ export default function RecommenderPage() {
                   placeholder="Ej: Quiero automatizar la generación de informes mensuales de ventas y enviarlos automáticamente por email a mi equipo. Somos 5 personas y tenemos presupuesto de unos 100€/mes."
                   rows={6}
                 />
+                {/* Fase 2.D: Query interpretada */}
+                {interpretedQuery && conversationalInput.trim() && (
+                  <div className="text-xs text-muted-foreground bg-muted/40 rounded-md px-3 py-2 border border-dashed">
+                    <span className="font-semibold">
+                      {lang === 'es' ? '📝 Buscaremos:' : '📝 We will search:'}
+                    </span>{' '}
+                    <span className="italic">"{interpretedQuery}"</span>
+                  </div>
+                )}
+                {/* Fase 2.C: Toggle auto-submit */}
+                <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                  <input
+                    type="checkbox"
+                    id="auto-submit"
+                    checked={autoSubmitEnabled}
+                    onChange={(e) => setAutoSubmitEnabled(e.target.checked)}
+                    className="rounded"
+                  />
+                  <label htmlFor="auto-submit" className="cursor-pointer">
+                    {lang === 'es' ? 'Buscar automáticamente al dejar de escribir' : 'Auto-search when I stop typing'}
+                  </label>
+                </div>
                 <div className="flex justify-end">
                   <Button
                     onClick={handleConversationalSubmit}
