@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Agentia working files (translation logs, temp JSON state)
+.translate*
+.fix_*
+.generate_*
+.last_translate_id
+.remaining_tools.json
+.tools_*.json
+.unique_phrases.json
+*.log
