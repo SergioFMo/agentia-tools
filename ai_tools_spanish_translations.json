@@ -1,0 +1,332 @@
+[
+  {
+    "id": 1,
+    "name": "TemPolor",
+    "description_es": "TemPolor es una plataforma de última generación impulsada por IA, diseñada para proporcionar música libre de regalías adaptada específicamente a creadores de contenido. Revolutiona la forma en que los creadores encuentran y personalizan música, ofreciendo una vasta biblioteca de más de 200.000 pistas. Esta herramienta es perfecta para quienes necesitan la banda sonora ideal para sus proyectos, permitiéndoles crear música que se alinea con su visión, ya sea que estén trabajando en un video, podcast o cualquier otro endeavor creativo.",
+    "features_es": [
+      "Generación de Música con IA: TemPolor utiliza algoritmos avanzados de IA para crear música que coincide perfectamente con el estado de ánimo y estilo deseados de cualquier proyecto.",
+      "Creación de Sonido Personalizado: Los usuarios pueden describir la vibra deseada en el Modo Simple o profundizar en el Modo Experto para mayor control, asegurando que la música esté únicamente adaptada a sus necesidades.",
+      "Biblioteca Musical Extensiva: Con más de 200.000 pistas libres de regalías, los usuarios tienen acceso a una amplia gama de géneros y estados de ánimo, respaldados por una licencia de por vida.",
+      "Modificaciones Ilimitadas: Los creadores tienen pleno derecho a modificar la música generada por IA, permitiéndoles cortar, mezclar y agregar elementos creativos sin preocuparse por problemas de derechos de autor.",
+      "Eficiencia de Tiempo: Genera y personaliza bandas sonoras rápidamente, reduciendo significativamente el tiempo dedicado a buscar la música adecuada.",
+      "Costo-Efectivo: Ofrece un modelo de suscripción de tarifa fija con uso comercial ilimitado de por vida, eliminando tarifas de licencia ongoing.",
+      "Flexibilidad Creativa: Permite modificaciones extensivas a la música generada por IA, proporcionando a los creadores la libertad de adaptar las pistas a sus necesidades específicas.",
+      "Garantía Legal: Proporciona un certificado de derechos de uso y realiza verificaciones de derechos de autor por terceros, asegurando que la música esté libre de disputas legales.",
+      "Curva de Aprendizaje Inicial: Los usuarios pueden necesitar tiempo para familiarizarse con el Modo Experto para una personalización completa.",
+      "Requisito de Suscripción: El acceso completo a archivos WAV de alta calidad y sin pérdidas requiere una suscripción activa, lo cual puede no adaptarse a todos los presupuestos."
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Crypto Co-Pilot",
+    "description_es": "En el mundo en constante evolución y altamente volátil de las criptomonedas, mantenerse adelante con información precisa y oportuna es crucial. Ahí es donde entra Crypto Co-Pilot, una herramienta de IA de vanguardia diseñada para elevar tu viaje en el mundo cripto. Desde ofrecer análisis instantáneos sobre tokens en tendencia hasta descubrir gemas ocultas y proporcionar las últimas noticias sobre criptomonedas, Crypto Co-Pilot se posiciona como tu compañero de chat indispensable para trading inteligente y descubrimientos cripto perspicaces. Mientras navegamos por las aguas turbulentas del mercado de criptomonedas, encontramos que Crypto Co-Pilot es un activo invaluable, guiándonos a través de tendencias del mercado con precisión y facilidad.",
+    "features_es": [
+      "Análisis de Mercado en Tiempo Real: Obtén información actualizada sobre tendencias del mercado, ayudando a tomar decisiones informadas rápidamente.",
+      "Análisis de Tendencias: Utiliza algoritmos avanzados para identificar e informarte sobre tokens en tendencia y oportunidades de inversión potenciales.",
+      "Últimas Noticias de Criptomonedas: Mantente actualizado con las últimas noticias del mundo cripto, asegurando que nunca te pierdas información crucial.",
+      "Interfaz Amigable para el Usuario: Su diseño intuitivo simplifica el complejo mundo de las criptomonedas, haciéndolo accesible para traders y entusiastas de todos los niveles.",
+      "Decisiones de Trading Mejoradas: Con datos en tiempo real y análisis de tendencias a tu alcance, tomar decisiones de trading rentables se vuelve más sencillo.",
+      "Ahorro de Tiempo: No necesitas buscar en múltiples fuentes para noticias y actualizaciones de criptomonedas; Crypto Co-Pilot te trae todo en un solo lugar.",
+      "Empoderamiento del Usuario: Proporciona tanto a novatos como a traders experimentados las herramientas e información necesarias para navegar el mercado de criptomonedas con confianza.",
+      "Aprendizaje Continuo: Cuanto más interactúas con Crypto Co-Pilot, mejor se vuelve para proporcionar análisis y recomendaciones personalizadas.",
+      "Requiere ChatGPT Plus: El acceso a Crypto Co-Pilot está condicionado a tener una suscripción a ChatGPT Plus.",
+      "Información Abrumadora: Los principiantes pueden encontrar abrumadora la cantidad de datos y análisis proporcionados al principio."
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Limbic",
+    "description_es": "Limbic es una herramienta de IA avanzada diseñada específicamente para proveedores de atención médica mental. Utiliza tecnologías de inteligencia artificial de vanguardia para apoyar a terapeutas y clínicos en brindar atención de salud mental más efectiva y eficiente. Al integrar la IA en varias etapas del camino de atención de salud mental, Limbic busca ahorrar tiempo clínico valioso, mejorar los resultados de los pacientes y optimizar el impacto general de los servicios de atención médica.",
+    "features_es": [
+      "Evaluaciones Clínicas Impulsadas por IA: Agiliza y mejora la precisión de las evaluaciones clínicas utilizando IA.",
+      "Estratificación de Riesgo: Identifica y marca automáticamente los niveles de riesgo de los pacientes, ayudando en la priorización y gestión del cuidado.",
+      "Entrega Automatizada de Contenido Terapéutico: Proporciona entrega consistente y automatizada de contenido terapéutico a los pacientes.",
+      "Integraciones con Bases de Datos y Registros de Salud: Se integra con registros de salud y bases de datos existentes para simplificar tareas administrativas.",
+      "Agentes Conversacionales Basados en LLM: Utiliza IA conversacional avanzada para involucrar a los pacientes de manera efectiva.",
+      "Ahorro de Tiempo: Los clínicos reportan hasta un 25% de reducción en el tiempo dedicado a evaluaciones, permitiendo más enfoque en la interacción con el paciente.",
+      "Alta Aprobación de Pacientes: Logra una tasa de aprobación del 98.7% de los pacientes, reflejando satisfacción con los procesos mejorados por IA.",
+      "Vías de Tratamiento Mejoradas: Reduce los cambios en vías de tratamiento en un 45%, llevando a un cuidado del paciente más estable y efectivo.",
+      "Accesibilidad Mejorada: Incluye herramientas como Limbic Access y Limbic Care para mejorar la accesibilidad y efectividad de la atención de salud mental.",
+      "Integración Compleja: La configuración inicial y personalización pueden ser complejas, requiriendo soporte técnico."
+    ]
+  },
+  {
+    "id": 4,
+    "name": "PortfolioGPT",
+    "description_es": "PortfolioGPT revoluciona la creación de portafolios de inversión, ofreciendo soluciones impulsadas por IA que simplifican el proceso de la idea a la ejecución. Diseñado tanto para inversores novatos como experimentados, automatiza la generación de portafolios, abordando sesgos emocionales, falta de diversificación y lagunas en el conocimiento del mercado. Con PortfolioGPT, puedes construir rápidamente portafolios inteligentes adaptados a tus objetivos financieros y tolerancia al riesgo.",
+    "features_es": [
+      "Generación de Portafolio con IA: Utiliza los algoritmos avanzados de OpenAI para crear automáticamente portafolios de inversión basados en tu tolerancia al riesgo y monto de inversión.",
+      "Perfil de Riesgo Personalizado: Personaliza portafolios precisamente según tus preferencias de riesgo, desde estrategias conservadoras hasta agresivas.",
+      "Sugerencias Instantáneas de Portafolio: Recibe recomendaciones de portafolio en segundos, optimizadas para tus objetivos financieros y capital.",
+      "Entrada de Usuario Simple: Solo ingresa el monto de inversión deseado, nivel de riesgo, duración de inversión y objetivo de inversión — la IA se encarga del resto.",
+      "Eficiencia de Tiempo: Reduce drásticamente el tiempo dedicado a la construcción manual de portafolios, ofreciendo resultados instantáneos.",
+      "Interfaz Amigable para el Usuario: El diseño intuitivo asegura una experiencia de usuario fluida, incluso para principiantes.",
+      "Cobertura Completa de Activos: Soporta una amplia gama de activos, incluyendo acciones, ETFs, bienes raíces y criptomonedas.",
+      "Flexibilidad de Personalización: Permite un ajuste detallado de portafolios para adaptarse a objetivos de inversión individuales y perfiles de riesgo.",
+      "Uso Gratuito Limitado: El plan gratuito restringe a los usuarios a cinco consultas por día.",
+      "Política de Sin Reembolso: Los usuarios deben estar seguros de su compra ya que los reembolsos no están disponibles."
+    ]
+  },
+  {
+    "id": 5,
+    "name": "AirOps",
+    "description_es": "AirOps es una plataforma de vanguardia que empodera a los usuarios para crear, probar, implementar y escalar aplicaciones de IA con facilidad. Ofrece un conjunto de herramientas y flujos de trabajo poderosos que incorporan los últimos modelos de IA como GPT-4-turbo, DALLE-3 y Claude 2. Diseñada para empresas y desarrolladores que buscan integrar la IA en sus procesos más críticos, AirOps simplifica la tarea de diseñar y escalar flujos de trabajo integrados potentes, haciéndola un activo esencial para la innovación y eficiencia.",
+    "features_es": [
+      "Flujos de Trabajo con IA: Agiliza tareas complejas con flujos de trabajo impulsados por IA que pueden escalar para satisfacer las necesidades del negocio.",
+      "Constructor de Aplicaciones Personalizadas: Proporciona las herramientas necesarias para construir aplicaciones de IA a medida sin conocimientos extensivos de programación.",
+      "Operaciones por Lotes: Ejecuta herramientas y flujos de trabajo de IA en masa, ahorrando tiempo y recursos.",
+      "Almacenes de Memoria: Mejora la calidad de las aplicaciones con bases de datos administradas que integran tus datos y conocimiento del dominio.",
+      "Plantillas: Acelera la creación con plantillas personalizables para chatbots, herramientas y flujos de trabajo.",
+      "Ingeniería de Prompts: Prueba y refina prompts para optimizar el rendimiento de la IA en varios modelos.",
+      "Integración y Despliegue: Despliega aplicaciones AirOps fácilmente con REST API, SDKs y más, asegurando flexibilidad en diferentes plataformas.",
+      "Eficiencia: Reduce el tiempo y esfuerzo requerido para construir y desplegar aplicaciones de IA.",
+      "Facilidad de Uso: Ofrece una interfaz amigable con plantillas y elementos de arrastrar y soltar para desarrollo rápido.",
+      "Personalización: Soluciones a medida son posibles con un constructor de aplicaciones versátil y almacenes de memoria administrados.",
+      "Escalabilidad: Adecuado para negocios de todos los tamaños, capaz de manejar operaciones por lotes y escalar según se requiera."
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Safebet",
+    "description_es": "Safebet es una plataforma innovadora impulsada por IA diseñada para mejorar las estrategias de apuestas deportivas. Revolutiona las apuestas deportivas al ofrecer selecciones diarias de deportes meticulosamente analizadas impulsadas por inteligencia artificial avanzada. Con un enfoque en precisión y análisis basados en datos, Safebet busca simplificar la toma de decisiones para los apostadores, proporcionándoles proyecciones confiables y aumentando sus posibilidades de ganar.",
+    "features_es": [
+      "Predicciones Impulsadas por IA: Safebet utiliza algoritmos de IA construidos sobre TensorFlow, ChatGPT 4.0 y Keras.io para analizar miles de partidos y proporcionar selecciones precisas de apuestas deportivas.",
+      "Selecciones Diarias: Los usuarios reciben tres selecciones diarias en seis deportes diferentes, con una tasa de victoria del 69% hasta Q1 2024.",
+      "Puntuación de Seguridad IA: A cada selección se le asigna una Puntuación de Seguridad entre 1 y 99, ayudando a los usuarios a evaluar la confiabilidad de las apuestas basándose en variables como las probabilidades, pago potencial y rendimiento de los jugadores.",
+      "Informes Detallados: La plataforma proporciona desgloses completos para cada selección, detallando la rationale, riesgos y plataformas recomendadas para realizar las apuestas.",
+      "Alta Tasa de Precisión: Con una tasa de victoria reportada del 69%, Safebet ofrece una ventaja significativa para los apostadores que buscan mejorar su tasa de éxito.",
+      "Análisis Completo: Los informes detallados y el sistema de Puntuación de Seguridad proporcionan a los apostadores información valiosa, permitiendo decisiones informadas.",
+      "Opciones de Suscripción Flexibles: Los usuarios pueden optar por planes semanales o mensuales, con la capacidad de cancelar en cualquier momento, asegurando una experiencia sin riesgos.",
+      "Acceso a Comunidad: La membresía incluye acceso a una comunidad privada de Telegram, donde los usuarios pueden recibir alertas instantáneas y discutir estrategias con otros apostadores.",
+      "Cobertura Limitada de Deportes: Actualmente soporta siete deportes, algunos aún en beta, lo cual puede no appeal a apostadores interesados en otros deportes.",
+      "Sin Éxito Garantizado: Aunque la IA proporciona predicciones basadas en datos, los resultados en las apuestas deportivas siguen siendo inciertos."
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Mindgrasp AI",
+    "description_es": "Mindgrasp AI es una plataforma innovadora diseñada para aprovechar las capacidades de la inteligencia artificial, atendiendo a negocios, desarrolladores e individuos que buscan herramientas de IA avanzadas. Con un enfoque en análisis de datos, procesamiento de lenguaje natural (NLP) y entrenamiento de modelos de IA personalizados, Mindgrasp AI optimiza procesos, proporciona información y automatiza la toma de decisiones en diversas industrias.",
+    "features_es": [
+      "Análisis de Datos Sofisticado: Utiliza aprendizaje automático para interpretar conjuntos de datos complejos, ofreciendo información valiosa.",
+      "Procesamiento de Lenguaje Natural (NLP): Las capacidades avanzadas de NLP permiten la comprensión, generación y traducción del lenguaje humano.",
+      "Entrenamiento de Modelos de IA Personalizados: Herramientas para entrenar modelos de IA personalizados adaptados a necesidades específicas.",
+      "Integración Sin Problemas: Se integra fácilmente con sistemas y flujos de trabajo existentes sin interrupciones.",
+      "Infraestructura Escalable: Soporta negocios de todos los tamaños, escalando a medida que las demandas aumentan.",
+      "Interfaz Amigable para el Usuario: Diseño intuitivo para usuarios de diferentes conocimientos técnicos.",
+      "Seguridad Robusta: Implementa medidas estrictas para proteger datos sensibles y modelos de IA.",
+      "Casos de Uso Diversos: Versátil en sectores como finanzas, atención médica, comercio electrónico y más.",
+      "Impulso de Eficiencia: Reduce el tiempo para el análisis de datos y entrenamiento de modelos, acelerando la toma de decisiones.",
+      "Personalización: Se adapta a varios escenarios con la capacidad de entrenar modelos de IA personalizados.",
+      "Accesibilidad para el Usuario: Accesible para usuarios con diferentes niveles de experiencia en IA.",
+      "Alta Escalabilidad: Maneja cargas de trabajo crecientes, ideal para negocios en crecimiento."
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Simple Phones",
+    "description_es": "En el bullicioso mundo de los negocios, perder una llamada de un cliente puede significar perder una oportunidad. Aquí es donde entra Simple Phones, revolucionando la forma en que las empresas manejan sus llamadas. Con un enfoque innovador que combina el poder de la IA con la simplicidad de la comunicación telefónica, Simple Phones asegura que las empresas nunca más pierdan una llamada de un cliente. Diseñado pensando en el negocio moderno, ofrece un conjunto de funciones aimed at mejorar la interacción con el cliente, optimizar la gestión de llamadas y mejorar la eficiencia general. Ya sea que quieras reenviar llamadas perdidas, obtener un nuevo número, o incluso crear un agente de IA personalizado para manejar tus llamadas, Simple Phones te tiene cubierto.",
+    "features_es": [
+      "Agente de Voz con IA: Agentes de voz de IA personalizados responden llamadas entrantes, mejorando con el tiempo para manejar casos límite de manera más efectiva.",
+      "Llamadas Salientes: Empodera a las empresas a hacer seguimiento con clientes, gestionar leads e incluso realizar llamadas en frío con facilidad.",
+      "Registro de Llamadas: Proporciona un registro transparente de todas las llamadas, incluyendo detalles del llamador, duración y transcripción, junto con una pantalla de chat para probar tu agente.",
+      "Planes Accesibles: Con planes comenzando desde solo $49 al mes por 100 llamadas, soporta una amplia variedad de negocios y casos de uso.",
+      "Alta Personalización: Adapta tu agente de IA a casos de uso específicos, desde reservar citas hasta responder preguntas frecuentes, asegurando una experiencia de cliente personalizada.",
+      "Enrutamiento Avanzado: Las llamadas pueden escalarse o enrutarse a diferentes números, con notificaciones enviadas a miembros del equipo vía texto, correo o webhooks.",
+      "Voces Diversas: Ofrece una selección de idiomas y acentos, permitiendo a las empresas alinear la experiencia de llamada con su identidad de marca.",
+      "Rastreo de Contenido: Permite que el agente de IA responda preguntas basadas en tu sitio web o documentos de preguntas frecuentes, mejorando aún más las capacidades de servicio al cliente.",
+      "Servicio al Cliente Mejorado: Asegura que cada llamada sea respondida, proporcionando un punto de contacto consistente y confiable para los clientes.",
+      "Eficiencia Aumentada: Automatiza el manejo de llamadas entrantes y salientes, ahorrando tiempo y recursos a las empresas.",
+      "Soluciones Personalizables: Ofrece opciones de personalización profunda para satisfacer necesidades específicas del negocio y expectativas de los clientes.",
+      "Gestión Integral de Llamadas: Desde el registro hasta el enrutamiento, ofrece una solución completa para gestionar interacciones con clientes por teléfono."
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Sferal",
+    "description_es": "Sferal ayuda a empresas intensivas en operaciones a construir sistemas internos y agentes impulsados por IA a través de diálogo en lenguaje plano en lugar de código. Dirigido a negocios de logística, distribución, manufactura y servicios que aún manejan hojas de cálculo, correo electrónico y aplicaciones de mensajería, convierte briefs conversacionales en aplicaciones funcionales, paneles de control y agentes de IA que descansan sobre infraestructura segura con gobernanza, análisis e integraciones a herramientas existentes.",
+    "features_es": [
+      "Constructor conversacional sin código: Los usuarios describen la aplicación o flujo de trabajo en lenguaje natural mientras el sistema clarifica requisitos, propone estructura y genera páginas, formularios y lógica de negocio en tiempo real.",
+      "Estudio y mercado de agentes de IA: Los equipos crean agentes desde documentos, hojas de cálculo, videos o sistemas en vivo, o comienzan desde plantillas del mercado, luego le dan a cada agente un rol definido como respondedor de cotizaciones, procesador de documentos o seleccionador de RRHH.",
+      "Orquestación multi-LLM: Sferal enruta tareas a través de múltiples modelos de lenguaje grandes, seleccionando el modelo más adecuado para cada trabajo, lo cual ayuda a equilibrar calidad, velocidad y costo.",
+      "Front-end, back-end y base de datos integrados: Cada aplicación incluye la interfaz de usuario, lógica del backend, APIs seguras y almacenamiento de datos estructurados por defecto, más herramientas de depuración y verificaciones de seguridad automatizadas.",
+      "Seguridad empresarial y opciones de despliegue: Máquinas virtuales dedicadas, control de acceso basado en roles, gestión de login y sesión, registros de auditoría y opciones de despliegue en nube y on-prem se adaptan a entornos de TI más estrictos.",
+      "Conectores e ingestión de datos: Se integra con CRMs, ERPs, herramientas de RRHH y finanzas, e ingiere PDFs, correos y hojas de cálculo para que los agentes operen con datos comerciales actuales en lugar de exportaciones aisladas.",
+      "Gobernanza y observabilidad: Una consola central muestra todos los agentes y flujos de trabajo, su uso, gasto y ROI, dando a los líderes la torre de control que usualmente pierden en esfuerzos de automatización caseros.",
+      "Diseño primero para usuarios de negocio: Construido explícitamente para equipos de operaciones, logística y servicios que no tienen gerentes de producto o desarrolladores dedicados.",
+      "Proceso de construcción en lenguaje plano: El personal no técnico puede discutir lo que quiere y dejar que la IA proponga modelos de datos e interfaces, lo cual se siente mucho más cercano a una conversación de trabajo que a un constructor de aplicaciones tradicional.",
+      "Desde victorias rápidas hasta flujos de trabajo complejos: Las organizaciones pueden comenzar con un solo agente de alto impacto, luego expandirse a flujos de trabajo entre departamentos sin cambiar de plataforma.",
+      "Seguridad y gobernanza incorporadas: Entornos dedicados, control de acceso granular y auditabilidad apoyan a empresas que se preocupan profundamente por cumplimiento y riesgo."
+    ]
+  },
+  {
+    "id": 10,
+    "name": "VisionStory",
+    "description_es": "VisionStory AI es una plataforma de creación de video impulsada por IA que transforma imágenes estáticas en videos dinámicos y parlantes. Diseñada para creadores de contenido, vendedores, educadores y profesionales de medios, simplifica el proceso de producción de video con características avanzadas impulsadas por IA. La plataforma permite a los usuarios dar vida a imágenes quietas con expresiones faciales realistas, clonación de voz y soporte multilingüe. Las mejoras recientes incluyen capacidades de pantalla verde, salida HD y próxima podcastación de video y transmisión en vivo de video impulsada por IA, que permitirá interacciones en tiempo real con personajes de IA.",
+    "features_es": [
+      "Videos Parlantes Impulsados por IA: Convierte imágenes estáticas en contenido de video expresivo impulsado por IA con habla natural y expresiones faciales.",
+      "Clonación de Voz: Clona tu voz en minutos para generar salida de habla realista y personalizada.",
+      "Soporte Multilingüe: Traduce y vocaliza guiones en más de 30 idiomas, mejorando el alcance global.",
+      "Efectos de Pantalla Verde: Utiliza capacidades avanzadas de pantalla verde para producción de video de grado profesional.",
+      "Salida de Video HD: Exporta videos de alta calidad con resolución superior para creación de contenido profesional.",
+      "Podcast de Video (Próximamente): Transforma audio de podcast en contenido visual atractivo.",
+      "Transmisión en Vivo de Video con IA (Próximamente): Realiza conversaciones de video en tiempo real con personajes de IA.",
+      "Contenido Altamente Atractivo: Transforma imágenes estáticas en videos dinámicos y realistas parlantes.",
+      "Opciones Personalizables de Voz e Idioma: Ofrece soporte multilingüe y clonación de voz para contenido personalizado.",
+      "Características de Grado Profesional: Efectos de pantalla verde, video HD y síntesis de voz de alta calidad mejoran el valor de producción.",
+      "Capacidades en Expansión: Próxima podcastación de video y transmisión en vivo impulsada por IA la convierten en una plataforma preparada para el futuro."
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Meshcapade",
+    "description_es": "En el panorama rápidamente evolutivo de la creación digital, Meshcapade emerge como una plataforma de vanguardia que redefine la creación y animación de humanos digitales. Con sus modelos fundamentales que permiten a los humanos digitales ver, comprender y moverse, Meshcapade se destaca como una herramienta revolucionaria en el realm digital. Dirigido a profesionales en sectores de juegos, animación y realidad virtual, Meshcapade simplifica el proceso de crear avatares y animaciones realistas a partir de insumos simples como texto, video e imágenes.",
+    "features_es": [
+      "Movimiento desde Texto: Traduce instantáneamente movimientos escritos en animaciones, agilizando el proceso de animación.",
+      "Movimiento desde Video: Captura movimiento desde una sola cámara, añadiendo autenticidad y personalización a avatares digitales.",
+      "Forma Corporal desde Imágenes: Genera avatares desde imágenes individuales en cualquier pose, simplificando la creación de avatares.",
+      "API de Plataforma: Acceso extenso a API para integración perfecta en aplicaciones y flujos de trabajo.",
+      "Técnicas de Animación Innovadoras: Simplifica el proceso de animación con generación de movimiento desde texto y video.",
+      "Avatares Altamente Detallados: Algoritmos avanzados crean avatares realistas desde imágenes.",
+      "Integración Sin Problemas: La API de plataforma facilita la integración en flujos de trabajo existentes.",
+      "Interfaz Amigable para el Usuario: Diseño intuitivo que requiere conocimiento técnico mínimo.",
+      "Curva de Aprendizaje: Los usuarios nuevos pueden necesitar tiempo para comprender las características y mejores prácticas.",
+      "Requisitos de Hardware: Insumos de alta calidad pueden requerir hardware avanzado."
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Magnific AI Video Generator",
+    "description_es": "Magnific (anteriormente Freepik) AI Video Generator es parte de la plataforma creativa más amplia de Magnific que combina creación de imagen, video y audio en un solo entorno. Se enfoca en generación de video de texto a video e imagen a video impulsada por IA, respaldada por varios modelos de última generación, además de un escalador de video IA que lleva el metraje hasta 4K mientras añade o refina detalles inteligentemente.",
+    "features_es": [
+      "Generación de video multi-modelo: Genera videos cortos desde prompts de texto o imágenes usando modelos como Kling y WAN, con duraciones de aproximadamente 2 a 15 segundos y resoluciones hasta 1080p.",
+      "Flujo de trabajo asíncrono unificado y API: Envía trabajos de video, recibe un ID de tarea, luego consulta o usa webhooks para resultados, haciéndolo suitable tanto para la interfaz web como para integración en pipelines.",
+      "Escalado de video IA a 4K: Escala videos a 720p, 1K, 2K o 4K con controles para impulso de FPS, nitidez, grano y creatividad, más modos de procesamiento Estándar y Turbo.",
+      "Extras de plataforma creativa: Funciona dentro del ecosistema de Magnific que ofrece más de 20 herramientas de IA, controles precisos de cámara e iluminación, entornos 3D, una enorme biblioteca de activos y Espacios colaborativos para proyectos compartidos.",
+      "Calidad visual de alta gama: Acceso a modelos de video modernos y un escalador avanzado produce clips nítidos y detallados adecuados para salidas profesionales.",
+      "Flexibilidad para formato corto: Múltiples modelos y duraciones dan a los creadores opciones para teasers, anuncios, loops y estudios de movimiento sin cambiar de herramientas.",
+      "Control profundo sobre apariencia: Parámetros para resolución, tasa de frames, nitidez y detalle ayudan a evitar el aspecto genérico de IA que afecta a algunos competidores.",
+      "Ecosistema amigable para equipos: Espacios compartidos, colaboración en tiempo real y más de 250M de activos lo hacen atractivo para estudios y equipos empresariales que ya viven en Magnific.",
+      "Puede sentirse complejo al principio: Múltiples modelos, modos y controles de calidad crean una curva de aprendizaje, especialmente para usuarios casuales.",
+      "Enfoque en clips cortos: Las duraciones oficiales de los modelos llegan hasta aproximadamente 10 a 15 segundos, por lo que no es un reemplazo de editor de formato largo completo."
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Social Catfish Reverse Image Search",
+    "description_es": "Social Catfish Reverse Image Search es una herramienta de verificación de identidad que permite a las personas subir una foto para ver dónde aparece en línea y si está vinculada a otros perfiles o listados públicos. Está posicionada para la prevención de estafas, especialmente cuando una foto de perfil se siente sospechosa en aplicaciones de citas, plataformas sociales o mercados. El servicio también combina búsquedas de imágenes con otras entradas de búsqueda de personas como teléfono, correo electrónico y nombre de usuario, lo cual puede ayudar a conectar puntos más allá de una sola imagen.",
+    "features_es": [
+      "Búsqueda inversa de imagen: Sube una foto y busca coincidencias o apariciones relacionadas en la web y fuentes públicas, dirigida a detectar imágenes reutilizadas o robadas.",
+      "Búsqueda de identidad con múltiples insumos: Soporta búsquedas más allá de fotos, incluyendo nombre, correo electrónico, número de teléfono, nombre de usuario y dirección, lo cual ayuda a verificar a alguien desde cualquier detalle disponible.",
+      "Resultados estilo informe: Produce un informe de resultados que puede incluir pistas de identidad como nombres de usuario asociados y otros puntos de datos vinculados, dependiendo de lo que se encuentre.",
+      "Guía sobre estafas y catfishing: Incluye contenido educativo enfocado en seguridad en línea y patrones comunes de estafas, para que los usuarios puedan poner a prueba historias sospechosas.",
+      "Verificación inicial rápida: Ayuda a verificar rápidamente una foto antes de invertir tiempo, dinero o emociones.",
+      "Construido para búsquedas centradas en personas: Más adaptado para verificaciones de identidad que motores de búsqueda de imágenes generales que principalmente encuentran productos u objetos.",
+      "Múltiples caminos de búsqueda: Si la búsqueda de fotos es escasa, las búsquedas de correo electrónico, teléfono o nombre de usuario aún pueden revelar señales útiles.",
+      "Útil para detectar suplantación: Puede ayudar a creadores y pequeñas marcas a verificar si sus imágenes están siendo reutilizadas en perfiles falsos.",
+      "Calidad de resultados mixta: Algunos usuarios reportan coincidencias de imágenes débiles o irrelevantes, por lo que puede no encontrar confiablemente la fuente original.",
+      "Quejas de facturación y cancelación: Una porción de usuarios reportan confusión sobre cargos o dificultad para cancelar, por lo que vale la pena leer la letra pequeña y guardar recibos."
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Spotter Studio",
+    "description_es": "Spotter Studio es una suite innovadora todo-en-uno de ideación para YouTube diseñada para revolucionar la forma en que los creadores conceptualizan y producen su contenido. Adaptada específicamente para creadores de YouTube, Spotter Studio ofrece un conjunto completo de herramientas que simplifican los procesos de lluvia de ideas, investigación y planificación. Al integrar información avanzada basada en datos y una interfaz amigable, Spotter Studio aims to help creators generate more engaging video ideas, ultimately increasing their viewership and enhancing their creative process.",
+    "features_es": [
+      "Herramientas de Ideación Integradas: Spotter Studio ofrece un conjunto de herramientas que ayudan a los creadores a realizar lluvia de ideas y refinar ideas de video, asegurando que se mantengan fieles a su voz creativa.",
+      "Información Basada en Datos: La plataforma proporciona información poderosa que permite a los creadores descubrir nuevos conceptos que resuenan con su audiencia y atraen nuevos espectadores.",
+      "Gestión de Proyectos: Spotter Studio incluye características de gestión de tareas, seguimiento de proyectos y colaboración en equipo que agilizan el proceso de producción desde la pre-producción hasta el lanzamiento del video.",
+      "Experiencia Personalizada: La herramienta ofrece experiencias de ideación personalizadas basadas en el canal y estilo de un creador, haciéndola un activo valioso para creadores que buscan mejorar su estrategia de contenido.",
+      "Creatividad Mejorada: Spotter Studio actúa como un socio creativo, permitiendo a los creadores generar conceptos de video únicos y de alto rendimiento.",
+      "Eficiencia de Tiempo: La plataforma reduce significativamente el tiempo dedicado a la lluvia de ideas y planificación, permitiendo a los creadores enfocarse más en la producción de contenido.",
+      "Visibilidad Aumentada: Los usuarios han reportado un aumento del 49% en las vistas de video, gracias a la capacidad de la herramienta para optimizar la ideación de video.",
+      "Interfaz Amigable para el Usuario: El diseño intuitivo asegura una experiencia de usuario fluida, haciéndola accesible incluso para creadores menos expertos en tecnología.",
+      "Curva de Aprendizaje Inicial: Los usuarios nuevos pueden necesitar tiempo para utilizar completamente todas las características avanzadas de Spotter Studio.",
+      "Integración Limitada: Por ahora, Spotter Studio soporta principalmente creadores de YouTube, con integración limitada para otras plataformas."
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Copilot for Microsoft 365",
+    "description_es": "Copilot para Microsoft 365 es una herramienta de IA transformadora diseñada para integrarse perfectamente con el conjunto de aplicaciones de Microsoft 365, incluyendo aplicaciones como Word, Excel, PowerPoint, Outlook y Teams. Su funcionalidad principal gira en torno a utilizar modelos de lenguaje grandes (LLMs) para mejorar la productividad, creatividad y eficiencia en un entorno organizacional. Al analizar y aprovechar los datos de tu organización, Copilot para Microsoft 365 convierte palabras cotidianas en acciones poderosas, agilizando flujos de trabajo y automatizando tareas directamente dentro del familiar entorno de Microsoft.",
+    "features_es": [
+      "Asistencia en Tiempo Real: Proporciona sugerencias instantáneas y generación de contenido, mejorando la eficiencia del flujo de trabajo.",
+      "Integración con Aplicaciones de Microsoft 365: Funciona cohesionadamente con Word, Excel, PowerPoint, Outlook y Teams.",
+      "Automatización Inteligente: Automatiza tareas y procesos repetitivos, ahorrando tiempo valioso.",
+      "Personalización: Ofrece características y plugins adaptables para satisfacer necesidades organizacionales específicas.",
+      "Productividad Mejorada: Reduce significativamente el tiempo requerido para la creación de documentos y análisis de datos.",
+      "Integración Sin Problemas: Funciona sin problemas dentro del ecosistema de Microsoft 365, asegurando una experiencia de usuario unificada.",
+      "Interfaz Amigable para el Usuario: Diseño intuitivo que es fácil de navegar para usuarios de todos los niveles tecnológicos.",
+      "Escalabilidad: Adecuado para varios tamaños organizacionales, desde pequeñas empresas hasta grandes empresas.",
+      "Curva de Aprendizaje: Los usuarios nuevos pueden necesitar tiempo para utilizar completamente sus características avanzadas.",
+      "Dependencia del Ecosistema de Microsoft: Diseñado principalmente para usuarios profundamente integrados en el software de Microsoft."
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Rev",
+    "description_es": "Rev es una plataforma dinámica impulsada por IA diseñada para optimizar el proceso de conversión de audio y video a texto. Con un robusto conjunto de servicios que incluye transcripción humana y de IA, subtítulos y subtítulos globales, Rev atiende a una diversa gama de necesidades, asegurando alta precisión y eficiencia. Ideal para profesionales de varios sectores, Rev simplifica la gestión de contenido multimedia, haciéndolo accesible, buscable y más atractivo.",
+    "features_es": [
+      "Transcripciones de Alta Precisión: Ofrece hasta 99% de precisión con servicios de transcripción humana experta.",
+      "Subtítulos de IA y Humanos: Proporciona subtítulos generados por IA y producidos por humanos para mejorar la accesibilidad de video.",
+      "Subtítulos Globales: Soporta subtítulos en 17 idiomas, ayudando al contenido a alcanzar una audiencia mundial.",
+      "Velocidad y Eficiencia: Entrega transcripciones y subtítulos con tiempos de respuesta rápidos, often dentro de 12 horas.",
+      "Aplicación Móvil: Incluye una aplicación móvil para grabar y transcribir en movimiento, asegurando flexibilidad para los usuarios.",
+      "Ahorro de Tiempo: Reduce significativamente el tiempo requerido para transcribir audio y video.",
+      "Costo-Efectivo: Ofrece precios competitivos, con servicios de IA comenzando desde $0.25/minuto.",
+      "Mejoras de Accesibilidad: Subtítulos conformes con FCC y ADA hacen el contenido accesible para una audiencia más amplia.",
+      "Soporte de Idiomas: Amplio soporte de idiomas en subtítulos facilita el alcance global.",
+      "Curva de Aprendizaje: Los usuarios nuevos pueden necesitar tiempo para familiarizarse con los various servicios y características de la plataforma."
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Unreal Speech",
+    "description_es": "Unreal Speech es una herramienta de IA innovadora diseñada para revolucionar la forma en que creamos y consumimos contenido de audio. Como una plataforma avanzada de texto a voz (TTS), ofrece síntesis de voz realista, permitiendo a los usuarios transformar texto escrito en habla de sonido natural. Esta herramienta es perfecta para creadores de contenido, educadores y negocios que buscan mejorar sus experiencias de audio con voiceovers auténticos y atractivos. Unreal Speech simplifica el proceso de generar audio de alta calidad, haciéndolo accesible para una amplia gama de usuarios.",
+    "features_es": [
+      "Síntesis de Voz Realista: Utiliza algoritmos de IA de última generación para producir habla que imita de cerca la entonación y emoción humana.",
+      "Opciones de Voz Personalizada: Ofrece una variedad de voces y acentos para adaptar la salida de audio a tus necesidades específicas.",
+      "Conversión de Texto a Voz: Convierte texto en habla con notable claridad y precisión, ideal para audiolibros, podcasts y más.",
+      "Interfaz Amigable para el Usuario: Presenta un diseño intuitivo que hace fácil para usuarios de todos los niveles de habilidad generar contenido de audio de alta calidad.",
+      "Eficiencia de Tiempo: Reduce significativamente el tiempo requerido para crear voiceovers comparado con métodos tradicionales.",
+      "Costo-Efectivo: Proporciona una solución económica para producir contenido de audio de calidad profesional.",
+      "Aplicaciones Versátiles: Adecuado para una amplia gama de usos, desde materiales educativos hasta campañas de marketing.",
+      "Salida de Alta Calidad: Entrega audio claro y de sonido natural, mejorando la experiencia del oyente.",
+      "Curva de Aprendizaje Inicial: Algunos usuarios pueden necesitar tiempo para explorar todas las características avanzadas.",
+      "Integración Limitada: Actualmente, soporta un número limitado de plataformas de terceros."
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Pi",
+    "description_es": "Pi es una herramienta de IA innovadora diseñada para actuar como un asistente conversacional, ofreciendo a los usuarios una experiencia personalizada e interactiva. Esta herramienta está creada para individuos y profesionales que buscan un compañero de IA que proporcione respuestas consideradas y conscientes del contexto a través de una variedad de temas. Con su diseño centrado en el usuario, Pi simplifica el proceso de obtener información y comprometerse en conversaciones significativas, haciéndolo una herramienta versátil tanto para uso personal como profesional.",
+    "features_es": [
+      "Conversaciones Contextuales: Utiliza procesamiento avanzado de lenguaje natural para comprender y responder a las consultas de los usuarios de manera contextualmente relevante.",
+      "Personalización: Aprende de las interacciones para adaptar respuestas, ofreciendo una experiencia única para cada usuario.",
+      "Accesibilidad Multiplataforma: Disponible en múltiples dispositivos, asegurando integración perfecta en las rutinas diarias.",
+      "Aprendizaje Continuo: Continuamente actualizado con nuevos datos, mejorando sus habilidades conversacionales y manteniéndose relevante con las tendencias actuales.",
+      "Interacciones Atractivas: Proporciona a los usuarios conversaciones significativas y atractivas, mejorando la satisfacción del usuario.",
+      "Versatilidad: Útil para una amplia gama de temas, desde chats casuales hasta consultas profesionales.",
+      "Facilidad de Uso: Interfaz intuitiva que requiere configuración mínima, haciéndola accesible para todos los usuarios.",
+      "Adaptabilidad: Se adapta rápidamente a las preferencias del usuario, proporcionando una experiencia personalizada.",
+      "Limitaciones de Respuesta: Ocasionalmente puede proporcionar respuestas genéricas a consultas complejas.",
+      "Dependencia de Conectividad a Internet: Requiere una conexión a internet estable para un rendimiento óptimo."
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Luminar Neo",
+    "description_es": "Luminar Neo, desarrollado por Skylum, es un software de edición de fotos impulsado por IA e innovador diseñado para transformar la forma en que los fotógrafos, desde aficionados hasta profesionales, editan sus fotos. Con su interfaz amigable y un conjunto de herramientas impulsadas por IA, Luminar Neo simplifica tareas complejas de edición, permitiendo a los usuarios lograr resultados de calidad profesional con mínimo esfuerzo. Ya sea que estés buscando mejorar paisajes, retocar retratos o alterar creativamente imágenes, Luminar Neo ofrece un conjunto completo de herramientas para ayudarte a lograr tu visión de manera rápida y eficiente.",
+    "features_es": [
+      "Reemplazo de Cielo con IA: Detecta y reemplaza automáticamente el cielo en tus fotos, ajustando el horizonte e iluminación para coincidir con el nuevo cielo para ediciones perfectas.",
+      "Acento IA: Mejora imágenes ajustando múltiples parámetros como exposición, contraste y saturación con un solo control deslizante.",
+      "Piel IA: Detecta y mejora automáticamente la piel humana, removiendo imperfecciones para crear tonos de piel suaves y naturales.",
+      "Atmósfera IA: Añade efectos atmosféricos realistas como niebla, neblina o bruma, mejorando el estado de ánimo y profundidad de las fotos.",
+      "Eficiencia: Reduce el tiempo de edición de fotos significativamente al automatizar tareas complejas.",
+      "Facilidad de Uso: Interfaz intuitiva adecuada para usuarios de todos los niveles de habilidad, incluyendo principiantes.",
+      "Versatilidad: Ofrece una amplia gama de herramientas de edición para diferentes géneros de fotografía.",
+      "Resultados de Alta Calidad: Produce fotos de grado profesional con mínimo input y ajuste.",
+      "Dependencia Excesiva de IA: Puede limitar el control creativo para usuarios avanzados que prefieren ajustes manuales.",
+      "Uso Intensivo de Recursos: Requiere un sistema de computadora relativamente moderno para funcionar sin problemas."
+    ]
+  }
+]

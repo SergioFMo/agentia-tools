@@ -1,0 +1,74 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Magicflow",
+    "description_es": "Magicflow es una herramienta de automatización de flujo de trabajo impulsada por IA que permite a equipos y empresas crear procesos automatizados sin necesidad de programación. Diseñada para simplificar operaciones complejas, Magicflow conecta aplicaciones y servicios para automatizar tareas repetitivas, mejorando la eficiencia y reduciendo errores manuales.",
+    "features_es": [
+      "Automatización Visual: Crea flujos de trabajo automatizados mediante una interfaz visual de arrastrar y soltar, sin necesidad de escribir código.",
+      "Integraciones Amplias: Conecta con más de 100 aplicaciones populares incluyendo Google Workspace, Slack, Notion y muchas más.",
+      "Triggers y Acciones: Configura eventos disparadores y acciones automatizadas que se ejecutan cuando se cumplen condiciones específicas.",
+      "Plantillas Pre-diseñadas: Accede a una biblioteca de plantillas para automatizar procesos comunes como onboarding, seguimiento de clientes y gestión de tareas.",
+      "Colaboración en Equipo: Facilita el trabajo colaborativo permitiendo compartir y editar flujos de trabajo entre miembros del equipo."
+    ]
+  },
+  {
+    "id": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+    "name": "CheatGPT",
+    "description_es": "CheatGPT es una herramienta de asistencia académica impulsada por IA diseñada para ayudar a estudiantes a comprender conceptos complejos y resolver problemas de manera más eficiente. Ya seas que necesites ayuda con matemáticas, ciencias, idiomas o cualquier otra materia, CheatGPT proporciona explicaciones paso a paso y recursos de aprendizaje personalizados.",
+    "features_es": [
+      "Explicaciones Paso a Paso: Proporciona soluciones detalladas y comprensibles para problemas académicos complejos.",
+      "Tutoría Personalizada: Adaptándose al estilo de aprendizaje de cada estudiante, ofrece explicaciones personalizadas.",
+      "Soporte Multi-materia: Cubre una amplia gama de materias incluyendo matemáticas, física, química, biología, historia y idiomas.",
+      "Modo de Estudio: Incluye modos de práctica y evaluación para reforzar el aprendizaje y rastrear el progreso.",
+      "Acceso Offline: Permite descargar contenido para estudiar sin conexión a Internet."
+    ]
+  },
+  {
+    "id": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+    "name": "Box",
+    "description_es": "Box es una plataforma de gestión de contenido empresarial impulsada por IA que revoluciona la forma en que las organizaciones almacenan, comparten y colaboran en documentos. Con características avanzadas de IA, Box simplifica la organización de archivos, la búsqueda de contenido y la automatización de flujos de trabajo documental.",
+    "features_es": [
+      "Almacenamiento en la Nube: Espacio de almacenamiento seguro y escalable para todos tus archivos empresariales.",
+      "Colaboración en Tiempo Real: Trabaja simultáneamente en documentos con tu equipo con actualizaciones en tiempo real.",
+      "Búsqueda Inteligente con IA: Encuentra rápidamente cualquier archivo o contenido usando búsquedas semánticas impulsadas por IA.",
+      "Seguridad Empresarial: Cifrado de datos, controles de acceso granulares y cumplimiento con regulaciones como GDPR y HIPAA.",
+      "Integraciones Potentes: Conecta de manera fluida con herramientas como Microsoft 365, Google Workspace, Salesforce y muchas más."
+    ]
+  },
+  {
+    "id": "d4e5f6a7-b8c9-0123-defa-234567890123",
+    "name": "JungleAI",
+    "description_es": "JungleAI es una plataforma analítica avanzada que utiliza inteligencia artificial para transformar datos complejos en insights accionables. Diseñada para empresas que buscan optimizar sus operaciones, JungleAI ofrece análisis predictivo, visualización de datos y recomendaciones automatizadas basadas en machine learning.",
+    "features_es": [
+      "Análisis Predictivo: Utiliza modelos de machine learning para predecir tendencias futuras y comportamientos de mercado.",
+      "Visualización Intuitiva: Crea dashboards y gráficos interactivos que hacen los datos comprensibles para todos.",
+      "Alertas Inteligentes: Configura alertas automáticas cuando se detectan anomalías o cambios significativos en los datos.",
+      "Reportes Automatizados: Genera informes periódicos con insights clave y recomendaciones actionables.",
+      "Segmentación Avanzada: Divide audiencias o datos en segmentos específicos para análisis más detallados."
+    ]
+  },
+  {
+    "id": "e5f6a7b8-c9d0-1234-efab-345678901234",
+    "name": "Mexty",
+    "description_es": "Mexty es una herramienta de comunicación impulsada por IA que facilita la colaboración entre equipos multilingües. Con capacidades de traducción en tiempo real y transcripción de reuniones, Mexty rompe las barreras del idioma para permitir una comunicación fluida y productiva en entornos de trabajo globales.",
+    "features_es": [
+      "Traducción en Tiempo Real: Traduce conversaciones y mensajes instantáneamente durante reuniones y chats.",
+      "Transcripción Automática: Convierte audio de reuniones en texto escrito con precisión y velocidad.",
+      "Subtítulos en Vivo: Genera subtítulos durante presentaciones y videollamadas para mejorar la accesibilidad.",
+      "Glosarios Personalizados: Crea diccionarios de términos específicos de tu industria para traducciones más precisas.",
+      "Historial de Conversaciones: Guarda y busca transcripciones pasadas para referencia futura."
+    ]
+  },
+  {
+    "id": "f6a7b8c9-d0e1-2345-fabc-456789012345",
+    "name": "Tailor Brands",
+    "description_es": "Tailor Brands es una plataforma de diseño de marca impulsada por IA que permite a emprendedores y empresas crear identidades visuales profesionales sin necesidad de conocimientos de diseño. Desde logotipos hasta material de marca completo, Tailor Brands utiliza algoritmos de inteligencia artificial para generar diseños únicos y personalizados que reflejan la esencia de tu negocio.",
+    "features_es": [
+      "Generador de Logotipos IA: Crea logotipos profesionales y únicos en minutos basándose en las preferencias de tu marca.",
+      "Paleta de Colores Inteligente: Genera combinaciones de colores coherentes que representan la personalidad de tu marca.",
+      "Plantillas de Marca: Accede a cientos de plantillas para redes sociales, documentos y material promocional.",
+      "Mockups Automatizados: Visualiza tu logo en diferentes contextos como tarjetas de visita, camisetas y sitios web.",
+      "Paquete de Marca Completo: Descarga todos los activos necesarios incluyendo logotipos, tipografías y guías de estilo."
+    ]
+  }
+]

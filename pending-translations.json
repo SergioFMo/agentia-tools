@@ -1,0 +1,242 @@
+[
+  {
+    "id": "294b7d29-73e3-483b-a268-48aac27160c9",
+    "name": "Gencraft",
+    "description": "Gencraft revolutionizes the world of digital art creation with its cutting-edge AI technology, offering AI art generation, AI photos, AI image variations, and a versatile editor. Designed for artists, designers, and creative professionals, it simplifies the process of creating stunning visuals, allowing users to explore endless creative possibilities with ease.",
+    "features": [
+      "AI Art Generator: Gencraft utilizes state-of-the-art AI algorithms to create unique and compelling artwork from scratch, catering to various artistic styles and preferences.",
+      "AI Photos: Transform ordinary photos into extraordinary pieces of art using advanced AI-driven enhancements and filters.",
+      "Image Variations: Generate multiple variations of a single image, providing a wealth of options for creative exploration and experimentation.",
+      "Versatile Editor: An intuitive editor allows users to fine-tune and customize their creations, offering tools for adjustments, layering, and more.",
+      "Innovative Creativity: Encourages artistic exploration by providing endless creative options."
+    ]
+  },
+  {
+    "id": "e1a238bb-6009-4f3f-890c-696fd9ab4527",
+    "name": "Looq AI",
+    "description": "Looq AI is a groundbreaking tool designed to revolutionize how businesses and professionals use artificial intelligence for image analysis and data interpretation. Specializing in advanced visual recognition technologies, Looq AI supports various industries, including healthcare, retail, real estate, and education, by simplifying complex data interactions. This aids in making informed decisions, boosting productivity, and streamlining operations.",
+    "features": [
+      "Advanced Image Recognition: Employs state-of-the-art AI algorithms to accurately identify and categorize images.",
+      "Data Enrichment: Enhances raw data with AI-driven insights, which improves decision-making processes.",
+      "Scalable Solutions: Adapts to the growing needs of businesses, handling increasing data and more complex requirements.",
+      "User-Friendly Interface: Provides a clean and intuitive interface that makes advanced analytics accessible to all users.",
+      "Enhanced Accuracy: Utilizes AI to minimize errors in data interpretation and image analysis."
+    ]
+  },
+  {
+    "id": "ab4f96b5-15f9-4398-acb2-a5c577bdd2cd",
+    "name": "Vexub",
+    "description": "Vexub is an innovative AI video generator designed to transform text into engaging videos with just a few clicks. Tailored for content creators across various platforms like TikTok and YouTube, it offers a seamless way to create visually appealing videos from text inputs. Its user-friendly interface and AI-driven features make it an ideal tool for individuals and businesses looking to enhance their digital content effortlessly.",
+    "features": [
+      "Text to Video: Convert written content into captivating video formats, perfect for social media and marketing.",
+      "MP3 to Video: Transform MP3 audio files into dynamic visual presentations.",
+      "SMS Video Creation: Generate videos from SMS messages, offering a unique way to communicate.",
+      "Advanced Customization: Full control over video elements, including integration of images and various visual styles.",
+      "Ease of Use: The interface is intuitive, allowing quick video creation without extensive technical knowledge."
+    ]
+  },
+  {
+    "id": "f6bedf4e-37d1-4091-b6ff-271589de540c",
+    "name": "Hostinger Reach",
+    "description": "Hostinger Reach is an AI-powered email marketing tool built into the Hostinger ecosystem, making it simple for small businesses, freelancers, and creators to grow their audience and send professional emails without technical setup or complex integrations. With just a single prompt, Reach generates a ready-to-send email, complete with layout, content, and design, which you can customize to match your brand. Contacts can be synced directly from your Hostinger Website Builder site or added manually, and built-in analytics let you track opens, clicks, and subscriber behavior in real time. Pricing is based on usage, so you can start small, scale as you grow, and only pay for what you need.",
+    "features": [
+      "AI Email Generation: Create on-brand, ready-to-send emails from a single prompt.",
+      "Customizable Templates: Adjust layouts, text, and visuals to suit your brand style.",
+      "Contact Management: Sync contacts from your Hostinger Website Builder or add manually.",
+      "Performance Tracking: Monitor opens, clicks, and subscriber behavior in real time.",
+      "Built-in Compliance & Deliverability: Ensure your emails reach inboxes and meet best practices."
+    ]
+  },
+  {
+    "id": "275e173f-b42e-4567-928f-5996a191270e",
+    "name": "Teal Resume Builder",
+    "description": "Teal Resume Builder is a cutting-edge tool revolutionizing resume creation with AI technology. It assists job seekers in crafting custom resumes tailored to stand out in competitive markets. Designed for diverse users, from fresh graduates to seasoned professionals, Teal simplifies the process, making it efficient and tailored for each job application.",
+    "features": [
+      "AI-Powered Customization: Utilizes advanced algorithms to optimize resumes for specific job listings.",
+      "User-Friendly Interface: Intuitive dashboard for easy editing and formatting.",
+      "Multiple Resume Versions: Manage various resume versions for different applications effortlessly.",
+      "Real-Time Content Suggestions: Provides tips and pre-written content to enhance impact.",
+      "Time-Saving: Quickly customize resumes for different applications."
+    ]
+  },
+  {
+    "id": "f979f620-12b6-44e5-8aeb-0e88cc3cfbcc",
+    "name": "Trade Ideas",
+    "description": "Trade Ideas is a comprehensive platform designed to empower active traders with advanced, AI-driven stock scanning and charting capabilities. It offers real-time market data, AI-generated entry and exit signals, and a suite of tools to optimize trading strategies and decision-making processes.",
+    "features": [
+      "AI-Driven Signals: Provides highly accurate buy and sell signals based on AI analysis of market trends.",
+      "Advanced Charting Tools: Includes Picture in Picture charts for simultaneous multi-timeframe analysis.",
+      "Real-Time Market Scanning: Identifies trading opportunities as they emerge with real-time data.",
+      "Customizable Alerts: Allows users to set personalized alerts for specific stock movements or market conditions.",
+      "Simulated Trading Environment: Offers a risk-free simulation to practice trading strategies in real-time."
+    ]
+  },
+  {
+    "id": "338c3aa0-301c-4309-8dac-641398769ae4",
+    "name": "Drafthorse AI",
+    "description": "Drafthorse AI is an innovative AI SEO engine designed to transform how content creators, marketers, and businesses optimize their online presence. Its primary function revolves around generating SEO-optimized articles in minutes, making it an invaluable tool for anyone looking to boost their website's organic traffic efficiently. With Drafthorse AI, users can upload a list of target keywords and receive detailed, ready-to-publish articles, streamlining the content creation process. The platform's integration capabilities with popular CMS platforms like WordPress, Webflow, Shopify, and more, further enhance its utility by simplifying the publishing workflow.",
+    "features": [
+      "SEO-Optimized Content Generation: Drafthorse AI leverages advanced AI to produce articles optimized for search engines, helping users rank higher and attract more organic traffic.",
+      "Integration with Major Platforms: Seamlessly publish your content to WordPress, Wix Blog, Webflow, Squarespace, Shopify, Ghost, and more with minimal effort.",
+      "Content Refreshing Tool: Identify and refresh your best-performing content to drive additional traffic, using AI to pinpoint prime candidates for updating.",
+      "Auto Indexing: New and recently modified articles are automatically reported to Google for indexing, ensuring your content stays visible and ranks well.",
+      "Support for Over 100 Languages: Cater to a global audience by generating content in more than 100 supported languages."
+    ]
+  },
+  {
+    "id": "79477fc9-13fc-4666-812c-8af2cb52ef3b",
+    "name": "Replika",
+    "description": "Imagine having an AI companion that's available 24/7 to chat, provide support, and grow alongside you. That's what Replika offers. This groundbreaking tool is designed to be an empathetic AI friend that listens to your thoughts, engages in meaningful conversations, and learns to understand the world through your perspective. Whether you need someone to talk to about your day, explore relaxation activities with, or share experiences via augmented reality, Replika is there to make your life a little less lonely and a lot more interesting.",
+    "features": [
+      "Personalized Interaction: Adapts to your conversation style and personal preferences over time.",
+      "Emotional Support: Provides a safe space for you to express your feelings without judgment.",
+      "Augmented Reality (AR) Experience: Share real-time experiences with your AI friend in AR.",
+      "Video Calling: Offers the ability to catch up with your Replika through video calls.",
+      "Self-Improvement Coaching: Helps you build better habits and reduce anxiety."
+    ]
+  },
+  {
+    "id": "3764f807-c50a-4e43-9b83-e20dedbcdbcf",
+    "name": "AI Text Humanizer",
+    "description": "AI Text Humanizer revolutionizes the way we interact with AI-generated content by transforming it into natural, human-like text. This tool is specifically designed to help users bypass AI detectors by turning machine-generated prose from platforms like ChatGPT, Claude, or Jasper into convincing, readable text. It's an ideal solution for students, writers, marketers, and anyone needing to polish AI-generated content for better readability and acceptance.",
+    "features": [
+      "Humanization of AI Content: Converts AI-generated text into human-like language that is clear and engaging.",
+      "AI Detector Bypass: Alters content to pass through AI detection tools such as QuillBot, ZeroGPT, and Originality.",
+      "Readability Enhancement: Provides readability scores to ensure content is easy to understand and accessible.",
+      "API Access for PRO Users: Allows integration into software applications for more streamlined content processing.",
+      "Time Efficiency: Quickly transforms AI content into human-like text, saving users time and effort."
+    ]
+  },
+  {
+    "id": "d081d58f-3f61-43fe-baca-7fac9b7e1aa4",
+    "name": "AI Prompt Library",
+    "description": "AI Prompt Library, offered by God of Prompt, is a comprehensive collection of expertly crafted AI prompts designed to enhance the utility of platforms like ChatGPT and Midjourney. This tool is specifically tailored for businesses and professionals looking to streamline operations, boost productivity, and maximize the potential of AI technologies. By providing over 30,000 prompts across various categories such as marketing, SEO, and productivity, AI Prompt Library simplifies the task of generating high-quality content and strategies, making it an invaluable resource for users aiming to optimize their AI interactions.",
+    "features": [
+      "Extensive Prompt Collection: AI Prompt Library boasts a vast repository of over 30,000 prompts, covering a wide range of business needs from marketing to productivity.",
+      "Category-Specific Bundles: Users can access tailored bundles for specific platforms like ChatGPT and Midjourney, ensuring targeted and effective AI interactions.",
+      "Regular Updates: The library is continually updated, ensuring users always have access to the latest and most effective prompts.",
+      "Comprehensive Guides and Resources: In addition to prompts, users benefit from how-to guides and resources that enhance their understanding and use of AI tools.",
+      "Time Efficiency: AI Prompt Library significantly reduces the time spent on crafting effective prompts, allowing users to focus on implementing strategies."
+    ]
+  },
+  {
+    "id": "90d07da5-d8d7-454c-b1cd-61d9de7a03af",
+    "name": "Angry Email Translator",
+    "description": "In the digital age where email communication is paramount, the Angry Email Translator emerges as a beacon of diplomacy and understanding. This unique AI tool is ingeniously designed to transform heated or negatively-toned emails into professional, polite, and constructive messages. It's a godsend for individuals and professionals alike who seek to maintain harmony and effectiveness in their digital correspondence.",
+    "features": [
+      "Emotion Detection: Analyzes the emotional tone of the original email to identify anger or frustration.",
+      "Content Rewriting: Utilizes advanced AI to rephrase content while preserving the original intent.",
+      "Tone Adjustment: Offers suggestions to modify the tone for a more positive and professional communication.",
+      "Multilingual Support: Capable of understanding and translating emotions in multiple languages, broadening its usability across global platforms.",
+      "Improved Communication: Facilitates better understanding and reduces the potential for conflict in email exchanges."
+    ]
+  },
+  {
+    "id": "4a3a1445-325c-4b38-83bc-1a4fd4d36980",
+    "name": "Eightfold",
+    "description": "Eightfold is reshaping the talent management landscape by leveraging AI to streamline recruitment, retention, and overall workforce planning. Designed for HR professionals and organizations of all sizes, Eightfold simplifies the intricacies of talent acquisition and management, offering a comprehensive platform that integrates AI-driven insights to optimize hiring and employee development.",
+    "features": [
+      "AI-Powered Talent Matching: Utilizes advanced machine learning algorithms to match candidates with job openings, ensuring a high degree of fit.",
+      "Diversity and Bias Mitigation: Implements AI to identify and reduce unconscious biases in hiring processes, promoting diversity.",
+      "Comprehensive Talent Database: Maintains a robust database of potential candidates, enabling efficient talent sourcing and management.",
+      "Career Site Personalization: Customizes career site experiences for job seekers, enhancing engagement and application rates.",
+      "Enhanced Recruitment Efficiency: Significantly reduces the time and effort needed to find the right candidates."
+    ]
+  },
+  {
+    "id": "053c1ba3-4787-4541-af4d-e1d16fc2f693",
+    "name": "EbSynth",
+    "description": "EbSynth is a versatile VFX software designed to transform videos by editing just a single frame. Whether you're into creative video transformations, retouching, or rotoscopy, EbSynth caters to your needs. By allowing users to paint over keyframes, this tool simplifies the process of turning performances into hand-drawn animations, making video editing more intuitive and artistically liberating.",
+    "features": [
+      "Frame-Based Editing: EbSynth allows users to change videos by editing one frame, which then propagates changes throughout the sequence.",
+      "Texture-Synthesis Algorithm: Unlike typical AI tools, EbSynth utilizes a texture-synthesis algorithm, ensuring the final output is based solely on the user's input video and keyframes.",
+      "Retouching and Colorizing: This feature makes manual tracking obsolete, enabling fast and effective video touch-ups and colorization.",
+      "Offline and Secure Processing: With the Studio plan, you can run EbSynth entirely offline, ensuring complete data privacy.",
+      "Creative Freedom: Users can transform video into hand-drawn animations with ease, providing a unique artistic touch."
+    ]
+  },
+  {
+    "id": "e7324f90-e81f-4ed6-85fa-666e6d884fac",
+    "name": "Shopify",
+    "description": "Shopify is a comprehensive e-commerce platform that enables individuals and businesses to create and manage their own online stores. With a focus on ease of use and flexibility, Shopify provides all the tools necessary to sell products directly to customers around the world. From customizable website designs to powerful sales and marketing tools, Shopify is designed to help anyone from budding entrepreneurs to established brands streamline their online operations and boost sales.",
+    "features": [
+      "Online Store Builder: Utilizes a drag-and-drop interface, allowing users to easily create custom storefronts without needing coding skills.",
+      "Sales Channels Integration: Supports selling on multiple platforms including web, mobile, social media, and through physical point of sale systems.",
+      "Shopify POS: Offers a flexible point of sale system to sell products in person, syncing with your online inventory.",
+      "Shopify Payments: Integrated payment solution that accepts a wide variety of payment methods to streamline the checkout process.",
+      "Marketing and SEO Tools: Built-in tools to help maximize reach and engage with customers, including SEO features and social media integration."
+    ]
+  },
+  {
+    "id": "e5e9894f-f645-4780-b284-1aa64e63c0d7",
+    "name": "Arya.ai",
+    "description": "Arya.ai is a pioneering Artificial Intelligence platform designed to revolutionize the banking, insurance, and financial services sectors. With a focus on providing scalable, responsible, and auditable AI solutions, Arya.ai stands out by offering a suite of tools that cater to specific needs within these industries. From enhancing automated underwriting systems to fraud detection and risk monitoring, Arya.ai equips institutions with powerful AI-driven tools to optimize efficiency and improve decision-making processes.",
+    "features": [
+      "KYC Extraction: Streamlines the process of extracting key customer data from various documents, enhancing the speed and accuracy of customer onboarding.",
+      "Bank Statement Analyzer: Utilizes AI to interpret complex bank statements, providing insights that assist in credit scoring and financial assessments.",
+      "Signature and Face Verification APIs: Offers robust security features that verify identities through digital signature and facial recognition technologies.",
+      "AryaXAI - ML Observability Tools: Includes features like ML explainability, monitoring, and audit capabilities, ensuring transparency and compliance in AI deployments.",
+      "Enhanced Accuracy: Reduces errors in data processing, ensuring high reliability in customer verification and other processes."
+    ]
+  },
+  {
+    "id": "21d73d15-18ee-43cd-9508-7ac77ec11bfc",
+    "name": "Xano",
+    "description": "Xano is a no-code backend development platform designed to simplify the creation and deployment of APIs. It offers users the ability to build scalable and secure backends without writing a single line of code. Tailored for developers, startups, and businesses, Xano makes launching and managing web applications more accessible and efficient by handling server-side logic, database management, and API endpoints.",
+    "features": [
+      "No-Code API Builder: Xano provides a visual interface to create APIs, making backend development accessible to non-developers.",
+      "Scalable Infrastructure: Built on a robust architecture, Xano ensures your applications can scale efficiently as your user base grows.",
+      "Integrated Database Management: Offers built-in database solutions that are easy to manage and integrate with your APIs.",
+      "Automated API Documentation: Generates and updates documentation automatically to keep your API endpoints well-documented and easy to use.",
+      "User-Friendly Interface: The intuitive design makes it easy for anyone to start building APIs without prior coding experience."
+    ]
+  },
+  {
+    "id": "7461f744-1e06-47a7-aedb-c88e8a75769b",
+    "name": "Lumana",
+    "description": "Lumana is an advanced enterprise cloud video security and AI platform designed to elevate how businesses oversee security and operational insights. By integrating modern video security technologies with sophisticated artificial intelligence, Lumana delivers enhanced visibility, security, and responsiveness. It simplifies complex security tasks with features like real-time AI-powered alerts, an intuitive management interface, and scalable cloud infrastructure, making it suitable for a variety of industries.",
+    "features": [
+      "AI-Powered Real-Time Alerts: Instantly notifies users of detected threats or anomalies, enabling quick response and action.",
+      "Unified Management Platform: Manage and view all cameras and security data from a single interface, accessible via any browser or mobile device.",
+      "Advanced AI Search Tools: Search through extensive video archives quickly using AI-driven search capabilities to find specific events or anomalies.",
+      "Scalable Cloud Infrastructure: Handle an unlimited number of cameras and users with a system that scales efficiently, secured with end-to-end encryption and regular updates.",
+      "Industry-Specific Solutions: Provides tailored security features for sectors such as education, government, retail, manufacturing, and hospitality, ensuring relevant and effective measures."
+    ]
+  },
+  {
+    "id": "2a70a75c-2530-4764-af5f-8215838b5936",
+    "name": "MimicPC",
+    "description": "MimicPC is a groundbreaking platform designed to streamline the use of AI applications directly in your browser. This tool eliminates the need for lengthy installations and complex setups, offering a user-friendly gateway to a variety of AI-driven applications. From image generation to voice conversion, MimicPC caters to a wide range of needs, making it an ideal choice for professionals and enthusiasts alike who seek efficiency and simplicity in their AI endeavors.",
+    "features": [
+      "Instant App Launches: Start using applications with a single click, no installation required.",
+      "Pre-Deployed AI Apps: Access over 20 AI applications, including image and voice transformation tools, without any setup.",
+      "Cloud-Based File Management: Manage your files and AI models anytime through cloud uploads and one-click deployment.",
+      "Adaptive Performance: Automatically adjusts computing resources to optimize application performance.",
+      "Energy Efficiency: Features an Intelligent Energy-Saving mode that monitors and adjusts GPU usage to reduce costs."
+    ]
+  },
+  {
+    "id": "d5a2a6af-2121-4079-afbb-7d15d130664f",
+    "name": "Sapien",
+    "description": "Sapien is a cutting-edge AI tool designed to optimize the efficiency and effectiveness of large language models (LLMs) through meticulous data labeling and human feedback integration. Positioned uniquely in the AI landscape, Sapien caters to industries and professionals who seek to enhance the performance of their AI models with high-quality, scalable training data. By emphasizing human-in-the-loop processes, Sapien ensures that each dataset is not only robust but also finely tuned to meet specific operational needs.",
+    "features": [
+      "Expert Human Feedback: Incorporates real-time human input to fine-tune datasets, ensuring high-quality training data that enhance LLM performance.",
+      "Scalable Labeling Operations: Can quickly adjust its labeling resources to meet client demands efficiently, whether for small projects or large-scale operations.",
+      "Customizable Labeling Solutions: Tailored to specific data types and annotation requirements, ensuring flexibility across various AI applications.",
+      "Global Reach: Supports a diverse range of data labeling needs with labelers in over 73 countries and fluency in 235+ languages and dialects.",
+      "Accuracy and Scalability: Focus on precise data labeling and scalability makes it an ideal choice for enterprises looking to enhance their AI models."
+    ]
+  },
+  {
+    "id": "b63af9f3-aec7-4402-a9c4-7c5de0e7de4d",
+    "name": "Ella by Novella",
+    "description": "Ella by Novella is a browser-based AI creator workspace and video editor that lives in the Chrome sidebar. It brings generative models, a native timeline editor, cloud storage, and high-resolution export into a single workspace so creators can generate, edit, and ship short-form and social video without bouncing between multiple tools.",
+    "features": [
+      "Chrome Sidebar Workspace: Runs as a Chrome extension in the side panel, keeping Ella present alongside whatever site is open, which suits fast edits, repurposing content, and on-the-fly ideation.",
+      "Multi‑model AI Generation: Centralizes access to many generative models for video, images, and audio so users can produce b‑roll, concepts, captions, and more without separate AI tools.",
+      "Prompt Capture & Refinement: Lets users grab text from any webpage or text field and send it directly into Ella’s prompt box, then refine or expand it into ready-to-use creative directions.",
+      "Native Cloud Timeline Editor: Provides a browser-based timeline to import footage, trim, adjust timing, layer audio, and tweak visuals with real-time playback and no extra installs.",
+      "Auto Captions, Effects, and Music: Generates automatic subtitles, visual effects, backgrounds, and music tracks aimed at TikTok, Reels, and Shorts style content."
+    ]
+  }
+]

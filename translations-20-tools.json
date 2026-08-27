@@ -1,0 +1,452 @@
+[
+  {
+    "id": "18d01dcd-5aa1-4cfd-ae1c-02087c8966fb",
+    "name": "Midjourney Prompt Helper",
+    "tagline_es": "Domina Midjourney con prompts optimizados",
+    "use_cases_es": [
+      "Digital Artists: Exploring new artistic styles and effects.",
+      "Social Media Content Creators: Crafting unique visuals for posts and campaigns.",
+      "Graphic Designers: Enhancing design processes with AI-generated imagery.",
+      "Educators and Students: Using the tool for teaching AI and creative design.",
+      "Uncommon Use Cases: Game developers for concept art generation; Writers for visualizing scenes and characters."
+    ],
+    "pros_es": [
+      "Enhanced Creativity: Empowers users to experiment with various styles and settings without memorizing commands.",
+      "Time-Saving: Reduces the time spent on crafting complex prompts.",
+      "Convenient Organization: Helps users track and reuse prompts efficiently.",
+      "Accessibility: Streamlines the MidJourney experience for users of all skill levels."
+    ],
+    "cons_es": [
+      "Learning Curve: New users may need time to fully grasp and utilize all features effectively.",
+      "Dependency on MidJourney Bot: Its usefulness is tied directly to the MidJourney platform.",
+      "Online Requirement: Requires an internet connection to access and use features."
+    ]
+  },
+  {
+    "id": "ca4650ee-a7bd-4f1d-9f17-8633617cf0e1",
+    "name": "AI/ML API",
+    "tagline_es": "Accede a modelos de IA avanzada vía API",
+    "use_cases_es": [
+      "Software Developers: Integrating advanced AI functionalities into applications and services.",
+      "Tech Startups: Innovating new products and services by leveraging state-of-the-art AI models.",
+      "Data Scientists: Enhancing analytical capabilities and data processing with machine learning models.",
+      "Educational Institutions: Facilitating research and learning projects with accessible AI technologies.",
+      "Creative Industries: Utilizing AI for generating content, enhancing design, and driving creativity."
+    ],
+    "pros_es": [
+      "Scalability: Seamlessly scales to meet project demands, supporting both small-scale prototypes and large-scale applications.",
+      "Developer-Friendly: Offers comprehensive documentation and developer tools, making the platform accessible to both novice and experienced programmers.",
+      "Cost-Effective: Provides a competitive pricing model, making advanced AI accessible without significant investment.",
+      "High Performance: Delivers fast, reliable AI processing capabilities, minimizing latency and maximizing efficiency."
+    ],
+    "cons_es": [
+      "Learning Curve: The vast array of options and capabilities may require a learning period for new users.",
+      "Integration Effort: While integration is streamlined, adapting certain models to highly specific use cases can require additional development work."
+    ]
+  },
+  {
+    "id": "b1c8c6bd-4338-42ae-8d59-b08bbfdd28e7",
+    "name": "Airbrush",
+    "tagline_es": "Genera headshots profesionales con IA",
+    "use_cases_es": [
+      "Photographers: Leveraging the tool for efficient and professional photo editing.",
+      "Social Media Influencers: Using it to enhance and perfect images for engaging online content.",
+      "Creative Professionals: Employing the tool for versatile editing in various creative projects.",
+      "Marketing Teams: Utilizing the tool for producing high-quality visual content for campaigns.",
+      "Uncommon Use Cases: Adopted by educational institutions for teaching digital content creation; used by fashion designers for visualizing garment designs on models."
+    ],
+    "pros_es": [
+      "User-Friendly Interface: The intuitive design makes it accessible for users of all skill levels, from beginners to professionals.",
+      "Time Efficiency: Significantly reduces the time required for photo editing, allowing for quicker turnarounds.",
+      "Cost-Effective: Offers powerful editing tools without the hefty price tag associated with traditional software.",
+      "Versatile Tools: Provides a wide range of features that cater to various editing needs, from simple retouches to complex transformations."
+    ],
+    "cons_es": [
+      "Limited Free Features: Some advanced functionalities require a paid subscription for full access.",
+      "Initial Learning Curve: Users may need time to explore and become comfortable with all available tools.",
+      "Internet Dependency: Online tools require a stable internet connection for optimal performance."
+    ]
+  },
+  {
+    "id": "3119c32c-b1a8-4e75-88e0-a60f65e54c78",
+    "name": "GetFloorPlan",
+    "tagline_es": "Convierte diseños en planos 3D automáticos",
+    "use_cases_es": [
+      "Real Estate Agents: Utilizing the tool to create floor plans for property listings quickly.",
+      "Interior Designers: Employing the tool to visualize design changes and present ideas to clients.",
+      "Construction Professionals: Leveraging the tool to draft initial floor plans for new building projects.",
+      "Homeowners: Using the tool for planning home renovations or visualizing potential real estate purchases.",
+      "Uncommon Use Cases: Event planners creating detailed layouts for venues; Educational institutions using the tool for classroom or campus planning."
+    ],
+    "pros_es": [
+      "Efficiency: Saves time by automating the floor plan creation process, allowing for quick iterations.",
+      "Accuracy: Delivers precise measurements and representations, essential for planning and construction.",
+      "User-Friendly: Simplistic interface that's easy to navigate, making it accessible to users of all skill levels.",
+      "Cost-Effective: Provides a cost-saving solution compared to traditional floor plan drafting methods."
+    ],
+    "cons_es": [
+      "Learning Curve: New users may need some time to get acquainted with all the features and functionalities.",
+      "Internet Dependency: The tool requires an internet connection to function, limiting offline accessibility.",
+      "Browser-Based Limitations: The performance might be contingent on the browser used and its compatibility with JavaScript."
+    ]
+  },
+  {
+    "id": "6ba9f76a-2145-460c-88b5-54c57441b97c",
+    "name": "Otio AI",
+    "tagline_es": "Acelera tu investigación y escritura con IA",
+    "use_cases_es": [
+      "Investigadores: Leveraging Otio AI to extract insights from academic papers and streamline their research processes.",
+      "Estudiantes: Utilizing the tool for summarizing textbooks and academic articles, aiding in study and thesis work.",
+      "Analysts: Employing Otio AI to automate data analysis and report generation, enhancing productivity.",
+      "Content Creators: Using the AI text editor to draft, edit, and refine content efficiently."
+    ],
+    "pros_es": [
+      "Time Efficiency: Significantly reduces the time required to summarize and understand large volumes of information.",
+      "User-Friendly Interface: Intuitive design makes it easy for users to navigate and utilize the tool effectively.",
+      "Customization: Offers extensive customization options for automating research workflows, making it adaptable to various needs.",
+      "High Accuracy: Provides reliable summaries and insights grounded in specific documents and sources provided by the user."
+    ],
+    "cons_es": [
+      "Initial Learning Curve: Some users may find it challenging to master the advanced features initially.",
+      "Limited Integration: Currently, the tool supports a limited number of third-party platforms for integration."
+    ]
+  },
+  {
+    "id": "35f4eb6c-14fc-4115-8b11-53908524cee5",
+    "name": "Rows AI",
+    "tagline_es": "Analiza hojas de cálculo con inteligencia artificial",
+    "use_cases_es": [
+      "Business Analysts: For generating insights and reports from complex datasets.",
+      "Marketing Teams: To execute and plan marketing campaigns with AI-generated content.",
+      "Sales Professionals: Utilizing AI to clean lead lists and automate data entry tasks.",
+      "Data Scientists: Leveraging the tool for advanced data analysis and modeling.",
+      "Uncommon Use Cases: Educational institutions incorporate Rows AI for teaching data analysis; Non-profits use it for donor data management and campaign planning."
+    ],
+    "pros_es": [
+      "Enhanced Productivity: Dramatically reduces the time spent on data analysis and report generation.",
+      "User-Friendly Interface: Designed for ease of use, making advanced data analysis accessible to all proficiency levels.",
+      "Seamless Integrations: Offers seamless connections to various tools, enhancing workflow and data synchronization.",
+      "Cost-Effective: With a free tier available, it provides powerful AI analysis tools without a hefty price tag."
+    ],
+    "cons_es": [
+      "Learning Curve: New users may need time to fully grasp the integration of AI capabilities with spreadsheet functionalities.",
+      "Limited Free Tier: Some advanced features and integrations are reserved for premium subscriptions."
+    ]
+  },
+  {
+    "id": "af81ffe2-4f02-4af4-9efa-a9b4fa2eca26",
+    "name": "Tabnine",
+    "tagline_es": "Autocompleta código con IA contextual",
+    "use_cases_es": [
+      "Software Development Companies: Streamlining the coding process for faster project turnaround.",
+      "Freelance Developers: Enhancing productivity when working on diverse projects.",
+      "Educational Institutions: Assisting students in learning coding practices and standards.",
+      "AI Research Teams: Incorporating Tabnine for developing cutting-edge software applications.",
+      "Uncommon Use Cases: Non-profit organizations using Tabnine to maintain their websites; bloggers integrating Tabnine to develop custom plugins for their platforms."
+    ],
+    "pros_es": [
+      "Enhanced Productivity: With Tabnine, I've noticed a significant reduction in the time it takes to write code, thanks to its intelligent suggestions.",
+      "Ease of Use: The tool is user-friendly and integrates effortlessly into the coding workflow.",
+      "Privacy and Security: Tabnine's commitment to privacy means you don't have to worry about sensitive code being exposed.",
+      "Customization: The ability to tailor the AI to your specific coding standards is a huge plus."
+    ],
+    "cons_es": [
+      "Learning Curve: New users may need time to get accustomed to the AI's suggestions and integrate them into their coding process.",
+      "Dependence on Internet: For the best performance, a stable internet connection is required, which might be a limitation in some scenarios.",
+      "Resource Usage: Depending on the complexity of the project, Tabnine could potentially use a significant amount of system resources."
+    ]
+  },
+  {
+    "id": "3142960a-f15b-439d-9f83-b2e4dabb8788",
+    "name": "Notion AI",
+    "tagline_es": "Potencia Notion con inteligencia artificial",
+    "use_cases_es": [
+      "Corporate Teams: Leveraging Notion AI for enhancing productivity in project management and team communication.",
+      "Freelancers: Using the tool to streamline content creation and client communication.",
+      "Educational Institutions: Employing Notion AI for organizing academic resources and facilitating collaborative projects.",
+      "Startups: Utilizing the AI for efficient knowledge management and operational scaling.",
+      "Uncommon Use Cases: Adopted by non-profit organizations to manage volunteer data and engagement; used by research groups for rapid literature analysis and synthesis."
+    ],
+    "pros_es": [
+      "Seamless Integration: Notion AI's deep integration with the Notion platform eliminates the need to switch between multiple apps, saving time and reducing complexity.",
+      "Versatility: Supports multiple languages and can handle various document types, making it adaptable to different industries and user needs.",
+      "Enhanced Collaboration: Facilitates team communication and project updates, streamlining collaboration and ensuring everyone is on the same page.",
+      "Data Privacy: Notion AI emphasizes data security with encryption and compliance with GDPR and CCPA, ensuring user data is protected."
+    ],
+    "cons_es": [
+      "Learning Curve: While user-friendly, new users may require some time to fully understand and utilize all the advanced features.",
+      "Limited Free Features: The free trial does not include all functionalities, which may require users to subscribe for full access.",
+      "Dependence on Notion Ecosystem: To fully benefit from Notion AI, users need to be embedded within the Notion platform, which may not suit those using multiple disparate tools."
+    ]
+  },
+  {
+    "id": "190ac0dc-cd9c-4814-83d9-1461ecead819",
+    "name": "Scribble Diffusion",
+    "tagline_es": "Transforma bocetos en imágenes con IA",
+    "use_cases_es": [],
+    "pros_es": [
+      "Enhances Creativity: Enables users to bring their imaginative concepts to life with ease.",
+      "Time-Saving: Reduces the amount of time required to create detailed images from sketches.",
+      "Cost-Effective: Being an open-source tool, it is available for free, making advanced digital art accessible to everyone.",
+      "Community Support: Benefits from the contributions of a global community, continuously improving and evolving."
+    ],
+    "cons_es": [
+      "Requires Basic Understanding: Users need a fundamental grasp of digital art concepts to maximize the tool’s potential.",
+      "Dependent on Input Quality: The quality of the output heavily relies on the clarity and detail of the initial sketch.",
+      "Limited to Digital Art: Primarily focused on digital image generation, which may not cater to all artistic needs."
+    ]
+  },
+  {
+    "id": "aea55983-3dcb-4e15-9295-f72e0c0808cd",
+    "name": "Tely AI",
+    "tagline_es": "Accede a modelos de IA avanzada vía API",
+    "use_cases_es": [
+      "Startups and Small Businesses: For those looking to grow their presence without a hefty marketing budget.",
+      "Tech Companies: Especially those needing to produce high-quality technical content that meets industry standards.",
+      "B2B Service Providers: Utilizing Tely AI to generate content that drives lead generation and sales.",
+      "Content Marketers: Professionals looking for an efficient way to maintain a consistent and impactful content strategy.",
+      "Uncommon Use Cases: Educational institutions leveraging Tely AI for course material creation; Non-profits using it to communicate their mission effectively."
+    ],
+    "pros_es": [
+      "Significant Cost Reduction: Reduces customer acquisition cost by 64%, allowing for a lean marketing strategy.",
+      "Enhanced Conversion Rates: By providing valuable content consistently, it helps in establishing trust, driving up conversion rates by 30%.",
+      "Marketing Team Efficiency: Enables scaling of content creation without the need to scale the team, thus saving on marketing expenses.",
+      "SEO and Content Strategy Synergy: Seamlessly integrates SEO optimization with content creation, offering a dual advantage in content marketing efforts."
+    ],
+    "cons_es": [
+      "Content Customization Limits: While highly efficient, there may be instances where the content needs further customization to fully align with brand voice or specific campaign goals.",
+      "Learning Curve: Understanding and leveraging all features for optimal results might require some initial learning and adaptation.",
+      "Dependence on Accurate Inputs: The quality of output heavily relies on the accuracy and comprehensiveness of the inputs provided to Tely AI."
+    ]
+  },
+  {
+    "id": "eb9cd774-c2f4-4027-838b-50e63240c573",
+    "name": "Deep Realms",
+    "tagline_es": "Crea historias interactivas con IA",
+    "use_cases_es": [
+      "Writers and Authors: Utilizing the platform to craft intricate and engaging stories.",
+      "Game Developers: Employing AI-generated narratives to enhance game storylines.",
+      "Educadores: Using the tool in creative writing classes to inspire students.",
+      "Content Creators: Leveraging the platform to produce unique and interactive content.",
+      "Uncommon Use Cases: Adopted by theater directors for creating interactive scripts; Used by theme park designers for storytelling attractions."
+    ],
+    "pros_es": [
+      "Enhanced Creativity: Encourages creative exploration with AI-generated ideas and story elements.",
+      "Time-Saving: Streamlines the storytelling process, significantly reducing the time required to develop complex narratives.",
+      "Versatile Applications: Suitable for various creative projects, from novels to interactive games.",
+      "Community Support: Access to a community of users for feedback and collaboration, enriching the storytelling experience."
+    ],
+    "cons_es": [
+      "Learning Curve: Some users may find the advanced features challenging to master initially.",
+      "Limited Offline Access: Primarily an online platform, which might restrict usage in offline environments."
+    ]
+  },
+  {
+    "id": "32670405-bff2-430f-8363-69a414b42f06",
+    "name": "Alphastream",
+    "tagline_es": "Accede a modelos de IA avanzada vía API",
+    "use_cases_es": [
+      "Private Credit Funds: Utilize the tool to extract and analyze data from credit agreements quickly.",
+      "Debt Capital Markets Analysts: Employ Alphastream for side-by-side covenant comparison and term sheet generation.",
+      "Credit Rating Agencies: Use the tool to process and analyze financial submissions for rating purposes.",
+      "Financial Legal Analysts: Leverage the tool to interpret and summarize complex legal financial documents.",
+      "Uncommon Use Cases: Utilized by academic researchers for studying financial market trends; adopted by regulatory bodies to monitor compliance and risk in financial reporting."
+    ],
+    "pros_es": [
+      "Enhanced Decision Making: Provides the exact information needed in minutes, significantly speeding up the decision-making process.",
+      "Deep Market Insights: Extracts over 800 key data points and covenants from credit agreements, offering deep insights into market conditions.",
+      "Time Efficiency: Reduces the time analysts spend on data collection and analysis by automating these processes.",
+      "Customization and Integration: Easily integrates with internal systems and adapts data presentation to user-specific taxonomies."
+    ],
+    "cons_es": [
+      "Complexity of Setup: Might require initial setup time and customization which can be complex depending on the specific needs of the organization.",
+      "Learning Curve: New users may need some time to fully grasp the extensive capabilities of the tool.",
+      "Dependency on Document Quality: The accuracy of data extraction can depend on the quality and format of the input documents."
+    ]
+  },
+  {
+    "id": "7552cd62-9c03-49f9-aabb-3fedd4ab4756",
+    "name": "Canva Text to Image",
+    "tagline_es": "Genera imágenes desde texto en segundos",
+    "use_cases_es": [
+      "Content Creators: For generating unique visuals to accompany blog posts and articles.",
+      "Social Media Marketers: To create eye-catching graphics for social media campaigns.",
+      "Small Business Owners: For designing promotional materials without the need for a professional designer.",
+      "Educadores: To produce visual aids that can help illustrate complex concepts.",
+      "Uncommon Use Cases: Used by authors to visualize scenes or characters for their stories; adopted by event planners to quickly mockup theme concepts for clients."
+    ],
+    "pros_es": [
+      "Enhanced Creativity: Sparks new design ideas with AI-generated imagery that can be used as a starting point.",
+      "Time-Saving: Quickly produces images, reducing the time spent on conceptualization and design.",
+      "Ease of Use: Intuitive interface requires no advanced design skills, making it accessible to a broader audience.",
+      "Cost-Effective: Can help reduce expenses related to graphic design and content creation."
+    ],
+    "cons_es": [
+      "Predictability Limitations: While innovative, the AI may not always perfectly capture the nuance of the text input.",
+      "Design Diversity: There may be limitations in the variety of styles the AI can produce compared to a human designer.",
+      "Learning Curve: Users may need time to learn how to best input text to achieve the desired visual outcomes."
+    ]
+  },
+  {
+    "id": "32741ef8-5d19-4b90-9655-f9279c431eb7",
+    "name": "Merlin",
+    "tagline_es": "Asistente de IA para toda la web",
+    "use_cases_es": [
+      "Content Creators: For generating and summarizing content across platforms.",
+      "Desarrolladores: To write and debug code more efficiently.",
+      "Marketers: For crafting social media posts and engaging emails.",
+      "Students and Researchers: To summarize articles and papers, aiding in their studies.",
+      "Uncommon Use Cases: Non-profits utilizing it to streamline operations; language learners using it for real-time translation assistance."
+    ],
+    "pros_es": [
+      "Enhanced Productivity: Significantly reduces the time spent on routine online tasks.",
+      "Seamless Integration: Works effortlessly across a wide range of websites, including LinkedIn and Gmail.",
+      "User-Friendly Interface: Easy to install and use, with a minimal learning curve.",
+      "Cost-Effective: Offers a generous free tier with 102 queries daily, making advanced AI accessible to everyone."
+    ],
+    "cons_es": [
+      "Browser Limitation: Currently only available as a Chrome extension, limiting its accessibility to users of other browsers.",
+      "Query Limit: Free users may find the daily query limit restrictive for heavy usage.",
+      "Language Limit on Queries: The character limit for queries might hinder extensive research or detailed interactions in non-English languages."
+    ]
+  },
+  {
+    "id": "c39576ce-bac7-4212-83dc-72d43bef21bd",
+    "name": "Freebeat",
+    "tagline_es": "Crea videos musicales con IA automáticamente",
+    "use_cases_es": [
+      "Musicians and Bands: Creating visually compelling music videos to enhance their tracks.",
+      "Content Creators: Producing engaging content for social media platforms like TikTok and Instagram.",
+      "Marketing Teams: Developing promotional videos for product launches and campaigns.",
+      "Film and Video Professionals: Exploring new creative avenues with AI-assisted video tools.",
+      "Uncommon Use Cases: Indie game developers using it for budget-friendly trailers; Students crafting animated explainer videos for educational purposes."
+    ],
+    "pros_es": [
+      "User-Friendly: Its intuitive interface makes video creation accessible to everyone, regardless of technical skill.",
+      "Versatile Platform Support: Works with major music platforms, allowing for easy integration of tracks into video projects.",
+      "Creative Freedom: Offers a wide range of effects and models to create unique, engaging content.",
+      "Time-Saving: Automates complex video creation tasks, significantly reducing production time."
+    ],
+    "cons_es": [
+      "Initial Learning Curve: Users may need time to fully explore and utilize all features effectively.",
+      "Limited Offline Access: Requires an internet connection for full functionality."
+    ]
+  },
+  {
+    "id": "32a1f560-ae89-4985-a05f-52b1ba351df8",
+    "name": "DetectGPT",
+    "tagline_es": "Detecta y humaniza texto generado por IA",
+    "use_cases_es": [
+      "Educators and Academic Institutions: Checking essays and assignments for AI use, plagiarism, and readability while documenting results via PDF reports.",
+      "Students and Researchers: Verifying originality before submission and stress‑testing drafts against AI detection policies.",
+      "Content Writers and SEO Agencies: Auditing blog posts, landing pages, and client copy for originality, then issuing authenticity certificates.",
+      "Businesses and HR Teams: Screening reports, applications, and test assignments for AI‑generated sections.",
+      "Uncommon Use Cases: Used by compliance teams to document authorship trails for regulated communications; adopted by AI tool builders who embed the API as a content‑moderation layer."
+    ],
+    "pros_es": [
+      "Strong Detection Pedigree: Built on research about model log‑probability curvature, giving it a more technical foundation than many “black box” detectors.",
+      "End‑to‑End Content Workflow: Covers detection, plagiarism scanning, readability, and certification in one place instead of stitching together several tools.",
+      "High Volume Friendly: Generous word limits and batch processing suit agencies, universities, and content teams handling lots of documents.",
+      "API for Developers: Easy integration into existing workflows, portals, or moderation pipelines.",
+      "Language Coverage: 50+ languages makes it useful well beyond English‑only environments."
+    ],
+    "cons_es": [
+      "Potential for Misuse: The AI humanizer explicitly aims to bypass detectors, which raises ethical and policy concerns in education and hiring.",
+      "Detection Is Not Perfect: Vendor claims of 95–99% accuracy should be treated as indicative, not absolute, especially on short or heavily edited text.",
+      "Limited Transparency on Data Handling: Public materials do not deeply detail how long uploaded content is stored or how it is secured, which larger enterprises may question."
+    ]
+  },
+  {
+    "id": "32ab5b74-e1a5-4699-951a-0577082bd1cf",
+    "name": "Talo",
+    "tagline_es": "Elimina barreras de idioma con IA",
+    "use_cases_es": [
+      "Sales Teams: Utilizing Talo for global sales calls and demos, turning language barriers into opportunities.",
+      "Customer Support: Providing instant multilingual support to improve customer satisfaction.",
+      "Marketing Teams: Streaming webinars worldwide with automatic voice translation to boost engagement.",
+      "HR Departments: Conducting interviews with global talent in their native languages.",
+      "Uncommon Use Cases: Educational institutions utilizing Talo for international student communication; Freelancers using it for cross-border collaborations."
+    ],
+    "pros_es": [
+      "Global Reach: Enables seamless communication in multiple languages, expanding business opportunities.",
+      "User-Friendly: The integration with familiar video conferencing tools ensures an intuitive user experience.",
+      "Cost-Effective Solution: Reduces the need for human interpreters, saving on translation costs.",
+      "High Accuracy: Provides precise translations, minimizing misunderstandings."
+    ],
+    "cons_es": [
+      "Initial Setup Time: Users may need some time to integrate Talo with their current systems.",
+      "Limited Offline Features: Requires an internet connection for real-time translation."
+    ]
+  },
+  {
+    "id": "1b8741ab-e60a-4e9c-8ce9-94a38e0c8217",
+    "name": "Dzine AI",
+    "tagline_es": "Domina Midjourney con prompts optimizados",
+    "use_cases_es": [
+      "Graphic Designers and Illustrators: Using Dzine AI to concept characters, posters, and layouts while keeping layer based control similar to classic design apps.",
+      "Marketing and Advertising Teams: Producing eye catching social assets, product shots, and short video ads without relying on large motion design teams.",
+      "E commerce Brands and Product Sellers: Turning catalog images into lifestyle scenes, varied product backgrounds, and quick video ads for campaigns.",
+      "Content Creators and Influencers: Creating avatars, thumbnails, story clips, and AI enhanced portraits for channels across major social platforms.",
+      "Game and Animation Studios: Exploring character looks, environments, and storyboards while keeping consistent characters across scenes.",
+      "Uncommon Use Cases: Used by educators to teach visual storytelling and prompt crafting in design or media courses; Adopted by indie tabletop RPG creators to build consistent character art, maps, and scene illustrations."
+    ],
+    "pros_es": [
+      "Layout Control: The layer-based canvas makes it easier to direct composition and placement before generating, which feels closer to real design work than prompt-only tools.",
+      "All In One Studio: Image generation, video generation, and lip sync avatars live in the same workspace, so teams can keep a project moving without bouncing between apps.",
+      "Beginner Friendly Results: Style presets and the prompt assistant help non-technical users get usable outputs faster, with less trial and error.",
+      "Model Choice: Support for multiple underlying models gives creators flexibility to prioritize speed, detail, or a specific look depending on the task.",
+      "Low Setup Overhead: Browser-based workflows mean most users can start creating on standard hardware without installs or a dedicated GPU machine."
+    ],
+    "cons_es": [
+      "Credits Can Go Fast: Video, lip sync, and higher-end models may burn through credits quickly for heavier production workloads.",
+      "Generation Queues: During peak demand, longer or stalled video renders can slow down time-sensitive content schedules.",
+      "Limited Native Integrations: Fewer direct connections to tools like Adobe apps, Figma, or social scheduling platforms can add manual export and upload steps."
+    ]
+  },
+  {
+    "id": "54eb9dda-dda4-4d31-8d1b-025b36cc3e57",
+    "name": "Outread",
+    "tagline_es": "Simplifica papers científicos con IA",
+    "use_cases_es": [
+      "Academics and Students: Stay updated with the latest research without reading full papers.",
+      "Professionals: Keep abreast of developments relevant to their industries.",
+      "Investigadores: Scout for relevant studies and expand their research horizon.",
+      "General Enthusiasts: Satisfy curiosity about new discoveries in science and technology.",
+      "Uncommon Use Cases: Corporate trainers use it to quickly bring teams up-to-speed; hobbyists in science clubs utilize it for educational purposes."
+    ],
+    "pros_es": [
+      "Time-Efficient Learning: Allows users to quickly grasp complex topics, ideal for busy professionals.",
+      "Cost-Effective: Offers a more affordable alternative to expensive research journals.",
+      "Educational Diversity: Summarizes articles from top journals like Nature, Science, and the Journal of Business Research.",
+      "Flexible Learning Modes: Supports both text and audio formats to cater to different learning preferences."
+    ],
+    "cons_es": [
+      "Depth of Information: Summaries may omit details that some researchers or professionals might need.",
+      "Subject Limitations: May not cover every niche or emerging topic with the same frequency.",
+      "Dependency on Original Research: The quality of summaries relies on the source material, which can vary."
+    ]
+  },
+  {
+    "id": "330405a8-6400-4404-a509-3da4cde49e4f",
+    "name": "Boomy",
+    "tagline_es": "Crea música original en segundos con IA",
+    "use_cases_es": [
+      "Independent Musicians: Looking for new ways to kickstart their songwriting process.",
+      "Content Creators: Creating background music for videos, podcasts, or other multimedia projects.",
+      "Music Producers: Exploring AI-generated music as a source of inspiration or additional content.",
+      "Educadores: Introducing students to the intersection of technology and music.",
+      "Uncommon Use Cases: Utilized by game developers for generating original soundtracks; Adopted by event planners for creating custom ambient music."
+    ],
+    "pros_es": [
+      "User Accessibility: Boomy is user-friendly, allowing anyone to create music without the need for musical training.",
+      "Quick Creation Process: Users can produce a song in just a few clicks, saving time and effort.",
+      "Innovation in Music: Boomy pushes the boundaries of traditional music-making by incorporating AI into the creative process.",
+      "Community and Collaboration: The platform fosters a community where users can collaborate and share their musical creations."
+    ],
+    "cons_es": [
+      "Creative Limitations: Some users may find the AI-generated music lacks the personal touch of human composition.",
+      "Dependency on Technology: Boomy's reliance on AI may not appeal to those who prefer traditional songwriting methods.",
+      "Variety of Outputs: While AI is improving, there may be repetition or predictability in the music produced."
+    ]
+  }
+]
