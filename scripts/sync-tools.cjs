@@ -168,22 +168,65 @@ async function scrapeOne(slug) {
   for (const m of html.matchAll(/href="\/(?:category|categories)\/([a-z0-9-]+)"/g)) cats.add(m[1]);
   out.categories = [...cats].slice(0, 6);
 
+  // 6. Features (h3 id="key-features" → li con strong)
+  const feats = [];
+  const kf = html.match(/id="key-features">[\s\S]*?<ul[^>]*>([\s\S]*?)<\/ul>/);
+  if (kf) {
+    for (const li of kf[1].matchAll(/<li[^>]*><strong>([^<]+):?<\/strong>\s*([\s\S]*?)<\/li>/g)) {
+      feats.push((li[1].trim() + ': ' + li[2].replace(/<[^>]+>/g, '').trim()).slice(0, 300));
+    }
+    if (!feats.length) {
+      for (const li of kf[1].matchAll(/<li[^>]*>([\s\S]*?)<\/li>/g)) {
+        const txt = li[1].replace(/<[^>]+>/g, '').trim();
+        if (txt) feats.push(txt.slice(0, 300));
+      }
+    }
+  }
+  out.features = feats;
+
+  // 7. Pros / Cons (h3 "Pros" / "Cons" → ul li)
+  const grabList = (label) => {
+    const re = new RegExp('>' + label + '<\\/h3>[\\s\\S]*?<ul[^>]*>([\\s\\S]*?)<\\/ul>');
+    const m = html.match(re);
+    if (!m) return [];
+    return [...m[1].matchAll(/<li[^>]*>([\s\S]*?)<\/li>/g)]
+      .map(li => li[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim())
+      .filter(Boolean).slice(0, 8);
+  };
+  out.pros = grabList('Pros');
+  out.cons = grabList('Cons');
+
+  // 8. Use Cases (sección "Use Cases" si existe)
+  const uc = html.match(/Use Cases<?\/h[23]>?[\s\S]{0,80}?<ul[^>]*>([\s\S]*?)<\/ul>/) ||
+             html.match(/id="use-cases">[\s\S]*?<ul[^>]*>([\s\S]*?)<\/ul>/);
+  out.use_cases = uc ? [...uc[1].matchAll(/<li[^>]*>([\s\S]*?)<\/li>/g)]
+    .map(li => li[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim())
+    .filter(Boolean).slice(0, 8) : [];
+
   return out;
 }
 
 // Logo de Futurepedia (patrón CDN ya conocido del proyecto)
-async function downloadLogo(slug, logoUrl) {
-  if (!logoUrl) return null;
+// Fallbacks: 1) cdn2.futurepedia 2) Google favicon 128px del sitio oficial
+async function downloadLogo(slug, logoUrl, websiteUrl) {
   const dest = path.join(LOGOS_DIR, slug + '.png');
   if (fs.existsSync(dest)) return dest;
-  try {
-    const r = await fetchRetry(logoUrl, { headers: { 'User-Agent': 'Mozilla/5.0' } });
-    if (!r.ok) return null;
-    const buf = Buffer.from(await r.arrayBuffer());
-    if (buf.length < 500) return null; // placeholder vacío
-    fs.writeFileSync(dest, buf);
-    return dest;
-  } catch { return null; }
+  const sources = [];
+  if (logoUrl) sources.push(logoUrl);
+  if (websiteUrl) sources.push('https://www.google.com/s2/favicons?domain=' + new URL(websiteUrl).hostname + '&sz=128');
+  for (const src of sources) {
+    try {
+      const r = await fetchRetry(src, { headers: { 'User-Agent': 'Mozilla/5.0' }, redirect: 'follow' });
+      if (!r.ok) continue;
+      const buf = Buffer.from(await r.arrayBuffer());
+      if (buf.length < 500) continue; // placeholder vacío
+      const isImg = /^image\//.test(r.headers.get('content-type') || '') || buf[0] === 0x89 || (buf[0] === 0x89 && buf[1] === 0x50);
+      if (!isImg) continue;
+      fs.writeFileSync(dest, buf);
+      return dest;
+    } catch { /* siguiente fuente */ }
+  }
+  return null;
 }
 
 // ── MODO --report ───────────────────────────────────────────────────
@@ -239,7 +282,7 @@ async function prepare() {
     try {
       const data = await scrapeOne(slug);
       if (!data) { console.log('  ✗ ' + slug + ' — 404, saltando'); continue; }
-      const logoPath = await downloadLogo(slug, data.logo || data.logo_url || data.image);
+      const logoPath = await downloadLogo(slug, data.logo_url || data.logo, out_website_url(data));
       out.push({ slug, data, logo: logoPath ? '/logos/' + slug + '.png' : null });
       console.log('  ✓ ' + slug + (logoPath ? ' +logo' : ' sin logo'));
     } catch (e) {
@@ -270,7 +313,7 @@ async function apply() {
       category: mapCategory(d.categories && d.categories[0]),
       categories: Array.isArray(d.categories) ? d.categories.map(c => String(c).toLowerCase()) : [],
       api_available: false,
-      features: [], pros: [], cons: [], use_cases: [], // NOT NULL arrays
+      features: d.features || [], pros: d.pros || [], cons: d.cons || [], use_cases: d.use_cases || [], // NOT NULL arrays
       avg_rating: d.avg_rating || null,
       review_count: d.review_count || 0,
       pricing_type: inferPricing(d),
@@ -295,6 +338,11 @@ function inferPricing(d) {
   if (p.includes('paid') || p.includes('contact')) return 'paid';
   if (p.includes('open')) return 'open-source';
   return 'freemium';
+}
+
+// Website oficial de los datos scrapeados (para fallback de favicon)
+function out_website_url(d) {
+  return d.website_url || null;
 }
 
 // Mapear categoría de Futurepedia al enum del frontend (7 categorías)
