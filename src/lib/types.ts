@@ -56,22 +56,19 @@ export interface Tool {
   target_audience_en?: string;
 }
 
-export type ToolCategory = 
-  | 'agents'
-  | 'marketing'
-  | 'support'
-  | 'productivity'
-  | 'analytics'
-  | 'code'
-  | 'content'
-  | 'design'
+export type ToolCategory =
+  | 'writing'
+  | 'image'
   | 'video'
   | 'audio'
-  | 'writing'
+  | 'code'
+  | 'chatbots'
+  | 'productivity'
+  | 'marketing'
   | 'research'
-  | 'sales'
-  | 'hr'
-  | 'finance'
+  | 'design'
+  | 'analytics'
+  | 'business'
   | 'other';
 
 export interface ToolFilters {

@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect } from 'react';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -16,6 +16,7 @@ import { ToolCard, ToolCardSkeleton } from '@/components/tools/tool-card';
 import { Search, SlidersHorizontal, X, Sparkles } from 'lucide-react';
 import { useLanguage } from '@/lib/i18n';
 import type { Tool, ToolCategory } from '@/lib/types';
+import { CATEGORIES, getCategoryLabel, type CategorySlug } from '@/lib/categories';
 
 interface ToolsClientProps {
   initialTools: Tool[];
@@ -30,24 +31,27 @@ export default function ToolsClient({ initialTools }: ToolsClientProps) {
   const [sort, setSort] = useState('popularity');
   const [showFilters, setShowFilters] = useState(false);
 
-  const categories = [
-    { value: 'all' as const, icon: '🔍' },
-    { value: 'agents' as const, icon: '🤖' },
-    { value: 'marketing' as const, icon: '📈' },
-    { value: 'support' as const, icon: '💬' },
-    { value: 'productivity' as const, icon: '⚡' },
-    { value: 'analytics' as const, icon: '📊' },
-    { value: 'code' as const, icon: '💻' },
-    { value: 'content' as const, icon: '✍️' },
-    { value: 'design' as const, icon: '🎨' },
-    { value: 'video' as const, icon: '🎬' },
-    { value: 'audio' as const, icon: '🎵' },
-    { value: 'writing' as const, icon: '📝' },
-    { value: 'research' as const, icon: '🔬' },
-    { value: 'sales' as const, icon: '💼' },
-    { value: 'hr' as const, icon: '👥' },
-    { value: 'finance' as const, icon: '💰' },
-  ];
+  // Leer ?category= de la URL al montar
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const params = new URLSearchParams(window.location.search);
+    const cat = params.get('category');
+    if (cat && (CATEGORIES.some(c => c.slug === cat))) {
+      setCategory(cat as ToolCategory);
+    }
+  }, []);
+
+  const categoryOptions = useMemo(
+    () => [
+      { value: 'all' as const, icon: '🔍', label: locale === 'es' ? 'Todas' : 'All' },
+      ...CATEGORIES.map(c => ({
+        value: c.slug as ToolCategory,
+        icon: c.icon,
+        label: getCategoryLabel(c.slug, locale as 'es' | 'en'),
+      })),
+    ],
+    [locale]
+  );
 
   const pricingOptions = [
     { value: 'all' as const },
@@ -156,7 +160,7 @@ export default function ToolsClient({ initialTools }: ToolsClientProps) {
                     <SelectValue />
                   </SelectTrigger>
                   <SelectContent>
-                    {categories.map((cat) => (
+                    {categoryOptions.map((cat) => (
                       <SelectItem key={cat.value} value={cat.value}>
                         {cat.icon} {t.categories[cat.value]}
                       </SelectItem>

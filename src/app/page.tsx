@@ -6,6 +6,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Sparkles, Search, Zap, TrendingUp, ArrowRight, Star } from "lucide-react";
 import { useLanguage } from "@/lib/i18n";
+import { CategoriesSection } from "@/components/home/categories-section";
 
 const featuredTools = [
   {
@@ -53,17 +54,6 @@ const featuredTools = [
 export default function HomePage() {
   const { t, locale } = useLanguage();
 
-  const categories = [
-    { slug: "agents", icon: "🤖", count: 45 },
-    { slug: "marketing", icon: "📈", count: 78 },
-    { slug: "support", icon: "💬", count: 34 },
-    { slug: "productivity", icon: "⚡", count: 92 },
-    { slug: "analytics", icon: "📊", count: 56 },
-    { slug: "code", icon: "💻", count: 41 },
-    { slug: "content", icon: "✍️", count: 67 },
-    { slug: "design", icon: "🎨", count: 38 },
-  ];
-
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
@@ -96,26 +86,12 @@ export default function HomePage() {
       </section>
 
       {/* Categories Section */}
-      <section className="py-16 bg-muted/50">
-        <div className="container mx-auto px-4">
-          <h2 className="text-2xl font-bold text-center mb-10">{t.home.exploreByCategory}</h2>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-            {categories.map((cat) => (
-              <Link key={cat.slug} href={`/herramientas?category=${cat.slug}`}>
-                <Card className="group cursor-pointer hover:border-accent transition-colors">
-                  <CardContent className="p-4 text-center">
-                    <div className="text-3xl mb-2">{cat.icon}</div>
-                    <h3 className="font-semibold group-hover:text-accent transition-colors">
-                      {t.homeCategories[cat.slug as keyof typeof t.homeCategories]}
-                    </h3>
-                    <p className="text-sm text-muted-foreground">{cat.count} {t.home.tools}</p>
-                  </CardContent>
-                </Card>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
+      <CategoriesSection
+        t={{
+          title: t.home.exploreByCategory,
+          tools: t.home.tools,
+        }}
+      />
 
       {/* Featured Tools Section */}
       <section className="py-16">
