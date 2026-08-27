@@ -1,0 +1,764 @@
+'use client';
+
+import { useState } from 'react';
+import { Button } from '@/components/ui/button';
+import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
+import { Badge } from '@/components/ui/badge';
+import { Textarea } from '@/components/ui/textarea';
+import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
+import { Label } from '@/components/ui/label';
+import { Progress } from '@/components/ui/progress';
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
+import { Separator } from '@/components/ui/separator';
+import {
+  Sparkles,
+  ArrowRight,
+  ArrowLeft,
+  CheckCircle,
+  Star,
+  DollarSign,
+  Clock,
+  Lightbulb,
+  ExternalLink,
+  Zap,
+} from 'lucide-react';
+import Link from 'next/link';
+import { useLanguage } from '@/lib/i18n';
+import type { Tool } from '@/lib/types';
+
+// Global type for dynamic recommendations (populated by API calls)
+declare global {
+  interface Window {
+    __agentiaRecommendations?: Array<{
+      tool: Tool;
+      score: number;
+      reason: string;
+    }>;
+  }
+}
+
+// Wizard Questions
+const wizardSteps = [
+  {
+    id: 'area',
+    question_es: '¿Para qué área principal necesitas la herramienta?',
+    question_en: 'What main area do you need the tool for?',
+    type: 'single' as const,
+    options: [
+      { value: 'agents', label_es: 'Agentes IA / Asistentes', label_en: 'AI Agents / Assistants', icon: '🤖' },
+      { value: 'marketing', label_es: 'Marketing / Contenido', label_en: 'Marketing / Content', icon: '📈' },
+      { value: 'support', label_es: 'Atención al cliente', label_en: 'Customer Support', icon: '💬' },
+      { value: 'productivity', label_es: 'Productividad / Organización', label_en: 'Productivity / Organization', icon: '⚡' },
+      { value: 'analytics', label_es: 'Análisis / Datos', label_en: 'Analytics / Data', icon: '📊' },
+      { value: 'code', label_es: 'Desarrollo de código', label_en: 'Code Development', icon: '💻' },
+      { value: 'design', label_es: 'Diseño / Creatividad', label_en: 'Design / Creativity', icon: '🎨' },
+      { value: 'sales', label_es: 'Ventas / CRM', label_en: 'Sales / CRM', icon: '💼' },
+    ],
+  },
+  {
+    id: 'team_size',
+    question_es: '¿Cuál es el tamaño de tu empresa o equipo?',
+    question_en: 'What is the size of your company or team?',
+    type: 'single' as const,
+    options: [
+      { value: 'solo', label_es: 'Solo / Freelance', label_en: 'Solo / Freelance', icon: '👤' },
+      { value: 'small', label_es: '2-10 personas', label_en: '2-10 people', icon: '👥' },
+      { value: 'medium', label_es: '11-50 personas', label_en: '11-50 people', icon: '🏢' },
+      { value: 'large', label_es: '51-200 personas', label_en: '51-200 people', icon: '🏬' },
+      { value: 'enterprise', label_es: '200+ personas', label_en: '200+ people', icon: '🌐' },
+    ],
+  },
+  {
+    id: 'budget',
+    question_es: '¿Cuál es tu presupuesto mensual aproximado?',
+    question_en: 'What is your approximate monthly budget?',
+    type: 'single' as const,
+    options: [
+      { value: 'free', label_es: 'Gratis / Sin presupuesto', label_en: 'Free / No budget', icon: '🆓' },
+      { value: 'low', label_es: 'Menos de 50€/mes', label_en: 'Less than $50/month', icon: '💵' },
+      { value: 'medium', label_es: '50-200€/mes', label_en: '$50-200/month', icon: '💰' },
+      { value: 'high', label_es: '200-500€/mes', label_en: '$200-500/month', icon: '💎' },
+      { value: 'enterprise', label_es: 'Más de 500€/mes', label_en: 'More than $500/month', icon: '👑' },
+    ],
+  },
+  {
+    id: 'coding_level',
+    question_es: '¿Prefieres herramientas sin código, con poco código o con código?',
+    question_en: 'Do you prefer no-code, low-code, or code-based tools?',
+    type: 'single' as const,
+    options: [
+      { value: 'nocode', label_es: 'Sin código (no-code)', label_en: 'No-code', icon: '🚫' },
+      { value: 'lowcode', label_es: 'Con poco código (low-code)', label_en: 'Low-code', icon: '📝' },
+      { value: 'code', label_es: 'Con código', label_en: 'Code-based', icon: '⌨️' },
+      { value: 'any', label_es: 'Me da igual', label_en: 'No preference', icon: '🤷' },
+    ],
+  },
+  {
+    id: 'language',
+    question_es: '¿Necesitas soporte en español o cumplimiento RGPD?',
+    question_en: 'Do you need Spanish support or GDPR compliance?',
+    type: 'single' as const,
+    options: [
+      { value: 'spanish', label_es: 'Sí, español es importante', label_en: 'Yes, Spanish is important', icon: '🇪🇸' },
+      { value: 'gdpr', label_es: 'Sí, RGPD/GDPR necesario', label_en: 'Yes, GDPR needed', icon: '🔒' },
+      { value: 'both', label_es: 'Ambos', label_en: 'Both', icon: '✅' },
+      { value: 'no', label_es: 'No es prioritario', label_en: 'Not a priority', icon: '❌' },
+    ],
+  },
+  {
+    id: 'use_case',
+    question_es: 'Describe brevemente tu caso de uso principal',
+    question_en: 'Briefly describe your main use case',
+    type: 'text' as const,
+    placeholder_es: 'Ej: Quiero automatizar respuestas a clientes en mi tienda online...',
+    placeholder_en: 'E.g.: I want to automate customer responses in my online store...',
+  },
+];
+
+// Sample recommendations
+const sampleRecommendations: {
+  tool: Tool;
+  score: number;
+  reason: string;
+}[] = [
+  {
+    tool: {
+      id: '1',
+      name: 'ChatGPT',
+      slug: 'chatgpt',
+      tagline: 'El asistente de IA más popular del mundo',
+      description: 'Perfecto para automatización de soporte y generación de contenido.',
+      category: 'agents' as const,
+      pricing_type: 'freemium' as const,
+      price_monthly: 20,
+      website_url: 'https://chat.openai.com',
+      api_available: true,
+      features: ['Conversaciones naturales', 'Código', 'Análisis', 'Traducción'],
+      use_cases: ['Soporte automatizado', 'Chatbots', 'Asistentes'],
+      pros: ['Interfaz intuitiva', 'Altamente versátil', 'API completa'],
+      cons: ['Coste en uso intensivo', 'Limitaciones en tiempo real'],
+      avg_rating: 4.8,
+      review_count: 15420,
+      is_featured: true,
+      created_at: '2024-01-01',
+      updated_at: '2024-01-01',
+    },
+    score: 95,
+    reason: 'Excelente para automatizar soporte con su API de Assistant. Soporta español y tiene opción de fine-tuning.',
+  },
+  {
+    tool: {
+      id: '3',
+      name: 'Claude',
+      slug: 'claude',
+      tagline: 'IA avanzada con enfoque en seguridad y utilidad',
+      description: 'Ideal para análisis complejos y tareas que requieren precisión.',
+      category: 'agents' as const,
+      pricing_type: 'freemium' as const,
+      price_monthly: 25,
+      website_url: 'https://claude.ai',
+      api_available: true,
+      features: ['Análisis de documentos', 'Escritura creativa', 'Código', 'Razonamiento'],
+      use_cases: ['Análisis', 'Asistentes', 'Documentos'],
+      pros: ['Contexto largo (200k)', 'Seguridad', 'RGPD compliant'],
+      cons: ['Menos plugins', 'Interfaz menos intuitiva'],
+      avg_rating: 4.9,
+      review_count: 11234,
+      is_featured: true,
+      created_at: '2024-01-01',
+      updated_at: '2024-01-01',
+    },
+    score: 88,
+    reason: 'Mayor capacidad de contexto (200k tokens) y enfoque en respuestas seguras y útiles. RGPD compliant.',
+  },
+  {
+    tool: {
+      id: '4',
+      name: 'Intercom',
+      slug: 'intercom',
+      tagline: 'Plataforma de atención al cliente con IA',
+      description: 'Solución completa para soporte y automatización de conversaciones.',
+      category: 'support' as const,
+      pricing_type: 'paid' as const,
+      price_monthly: 74,
+      website_url: 'https://intercom.com',
+      api_available: true,
+      features: ['Chatbot Builder', 'Help Center', 'Analytics', 'Integrations'],
+      use_cases: ['Soporte', 'Onboarding', 'Conversational Marketing'],
+      pros: ['Plataforma completa', 'Integraciones', 'Analytics'],
+      cons: ['Precio alto', 'Curva de aprendizaje'],
+      avg_rating: 4.6,
+      review_count: 5600,
+      is_featured: false,
+      created_at: '2024-01-01',
+      updated_at: '2024-01-01',
+    },
+    score: 82,
+    reason: 'Perfecto para empresas con volumen alto de soporte. Integración directa con ChatGPT posible.',
+  },
+];
+
+// Translations
+const t = {
+  es: {
+    stackTitle: 'Tu Stack Recomendado',
+    basedOnNeeds: 'Basado en tus necesidades, te recomendamos:',
+    estimatedCost: 'Coste estimado mensual',
+    implementationTime: 'Tiempo de implementación',
+    roiExpected: 'ROI esperado',
+    recommendedTools: 'Herramientas Recomendadas',
+    noResultsTitle: 'No hay herramientas disponibles',
+    noResultsMessage: 'Intenta con otros términos o ajusta tu búsqueda para encontrar herramientas que coincidan mejor con tus necesidades.',
+    matchPercent: 'de coincidencia',
+    startOver: 'Volver a empezar',
+    viewDetails: 'Ver detalles',
+    free: 'Gratis',
+    whyThisTool: 'Por qué esta herramienta',
+    mainFeatures: 'Features principales',
+    visitWebsite: 'Visitar web',
+    personalizedResults: 'Resultados personalizados',
+    resetButton: 'Hacer otra recomendación',
+    unlockPremium: 'Desbloquear Premium para más recomendaciones',
+    yourToolIdeal: 'Encuentra tu herramienta ideal',
+    tellUsWhat: 'Dinos qué necesitas y te recomendaremos las mejores opciones',
+    intelligentRecommender: 'Recomendador Inteligente',
+    guidedWizard: 'Wizard guiado',
+    conversationalMode: 'Modo conversacional',
+    describeSituation: 'Describe tu situación',
+    naturalLanguage: 'Escribe en lenguaje natural qué necesitas resolver. Cuanto más detalles, mejores recomendaciones.',
+    analyzing: 'Analizando...',
+    getRecommendations: 'Obtener recomendaciones',
+    previous: 'Anterior',
+    next: 'Siguiente',
+    stepOf: 'Paso %d de %d',
+    exampleQueries: 'Ejemplos de consultas:',
+  },
+  en: {
+    stackTitle: 'Your Recommended Stack',
+    basedOnNeeds: 'Based on your needs, we recommend:',
+    estimatedCost: 'Estimated monthly cost',
+    implementationTime: 'Implementation time',
+    roiExpected: 'Expected ROI',
+    recommendedTools: 'Recommended Tools',
+    noResultsTitle: 'No tools available',
+    noResultsMessage: 'Try different terms or adjust your search to find tools that better match your needs.',
+    matchPercent: 'match',
+    startOver: 'Start over',
+    viewDetails: 'View details',
+    free: 'Free',
+    whyThisTool: 'Why this tool',
+    mainFeatures: 'Main features',
+    visitWebsite: 'Visit website',
+    personalizedResults: 'Personalized results',
+    resetButton: 'Make another recommendation',
+    unlockPremium: 'Unlock Premium for more recommendations',
+    yourToolIdeal: 'Find your ideal tool',
+    tellUsWhat: 'Tell us what you need and we\'ll recommend the best options',
+    intelligentRecommender: 'Intelligent Recommender',
+    guidedWizard: 'Guided wizard',
+    conversationalMode: 'Conversational mode',
+    describeSituation: 'Describe your situation',
+    naturalLanguage: 'Write in natural language what you need to solve. The more details, the better recommendations.',
+    analyzing: 'Analyzing...',
+    getRecommendations: 'Get recommendations',
+    previous: 'Previous',
+    next: 'Next',
+    stepOf: 'Step %d of %d',
+    exampleQueries: 'Example queries:',
+  },
+};
+
+export default function RecommenderPage() {
+  const { lang } = useLanguage();
+  const translations = t[lang] || t.es;
+
+  const [mode, setMode] = useState<'wizard' | 'conversational'>('wizard');
+  const [wizardStep, setWizardStep] = useState(0);
+  const [wizardAnswers, setWizardAnswers] = useState<Record<string, string>>({});
+  const [conversationalInput, setConversationalInput] = useState('');
+  const [isLoading, setIsLoading] = useState(false);
+  const [showResults, setShowResults] = useState(false);
+
+  const currentStep = wizardSteps[wizardStep];
+
+  const handleWizardAnswer = (questionId: string, value: string) => {
+    setWizardAnswers((prev) => ({ ...prev, [questionId]: value }));
+  };
+
+  const handleWizardNext = () => {
+    if (wizardStep < wizardSteps.length - 1) {
+      setWizardStep((prev) => prev + 1);
+    } else {
+      handleGetRecommendations();
+    }
+  };
+
+  const handleWizardBack = () => {
+    if (wizardStep > 0) {
+      setWizardStep((prev) => prev - 1);
+    }
+  };
+
+  const handleGetRecommendations = async () => {
+    setIsLoading(true);
+    try {
+      const parts = Object.entries(wizardAnswers)
+        .filter(([key, value]) => value && key !== 'use_case')
+        .map(([key, value]) => {
+          const step = wizardSteps.find(s => s.id === key);
+          const option = step?.options?.find(o => o.value === value);
+          return option ? (lang === 'es' ? option.label_es : option.label_en) : value;
+        });
+
+      const useCase = wizardAnswers.use_case || '';
+      const query = `Necesito una herramienta de IA para: ${parts.join(', ')}. ${useCase}`.trim();
+
+      const response = await fetch('/api/recommend', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ query, locale: lang, limit: 5 })
+      });
+
+      const data = await response.json();
+
+      if (data.error) {
+        console.error('API error:', data.error);
+        setShowResults(true);
+        return;
+      }
+
+      if (data.tools && data.tools.length > 0) {
+        window.__agentiaRecommendations = data.tools.map((tool: any) => ({
+          tool: {
+            id: tool.id,
+            name: tool.name,
+            slug: tool.slug,
+            tagline: tool.tagline || tool.name,
+            description: tool.description || '',
+            category: tool.category || 'other',
+            pricing_type: tool.pricing?.type || 'free',
+            price_monthly: tool.pricing?.monthly || 0,
+            website_url: tool.website_url || '#',
+            api_available: !!tool.website_url,
+            features: tool.features || [],
+            use_cases: [],
+            pros: tool.pros || [],
+            cons: tool.cons || [],
+            avg_rating: tool.rating || 4.0,
+            review_count: 0,
+            is_featured: tool.is_featured || false,
+            created_at: new Date().toISOString(),
+            updated_at: new Date().toISOString(),
+          },
+          score: tool.similarity || 80,
+          reason: tool.best_for || `Recomendada con ${tool.similarity}% de ${translations.matchPercent}`
+        }));
+      }
+
+      setShowResults(true);
+    } catch (err) {
+      console.error('Recommendation error:', err);
+      setShowResults(true);
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  const handleConversationalSubmit = async () => {
+    if (!conversationalInput.trim()) return;
+    setIsLoading(true);
+    try {
+      const query = conversationalInput;
+      const response = await fetch('/api/recommend', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ query, locale: lang, limit: 5 })
+      });
+
+      const data = await response.json();
+
+      if (data.tools && data.tools.length > 0) {
+        window.__agentiaRecommendations = data.tools.map((tool: any) => ({
+          tool: {
+            id: tool.id,
+            name: tool.name,
+            slug: tool.slug,
+            tagline: tool.tagline || tool.name,
+            description: tool.description || '',
+            category: tool.category || 'other',
+            pricing_type: tool.pricing?.type || 'free',
+            price_monthly: tool.pricing?.monthly || 0,
+            website_url: tool.website_url || '#',
+            api_available: !!tool.website_url,
+            features: tool.features || [],
+            use_cases: [],
+            pros: tool.pros || [],
+            cons: tool.cons || [],
+            avg_rating: tool.rating || 4.0,
+            review_count: 0,
+            is_featured: tool.is_featured || false,
+            created_at: new Date().toISOString(),
+            updated_at: new Date().toISOString(),
+          },
+          score: tool.similarity || 80,
+          reason: tool.best_for || `Recomendada con ${tool.similarity}% de ${translations.matchPercent}`
+        }));
+      }
+
+      setShowResults(true);
+    } catch (err) {
+      console.error('Conversational recommendation error:', err);
+      setShowResults(true);
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  const resetRecommender = () => {
+    setWizardStep(0);
+    setWizardAnswers({});
+    setConversationalInput('');
+    setShowResults(false);
+    setIsLoading(false);
+  };
+
+  // Results View - use client-side only access to window
+  // IMPORTANT: Don't fall back to hardcoded sampleRecommendations - show empty state instead
+  const recommendations = typeof window !== 'undefined' ? (window.__agentiaRecommendations || []) : [];
+
+  if (showResults) {
+    return (
+      <div className="min-h-screen bg-background">
+        {/* Header */}
+        <div className="bg-dark text-white py-12">
+          <div className="container mx-auto px-4">
+            <div className="flex items-center gap-2 mb-2">
+              <Sparkles className="h-6 w-6 text-accent" />
+              <Badge variant="secondary" className="bg-accent text-dark">{translations.personalizedResults}</Badge>
+            </div>
+            <h1 className="text-3xl md:text-4xl font-bold mb-2">{translations.stackTitle}</h1>
+            <p className="text-gray-300">{translations.basedOnNeeds}</p>
+          </div>
+        </div>
+
+        <div className="container mx-auto px-4 py-8 max-w-5xl">
+          {/* Summary Card */}
+          <Card className="mb-8 border-accent/50 bg-accent/5">
+            <CardContent className="p-6">
+              <div className="grid md:grid-cols-3 gap-6">
+                <div className="flex items-center gap-3">
+                  <div className="h-12 w-12 rounded-full bg-accent/20 flex items-center justify-center">
+                    <DollarSign className="h-6 w-6 text-accent" />
+                  </div>
+                  <div>
+                    <p className="text-sm text-muted-foreground">{translations.estimatedCost}</p>
+                    <p className="text-2xl font-bold">$74 - $120</p>
+                  </div>
+                </div>
+                <div className="flex items-center gap-3">
+                  <div className="h-12 w-12 rounded-full bg-accent/20 flex items-center justify-center">
+                    <Clock className="h-6 w-6 text-accent" />
+                  </div>
+                  <div>
+                    <p className="text-sm text-muted-foreground">{translations.implementationTime}</p>
+                    <p className="text-xl font-bold">2-5 días</p>
+                  </div>
+                </div>
+                <div className="flex items-center gap-3">
+                  <div className="h-12 w-12 rounded-full bg-accent/20 flex items-center justify-center">
+                    <Lightbulb className="h-6 w-6 text-accent" />
+                  </div>
+                  <div>
+                    <p className="text-sm text-muted-foreground">{translations.roiExpected}</p>
+                    <p className="text-xl font-bold">Ahorro de ~15h/semana</p>
+                  </div>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* Recommended Tools */}
+          <div className="space-y-6">
+            <h2 className="text-2xl font-bold">{translations.recommendedTools}</h2>
+            {recommendations.length === 0 ? (
+              <Card>
+                <CardContent className="p-8 text-center">
+                  <Sparkles className="h-12 w-12 mx-auto mb-4 text-muted-foreground" />
+                  <h3 className="text-xl font-semibold mb-2">{translations.noResultsTitle}</h3>
+                  <p className="text-muted-foreground">
+                    {translations.noResultsMessage}
+                  </p>
+                </CardContent>
+              </Card>
+            ) : (
+              <div className="space-y-6">
+                {recommendations.map((rec, index) => (
+                  <Card key={rec.tool.id} className="overflow-hidden">
+                    <div className="flex flex-col md:flex-row">
+                      <div className="md:w-1/3 bg-muted/30 p-6">
+                        <div className="flex items-start gap-4">
+                          <div className="h-14 w-14 rounded-xl bg-primary flex items-center justify-center text-2xl font-bold text-white">
+                            {rec.tool.name.charAt(0)}
+                          </div>
+                          <div>
+                            <h3 className="text-xl font-semibold">{rec.tool.name}</h3>
+                            <p className="text-sm text-muted-foreground">{rec.tool.tagline}</p>
+                            <div className="flex items-center gap-1 mt-2">
+                              <Star className="h-4 w-4 fill-accent text-accent" />
+                              <span className="font-medium">{rec.tool.avg_rating}</span>
+<span className="text-muted-foreground text-sm">(rec.tool.review_count ? new Intl.NumberFormat('en-US').format(rec.tool.review_count) : 0)</span>
+                            </div>
+                          </div>
+                        </div>
+                        <div className="mt-4 flex flex-wrap gap-2">
+                          <Badge variant="secondary">{rec.tool.category}</Badge>
+                          <Badge className={
+                            rec.tool.pricing_type === 'free' ? 'bg-green-100 text-green-800' :
+                            rec.tool.pricing_type === 'paid' ? 'bg-purple-100 text-purple-800' :
+                            'bg-blue-100 text-blue-800'
+                          }>
+                            {rec.tool.pricing_type === 'free' ? translations.free : rec.tool.pricing_type === 'freemium' ? 'Freemium' : `$${rec.tool.price_monthly}/mes`}
+                          </Badge>
+                          {rec.tool.api_available && (
+                            <Badge variant="outline" className="gap-1">
+                              <Zap className="h-3 w-3" /> API
+                            </Badge>
+                          )}
+                        </div>
+                        <div className="mt-4">
+                          <p className="text-sm font-medium text-accent mb-1">Puntuación: {rec.score}%</p>
+                          <div className="h-2 bg-muted rounded-full overflow-hidden">
+                            <div
+                              className="h-full bg-accent"
+                              style={{ width: `${rec.score}%` }}
+                            />
+                          </div>
+                        </div>
+                      </div>
+                      <div className="md:w-2/3 p-6">
+                        <h4 className="font-semibold mb-2 flex items-center gap-2">
+                          <CheckCircle className="h-4 w-4 text-green-600" />
+                          {translations.whyThisTool}
+                        </h4>
+                        <p className="text-muted-foreground mb-4">{rec.reason}</p>
+                        <h4 className="font-semibold mb-2">{translations.mainFeatures}</h4>
+                        <ul className="grid grid-cols-2 gap-2 mb-4">
+                          {rec.tool.features.slice(0, 4).map((feature: string, i: number) => (
+                            <li key={i} className="text-sm flex items-center gap-2">
+                              <CheckCircle className="h-3 w-3 text-green-600" />
+                              {feature}
+                            </li>
+                          ))}
+                        </ul>
+                        <div className="flex gap-3">
+                          <Link href={`/herramienta/${rec.tool.slug}`} className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground hover:bg-primary/80 h-9 px-3 gap-1.5 text-sm font-medium flex-1">
+                            {translations.viewDetails}
+                            <ExternalLink className="ml-2 h-4 w-4" />
+                          </Link>
+                          <a href={rec.tool.website_url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-lg border border-input bg-background hover:bg-muted h-9 px-3 gap-1.5 text-sm font-medium">
+                            {translations.visitWebsite}
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </Card>
+                ))}
+              </div>
+            )}
+          </div>
+
+          {/* Affiliate Disclaimer */}
+          <Card className="mt-8 bg-muted/50">
+            <CardContent className="p-4">
+              <p className="text-sm text-muted-foreground text-center">
+                Algunos enlaces pueden ser de afiliado. Esto no afecta tu precio ni nuestra objetividad.
+                <Link href="/afiliados" className="text-accent ml-1">Más info sobre afiliados →</Link>
+              </p>
+            </CardContent>
+          </Card>
+
+          {/* Actions */}
+          <div className="flex flex-col sm:flex-row gap-4 justify-center mt-8">
+            <Button variant="outline" onClick={resetRecommender}>
+              <ArrowLeft className="mr-2 h-4 w-4" />
+              {translations.resetButton}
+            </Button>
+            <Link href="/precios" className="inline-flex items-center justify-center rounded-lg text-sm font-medium whitespace-nowrap transition-all h-8 gap-1.5 px-2.5">
+              <Sparkles className="mr-2 h-4 w-4" />
+              {translations.unlockPremium}
+            </Link>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  // Input View
+  return (
+    <div className="min-h-screen bg-background">
+      {/* Header */}
+      <div className="bg-dark text-white py-12">
+        <div className="container mx-auto px-4">
+          <div className="flex items-center gap-2 mb-2">
+            <Sparkles className="h-6 w-6 text-accent" />
+            <Badge variant="secondary" className="bg-accent text-dark">{translations.intelligentRecommender}</Badge>
+          </div>
+          <h1 className="text-3xl md:text-4xl font-bold mb-2">{translations.yourToolIdeal}</h1>
+          <p className="text-gray-300">{translations.tellUsWhat}</p>
+        </div>
+      </div>
+
+      <div className="container mx-auto px-4 py-8 max-w-3xl">
+        <Tabs value={mode} onValueChange={(v) => setMode(v as 'wizard' | 'conversational')}>
+          <TabsList className="grid w-full grid-cols-2 mb-8">
+            <TabsTrigger value="wizard" className="gap-2">
+              <Zap className="h-4 w-4" />
+              {translations.guidedWizard}
+            </TabsTrigger>
+            <TabsTrigger value="conversational" className="gap-2">
+              <Sparkles className="h-4 w-4" />
+              {translations.conversationalMode}
+            </TabsTrigger>
+          </TabsList>
+
+          {/* Wizard Mode */}
+          <TabsContent value="wizard">
+            <Card>
+              <CardHeader>
+                <div className="flex items-center justify-between">
+                  <CardTitle>{lang === 'es' ? currentStep.question_es : currentStep.question_en}</CardTitle>
+                  <Badge variant="outline">
+                    {translations.stepOf.replace('%d', String(wizardStep + 1)).replace('%d', String(wizardSteps.length))}
+                  </Badge>
+                </div>
+                <Progress value={(wizardStep / wizardSteps.length) * 100} className="mt-2" />
+              </CardHeader>
+              <CardContent className="space-y-6">
+                {currentStep.type === 'single' && currentStep.options && (
+                  <RadioGroup
+                    value={wizardAnswers[currentStep.id] || ''}
+                    onValueChange={(v) => handleWizardAnswer(currentStep.id, v)}
+                    className="grid grid-cols-1 md:grid-cols-2 gap-3"
+                  >
+                    {currentStep.options.map((option) => (
+                      <Label
+                        key={option.value}
+                        htmlFor={option.value}
+                        className={`flex items-center gap-3 p-4 rounded-lg border cursor-pointer transition-colors hover:bg-muted ${
+                          wizardAnswers[currentStep.id] === option.value ? 'border-accent bg-accent/5' : ''
+                        }`}
+                      >
+                        <RadioGroupItem value={option.value} id={option.value} />
+                        <span className="text-2xl">{option.icon}</span>
+                        <span className="font-medium">{lang === 'es' ? option.label_es : option.label_en}</span>
+                      </Label>
+                    ))}
+                  </RadioGroup>
+                )}
+
+                {currentStep.type === 'text' && (
+                  <Textarea
+                    value={wizardAnswers[currentStep.id] || ''}
+                    onChange={(e) => handleWizardAnswer(currentStep.id, e.target.value)}
+                    placeholder={lang === 'es' ? currentStep.placeholder_es : currentStep.placeholder_en}
+                    rows={4}
+                  />
+                )}
+
+                <Separator />
+
+                <div className="flex justify-between">
+                  <Button
+                    variant="outline"
+                    onClick={handleWizardBack}
+                    disabled={wizardStep === 0}
+                  >
+                    <ArrowLeft className="mr-2 h-4 w-4" />
+                    {translations.previous}
+                  </Button>
+                  <Button
+                    onClick={handleWizardNext}
+                    disabled={!wizardAnswers[currentStep.id]}
+                  >
+                    {wizardStep === wizardSteps.length - 1 ? (
+                      <>
+                        <Sparkles className="mr-2 h-4 w-4" />
+                        {translations.getRecommendations}
+                      </>
+                    ) : (
+                      <>
+                        {translations.next}
+                        <ArrowRight className="ml-2 h-4 w-4" />
+                      </>
+                    )}
+                  </Button>
+                </div>
+              </CardContent>
+            </Card>
+          </TabsContent>
+
+          {/* Conversational Mode */}
+          <TabsContent value="conversational">
+            <Card>
+              <CardHeader>
+                <CardTitle>{translations.describeSituation}</CardTitle>
+                <CardDescription>
+                  {translations.naturalLanguage}
+                </CardDescription>
+              </CardHeader>
+              <CardContent className="space-y-6">
+                <Textarea
+                  value={conversationalInput}
+                  onChange={(e) => setConversationalInput(e.target.value)}
+                  placeholder="Ej: Quiero automatizar la generación de informes mensuales de ventas y enviarlos automáticamente por email a mi equipo. Somos 5 personas y tenemos presupuesto de unos 100€/mes."
+                  rows={6}
+                />
+                <div className="flex justify-end">
+                  <Button
+                    onClick={handleConversationalSubmit}
+                    disabled={!conversationalInput.trim() || isLoading}
+                  >
+                    {isLoading ? (
+                      <>
+                        <Sparkles className="mr-2 h-4 w-4 animate-spin" />
+                        {translations.analyzing}
+                      </>
+                    ) : (
+                      <>
+                        <Sparkles className="mr-2 h-4 w-4" />
+                        {translations.getRecommendations}
+                      </>
+                    )}
+                  </Button>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Example prompts */}
+            <div className="mt-6">
+              <p className="text-sm text-muted-foreground mb-3">{translations.exampleQueries}</p>
+              <div className="flex flex-wrap gap-2">
+                {[
+                  'Automatizar soporte al cliente de mi e-commerce',
+                  'Crear contenido para redes sociales',
+                  'Análisis predictivo de ventas',
+                  'Asistente virtual para agenda y tareas',
+                ].map((example) => (
+                  <Button
+                    key={example}
+                    variant="outline"
+                    size="sm"
+                    className="text-xs"
+                    onClick={() => setConversationalInput(example)}
+                  >
+                    {example}
+                  </Button>
+                ))}
+              </div>
+            </div>
+          </TabsContent>
+        </Tabs>
+      </div>
+    </div>
+  );
+}
