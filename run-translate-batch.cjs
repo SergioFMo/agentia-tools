@@ -28,24 +28,36 @@ try {
 } catch (e) {}
 
 // Fetch next batch of untranslated tools
+// FIX 2026-08-27 v2: paginar por id no sirve para tools NUEVAS (UUID aleatorio,
+// quedan fuera de la primera página). Escaneo completo de slug+description_es
+// (2 columnas, barato) y filtrado en JS; luego fetch completo solo del lote.
 async function getNextBatch() {
-  let query = supabase
+  // 1. escanear todo el catálogo en busca de pendientes
+  const pend = [];
+  let offset = 0;
+  while (true) {
+    const { data } = await supabase
+      .from('tools')
+      .select('id,description_es')
+      .order('id', { ascending: true })
+      .range(offset, offset + 999);
+    if (!data || !data.length) break;
+    for (const t of data) {
+      const d = t.description_es || '';
+      if (!/[áéíóúüñ]/i.test(d)) pend.push(t.id); // NULL, vacío o sin acentos
+    }
+    if (data.length < 1000) break;
+    offset += 1000;
+  }
+  if (!pend.length) return [];
+
+  // 2. fetch completo del primer lote
+  const lote = pend.slice(0, BATCH_SIZE);
+  const { data: full } = await supabase
     .from('tools')
     .select('id,name,description,features')
-    .not('description_es', 'ilike', '%á%')
-    .not('description_es', 'ilike', '%é%')
-    .not('description_es', 'ilike', '%í%')
-    .not('description_es', 'ilike', '%ó%')
-    .not('description_es', 'ilike', '%ú%')
-    .order('id', { ascending: true })
-    .limit(BATCH_SIZE);
-
-  if (lastId) {
-    query = query.gt('id', lastId);
-  }
-
-  const { data } = await query;
-  return data || [];
+    .in('id', lote);
+  return full || [];
 }
 
 // Update a tool with Spanish translation
@@ -109,7 +121,12 @@ async function main() {
   }
 
   const data = await response.json();
-  const content = data.choices?.[0]?.message?.content || '';
+  // FIX 2026-08-27: MiniMax-M2.7 envuelve la respuesta en <think>...</think>
+  // y a veces deja el JSON tras </answer>. Limpiar ANTES de extraer el array.
+  const content = (data.choices?.[0]?.message?.content || '')
+    .replace(/<think>[\s\S]*?<\/think>/g, '')
+    .replace(/<\/?answer>/g, '')
+    .trim();
 
   // Parse JSON from response
   let translations;
