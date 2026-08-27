@@ -49,3 +49,5 @@ next-env.d.ts
 .tools_*.json
 .unique_phrases.json
 *.log
+.sync-report.json
+.sync-new-batch.json
