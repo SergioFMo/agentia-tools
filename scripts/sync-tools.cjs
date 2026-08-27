@@ -295,11 +295,19 @@ async function prepare() {
 }
 
 // ── MODO --apply ────────────────────────────────────────────────────
+const HISTORY_FILE = path.join(__dirname, '..', '.sync-history.jsonl');
+
+function appendHistory(entry) {
+  try {
+    fs.appendFileSync(HISTORY_FILE, JSON.stringify(entry) + '\n');
+  } catch (e) { console.error('  ⚠ no pude escribir historial: ' + e.message); }
+}
+
 async function apply() {
   if (!fs.existsSync(BATCH_FILE)) { console.error('✗ No hay .sync-new-batch.json. Ejecuta --prepare primero.'); process.exit(1); }
   const { tools } = JSON.parse(fs.readFileSync(BATCH_FILE, 'utf8'));
   console.log('Subiendo ' + tools.length + ' tools a Supabase...\n');
-  let ok = 0;
+  const okList = [];
   for (const t of tools) {
     const d = t.data || {};
     const rec = {
@@ -325,10 +333,22 @@ async function apply() {
       headers: { apikey: SERVICE_KEY, Authorization: 'Bearer ' + SERVICE_KEY, 'Content-Type': 'application/json', Prefer: 'resolution=merge-duplicates,return=minimal' },
       body: JSON.stringify(rec),
     });
-    if (r.ok) { ok++; console.log('  ✓ ' + t.slug); }
+    if (r.ok) {
+      okList.push(t.slug);
+      console.log('  ✓ ' + t.slug);
+    }
     else console.log('  ✗ ' + t.slug + ' — HTTP ' + r.status + ' ' + (await r.text()).slice(0, 80));
   }
-  console.log('\n✓ Subidas: ' + ok + '/' + tools.length);
+  // Historial persistente de tools añadidas/actualizadas
+  if (okList.length) {
+    appendHistory({
+      date: new Date().toISOString(),
+      applied: okList,
+      nombres: tools.filter(t => okList.includes(t.slug)).map(t => (t.data && t.data.name) || t.slug),
+    });
+    console.log('✓ Historial: ' + okList.length + ' tools registradas en .sync-history.jsonl');
+  }
+  console.log('\n✓ Subidas: ' + okList.length + '/' + tools.length);
   console.log('NEXT: traducir (run-translate-batch.cjs) y embeber (generate-embeddings.cjs) las nuevas.');
 }
 
@@ -379,6 +399,35 @@ async function markRetired() {
   console.log('✓ Marcadas: ' + ok + '/' + rep.retiradas.length + ' con [RETIRED ' + stamp + ']');
 }
 
+// ── MODO --informe ──────────────────────────────────────────────────
+// Resumen legible de las actualizaciones (hoy por defecto, --days N para más)
+async function informe() {
+  const daysIdx = args.indexOf('--days');
+  const days = daysIdx > -1 ? parseInt(args[daysIdx + 1]) || 1 : 1;
+  const desde = Date.now() - days * 86400_000;
+  const lineas = fs.existsSync(HISTORY_FILE) ? fs.readFileSync(HISTORY_FILE, 'utf8').trim().split('\n').filter(Boolean) : [];
+  const entries = lineas.map(l => { try { return JSON.parse(l); } catch { return null; } }).filter(e => e && Date.parse(e.date) >= desde);
+  if (!entries.length) {
+    console.log('Sin actualizaciones registradas en los últimos ' + days + ' día(s).');
+    return;
+  }
+  console.log('══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════');
+  console.log('Ventana: últimos ' + days + ' día(s)\n');
+  let total = 0;
+  const porDia = {};
+  for (const e of entries) {
+    const dia = e.date.slice(0, 10);
+    porDia[dia] = porDia[dia] || [];
+    porDia[dia].push(...e.nombres.map((n, i) => ({ nombre: n, slug: e.applied[i] })));
+    total += e.applied.length;
+  }
+  for (const [dia, tools] of Object.entries(porDia)) {
+    console.log('📅 ' + dia + ' — ' + tools.length + ' tools');
+    for (const t of tools) console.log('   • ' + t.nombre + ' (' + t.slug + ')');
+  }
+  console.log('\nTOTAL: ' + total + ' herramientas actualizadas');
+}
+
 // ── main ────────────────────────────────────────────────────────────
 (async () => {
   try {
@@ -386,7 +435,8 @@ async function markRetired() {
     else if (mode === '--prepare') await prepare();
     else if (mode === '--apply') await apply();
     else if (mode === '--mark-retired') await markRetired();
-    else { console.log('Modos: --report | --prepare [--limit N] | --apply | --mark-retired'); process.exit(1); }
+    else if (mode === '--informe') await informe();
+    else { console.log('Modos: --report | --prepare [--limit N] | --apply | --mark-retired | --informe [--days N]'); process.exit(1); }
   } catch (e) {
     console.error('✗ ' + e.message);
     process.exit(1);
