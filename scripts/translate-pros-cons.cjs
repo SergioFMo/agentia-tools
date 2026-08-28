@@ -1,125 +1,100 @@
 #!/usr/bin/env node
 /**
- * translate-pros-cons.cjs
- * Traduce pros[] y cons[] (EN) → pros_es[] y cons_es[] (ES)
- * para tools donde ya están traducidos (copia exacta).
- * Usa el endpoint local /api/translate (igual que translate-best-for.cjs).
+ * translate-pros-cons.cjs — v1 (MiniMax direct, batch 15)
+ * Traduce pros EN → pros_es y cons EN → cons_es
+ * Solo para tools donde pros_es/cons_es == pros/cons (copia exacta EN).
  */
 const fs = require('fs');
 const path = require('path');
+require('dotenv').config({path:path.join(__dirname,'..','.env.local')});
+const {createClient} = require('@supabase/supabase-js');
 
-const OUTPUT     = path.join(__dirname, '_pros-cons-output.json');
-const CHECKPOINT = path.join(__dirname, '_pros-cons-checkpoint.json');
-const PAUSE_MS  = 800;
-const SERVER    = 'http://127.0.0.1:3100';
+const s = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL, process.env.SUPABASE_SERVICE_ROLE_KEY);
+const BASE_URL = 'https://api.minimax.io/anthropic/v1';
 
-async function translate(text) {
-  const res = await fetch(`${SERVER}/api/translate`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ text })
-  });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const data = await res.json();
-  if (data.error) throw new Error(data.error);
-  return data.translation || null;
+function getKey() {
+  const envPath = path.join(require('os').homedir(), '.hermes', 'profiles', 'kaizen', '.env');
+  const content = fs.readFileSync(envPath, 'utf8');
+  for (const line of content.split('\n')) {
+    if (line.startsWith('MINIMAX_API_KEY=')) {
+      const val = line.split('=')[1].trim().replace(/^"+|"+$/g, '');
+      if (val && val !== '***') return val;
+    }
+  }
+  return null;
 }
 
-async function translateItems(items, label) {
-  if (!items || items.length === 0) return [];
-  const joined = items.map((item, i) => `${i + 1}. ${item}`).join('\n');
-  const prompt = `Translate to Spanish. Keep the same numbered list format. Return ONLY the numbered list.\n\n${joined}`;
-  const res = await fetch(`${SERVER}/api/translate`, {
+async function translateBatch(items, key, field) {
+  const prompt = `Translate to Spanish. Keep the same array structure and item format. Only output the JSON array.\n\n${field}:\n` +
+    items.map((v,i) => `${i+1}. ${v}`).join('\n');
+  const resp = await fetch(BASE_URL + '/messages', {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ text: prompt })
+    headers: {'Content-Type':'application/json','X-Api-Key':key,'anthropic-version':'2023-06-01'},
+    body: JSON.stringify({model:'MiniMax-Text-01',max_tokens:800,messages:[{role:'user',content:prompt}]})
   });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const data = await res.json();
-  if (data.error) throw new Error(data.error);
-  // Parsear líneas numeradas
-  const lines = data.translation.split('\n').map(l => l.replace(/^\d+\.\s*/, '').trim()).filter(Boolean);
-  return lines;
+  const json = await resp.json();
+  const text = json.content?.[0]?.text || '';
+  const match = text.match(/\[[\s\S]*\]/);
+  if (!match) return null;
+  try { return JSON.parse(match[0]); } catch { return null; }
 }
 
 async function main() {
-  console.log('[translate-pros-cons] Cargando tools...');
+  const key = getKey();
+  if (!key) { console.error('Key no encontrada'); process.exit(1); }
 
-  require('dotenv').config({ path: path.join(__dirname, '..', '.env.local'), override: false });
-  const { createClient } = require('@supabase/supabase-js');
-  const supabase = createClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL,
-    process.env.SUPABASE_SERVICE_ROLE_KEY
+  // Buscar tools con pros copiados EN
+  const {data: prosTools} = await s.from('tools')
+    .select('id,name,pros,pros_es')
+    .not('pros','is',null)
+    .not('pros_es','is',null);
+
+  const toTranslatePros = prosTools.filter(t =>
+    JSON.stringify(t.pros_es) === JSON.stringify(t.pros)
   );
+  console.log('[pros] Por traducir:', toTranslatePros.length);
 
-  const { data: tools, error } = await supabase
-    .from('tools')
-    .select('id, name, pros, pros_es, cons, cons_es');
-
-  if (error) { console.error('Error:', error.message); process.exit(1); }
-
-  // Filtrar solo las que tienen copia EN en pros o cons
-  const toProcess = tools.filter(t =>
-    JSON.stringify(t.pros) === JSON.stringify(t.pros_es) ||
-    JSON.stringify(t.cons) === JSON.stringify(t.cons_es)
-  );
-
-  console.log(`[translate-pros-cons] ${toProcess.length} tools con pros/cons pendientes`);
-
-  let done = {};
-  if (fs.existsSync(CHECKPOINT)) {
-    try { done = JSON.parse(fs.readFileSync(CHECKPOINT, 'utf8')); } catch (e) {}
-    const remaining = toProcess.filter(t => !done[t.id]);
-    console.log(`[checkpoint] ${toProcess.length - remaining.length} ya hechas`);
-  }
-
-  let processed = 0, errors = 0;
-
-  for (let i = 0; i < toProcess.length; i++) {
-    const tool = toProcess[i];
-    if (done[tool.id]) continue;
-
-    const needsPros = JSON.stringify(tool.pros) === JSON.stringify(tool.pros_es);
-    const needsCons = JSON.stringify(tool.cons) === JSON.stringify(tool.cons_es);
-
-    process.stdout.write(`[${i+1}/${toProcess.length}] ${tool.name.substring(0, 35)}`);
-
-    const update = {};
-    let ok = false;
-
-    try {
-      if (needsPros && tool.pros?.length > 0) {
-        process.stdout.write(' pros');
-        const esPros = await translateItems(tool.pros, 'pros');
-        if (esPros.length > 0) { update.pros_es = esPros; ok = true; }
-      }
-
-      if (needsCons && tool.cons?.length > 0) {
-        process.stdout.write(' cons');
-        const esCons = await translateItems(tool.cons, 'cons');
-        if (esCons.length > 0) { update.cons_es = esCons; ok = true; }
-      }
-
-      if (Object.keys(update).length > 0) {
-        const { error: upErr } = await supabase.from('tools').update(update).eq('id', tool.id);
-        if (upErr) throw upErr;
-      }
-
-      console.log(' ✓');
-      if (ok) processed++;
-    } catch (e) {
-      console.log(` ERR: ${e.message}`);
-      errors++;
+  let prosDone = 0;
+  for (const t of toTranslatePros) {
+    const batch = t.pros.slice(0, 15);
+    const translated = await translateBatch(batch, key, 'pros');
+    if (translated && translated.length === batch.length) {
+      await s.from('tools').update({pros_es: translated}).eq('id', t.id);
+      prosDone++;
+      console.log(`  ✓ ${t.name}`);
+    } else {
+      console.log(`  ✗ ${t.name}`);
     }
-
-    done[tool.id] = true;
-    fs.writeFileSync(CHECKPOINT, JSON.stringify(done));
-    if ((i + 1) % 20 === 0) console.log(`[checkpoint] ${i+1}/${toProcess.length}`);
-
-    await new Promise(r => setTimeout(r, PAUSE_MS));
+    await new Promise(r => setTimeout(r, 1500));
   }
+  console.log('[pros] Listo:', prosDone, '/', toTranslatePros.length);
 
-  console.log(`\n[translate-pros-cons] ✓ ${processed} | ✗ ${errors}`);
+  // Buscar tools con cons copiados EN
+  const {data: consTools} = await s.from('tools')
+    .select('id,name,cons,cons_es')
+    .not('cons','is',null)
+    .not('cons_es','is',null);
+
+  const toTranslateCons = consTools.filter(t =>
+    JSON.stringify(t.cons_es) === JSON.stringify(t.cons)
+  );
+  console.log('[cons] Por traducir:', toTranslateCons.length);
+
+  let consDone = 0;
+  for (const t of toTranslateCons) {
+    const batch = t.cons.slice(0, 15);
+    const translated = await translateBatch(batch, key, 'cons');
+    if (translated && translated.length === batch.length) {
+      await s.from('tools').update({cons_es: translated}).eq('id', t.id);
+      consDone++;
+      console.log(`  ✓ ${t.name}`);
+    } else {
+      console.log(`  ✗ ${t.name}`);
+    }
+    await new Promise(r => setTimeout(r, 1500));
+  }
+  console.log('[cons] Listo:', consDone, '/', toTranslateCons.length);
+  console.log('\nTotal: pros', prosDone, '| cons', consDone);
 }
 
-main().catch(e => { console.error(e); process.exit(1); });
+main().catch(e => {console.error(e.message); process.exit(1);});
