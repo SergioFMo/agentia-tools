@@ -3,7 +3,7 @@ import { ToolsClient } from './tools-client';
 
 export const dynamic = 'force-dynamic';
 
-const TOOL_COLUMNS = 'id,slug,name,tagline,tagline_es,logo_url,pricing_type,avg_rating,review_count';
+const TOOL_COLUMNS = 'id,slug,name,tagline,tagline_es,logo_url,pricing_type,avg_rating,review_count,is_featured';
 
 async function getTools() {
   const supabase = createClient(
@@ -39,7 +39,6 @@ export default async function HerramientasPage() {
   return (
     <div className="min-h-screen bg-background">
       <div className="container mx-auto px-4 py-8">
-        <h1 className="text-3xl font-bold mb-6">Herramientas ({tools.length})</h1>
         <ToolsClient initialTools={tools} />
       </div>
     </div>
