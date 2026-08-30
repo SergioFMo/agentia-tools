@@ -30,6 +30,7 @@
     "zod": "^4.4.3"
   },
   "devDependencies": {
+    "@playwright/test": "^1.62.1",
     "@supabase/supabase-js": "^2.105.4",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",

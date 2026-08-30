@@ -1,0 +1,6692 @@
+[
+  {
+    "id": "5adc4272-f323-4cc6-a45c-1ba22d7e86cc",
+    "slug": "pixlr",
+    "category": "image"
+  },
+  {
+    "id": "ccaceed7-6a90-430e-b4d1-0e16dcd75115",
+    "slug": "copilot",
+    "category": "code"
+  },
+  {
+    "id": "6f28beaa-654f-44cb-81f7-855555044e7c",
+    "slug": "stockimg-ai",
+    "category": "image"
+  },
+  {
+    "id": "ccdde296-1941-4f71-8243-d2763d1460e4",
+    "slug": "marsai",
+    "category": "code"
+  },
+  {
+    "id": "3f770425-a628-4c98-9302-7300a228d634",
+    "slug": "prezi",
+    "category": "design"
+  },
+  {
+    "id": "19f01e33-315e-4f3a-ae99-409f3b9e83a3",
+    "slug": "ai-image-enlarger",
+    "category": "image"
+  },
+  {
+    "id": "42c7036b-cb18-4cef-81f9-6aab09354a95",
+    "slug": "grok",
+    "category": "chatbots"
+  },
+  {
+    "id": "ba71b3a0-2edf-4721-a12b-3f50618636ab",
+    "slug": "chaton",
+    "category": "chatbots"
+  },
+  {
+    "id": "4a3a1445-325c-4b38-83bc-1a4fd4d36980",
+    "slug": "eightfold",
+    "category": "business"
+  },
+  {
+    "id": "1b994d6b-4a67-4850-9c6d-adeb267655aa",
+    "slug": "llmstack",
+    "category": "code"
+  },
+  {
+    "id": "bf701c8f-2775-4e47-ba66-09943cebd570",
+    "slug": "resume-ai",
+    "category": "productivity"
+  },
+  {
+    "id": "37a9b38a-25ad-49a1-ae03-a35ae2fbe84e",
+    "slug": "aidelly",
+    "category": "marketing"
+  },
+  {
+    "id": "0e1e046d-6a71-4410-9d3f-8e40eb38927b",
+    "slug": "higgsfield",
+    "category": "video"
+  },
+  {
+    "id": "1ea57f41-9a31-4020-945c-b344e7217065",
+    "slug": "viyou-ai",
+    "category": "video"
+  },
+  {
+    "id": "1fbf5d9d-d5e1-4e1c-b16b-a440da1f6fad",
+    "slug": "stylar",
+    "category": "image"
+  },
+  {
+    "id": "9d5a58a5-44d2-4efe-bc74-abdb0ecc5048",
+    "slug": "fuseai",
+    "category": "marketing"
+  },
+  {
+    "id": "57eacad3-0894-439c-80cd-1106480d9060",
+    "slug": "undetectable-chatgpt-chrome-extension",
+    "category": "chatbots"
+  },
+  {
+    "id": "8160edd9-c2c3-4935-8164-7288cce064af",
+    "slug": "ai-meal-planner",
+    "category": "productivity"
+  },
+  {
+    "id": "e5fbcb92-e6d5-4096-aba7-308a988c6ac6",
+    "slug": "pie",
+    "category": "code"
+  },
+  {
+    "id": "f4266531-8e2b-46fa-ab6e-8d4d0fa795d7",
+    "slug": "adal",
+    "category": "code"
+  },
+  {
+    "id": "eb30c02a-58c8-4660-bf39-4c1d235c7a59",
+    "slug": "ideogram",
+    "category": "image"
+  },
+  {
+    "id": "cc7d3156-455a-443b-b52c-6d38079c7917",
+    "slug": "azara",
+    "category": "code"
+  },
+  {
+    "id": "990bcc6a-788d-4a59-b1be-9bdc6ba8a2cb",
+    "slug": "ai-email-writer",
+    "category": "writing"
+  },
+  {
+    "id": "92702858-b435-4efd-888e-aa394ef3ddcc",
+    "slug": "adcreativeai",
+    "category": "marketing"
+  },
+  {
+    "id": "4931ba65-a587-4721-9128-7d95468eeb6f",
+    "slug": "fleetworks",
+    "category": "analytics"
+  },
+  {
+    "id": "c30d9a81-79ac-4778-9b42-662c435d16c4",
+    "slug": "lex-machina",
+    "category": "analytics"
+  },
+  {
+    "id": "743e2896-838c-4b98-b773-b98b86c2c070",
+    "slug": "taskade",
+    "category": "productivity"
+  },
+  {
+    "id": "29921ebc-ccf1-4bbd-9c80-610c9b93f6a1",
+    "slug": "heidi",
+    "category": "productivity"
+  },
+  {
+    "id": "279d7aa3-5c25-4d64-b2dd-2674ed324e84",
+    "slug": "resleeve",
+    "category": "image"
+  },
+  {
+    "id": "9be09048-26c2-45fb-bf11-edce09dc59b7",
+    "slug": "thinkdiffusion",
+    "category": "image"
+  },
+  {
+    "id": "ed5f30d4-5fc7-42dd-913b-1589d7ff47bf",
+    "slug": "vapi",
+    "category": "audio"
+  },
+  {
+    "id": "d3d4b1dc-cd7a-4c66-b732-8d64449869d9",
+    "slug": "build0",
+    "category": "code"
+  },
+  {
+    "id": "f5fde35d-8584-4431-ae35-d569765da412",
+    "slug": "tangia",
+    "category": "writing"
+  },
+  {
+    "id": "c1401e98-e279-4165-9d1b-8af11cfbf281",
+    "slug": "cockatoo",
+    "category": "audio"
+  },
+  {
+    "id": "b253a42b-a962-44a2-a527-be52aa5268d4",
+    "slug": "blink",
+    "category": "code"
+  },
+  {
+    "id": "3b1794e3-c25f-41e5-8c7e-d5fdeafb0b32",
+    "slug": "thunderbit",
+    "category": "research"
+  },
+  {
+    "id": "b9a92651-1b40-49e5-8516-0826518db421",
+    "slug": "dream-interpreter",
+    "category": "chatbots"
+  },
+  {
+    "id": "aa8b9634-f23b-4923-8e09-06c83940f3b0",
+    "slug": "photosonic-ai",
+    "category": "image"
+  },
+  {
+    "id": "a55eee51-b258-45b2-9877-f6ea231efe6f",
+    "slug": "letterbook",
+    "category": "chatbots"
+  },
+  {
+    "id": "ac99d41e-450d-44b2-99a3-9400cb28d612",
+    "slug": "prometai",
+    "category": "business"
+  },
+  {
+    "id": "6a52ad1e-3edb-425f-8a25-4f03ddfa25d8",
+    "slug": "trickle",
+    "category": "code"
+  },
+  {
+    "id": "41b84fcb-e96e-4f18-8e48-387ad8e17bd7",
+    "slug": "uptrendsai",
+    "category": "analytics"
+  },
+  {
+    "id": "96243e05-f7e0-45af-81af-a82fe81de995",
+    "slug": "granola",
+    "category": "productivity"
+  },
+  {
+    "id": "8783bebd-e454-40a4-b63b-285cee368874",
+    "slug": "cheatgpt",
+    "category": "chatbots"
+  },
+  {
+    "id": "8f15e93a-e955-49a5-86a7-5336ae687466",
+    "slug": "airbrush-ai-headshots",
+    "category": "image"
+  },
+  {
+    "id": "cdc7631f-381e-4da5-a9c9-527fd6e1aeee",
+    "slug": "inworld",
+    "category": "code"
+  },
+  {
+    "id": "d4bcc5fe-cfb4-489e-94c3-b116906c5141",
+    "slug": "magic-type-ai",
+    "category": "writing"
+  },
+  {
+    "id": "4f5500d6-3d6c-472f-8fcd-f712797cbb0e",
+    "slug": "drift",
+    "category": "chatbots"
+  },
+  {
+    "id": "7461f744-1e06-47a7-aedb-c88e8a75769b",
+    "slug": "lumana",
+    "category": "business"
+  },
+  {
+    "id": "dce57e70-00cb-40ae-9f88-92e64b3883ec",
+    "slug": "similar-video",
+    "category": "video"
+  },
+  {
+    "id": "bed1bcd1-8b8f-42b7-a40d-84f2ab751910",
+    "slug": "greenlite",
+    "category": "business"
+  },
+  {
+    "id": "a0382f43-f4db-41ef-a2a6-bb58029079d1",
+    "slug": "summarize-tech",
+    "category": "productivity"
+  },
+  {
+    "id": "7871a824-8f0e-41a0-8e4c-8b103f310af1",
+    "slug": "sonix",
+    "category": "audio"
+  },
+  {
+    "id": "7ae4bd6d-095b-44a5-9edb-89bb5f6d9953",
+    "slug": "freshchat",
+    "category": "chatbots"
+  },
+  {
+    "id": "a9b7715c-ff18-4fa7-93a8-8b877802dc64",
+    "slug": "astrocade",
+    "category": "writing"
+  },
+  {
+    "id": "24fb09ad-4875-4325-94a6-9c3f6ebbf4d4",
+    "slug": "crawler-sh",
+    "category": "research"
+  },
+  {
+    "id": "f6ce4d91-d9f6-4b10-a09c-f9dee07e9f38",
+    "slug": "echofox",
+    "category": "audio"
+  },
+  {
+    "id": "f9f0e16f-70b8-48a1-818e-c9e8445c11f5",
+    "slug": "hey-internet",
+    "category": "research"
+  },
+  {
+    "id": "91453367-301f-44da-a983-0cecbfd18d4b",
+    "slug": "kea",
+    "category": "chatbots"
+  },
+  {
+    "id": "78e1e051-e5d9-41b1-8966-106bd466e6c2",
+    "slug": "hume-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "f142a9cb-aa09-4aeb-90f9-3b4936b8b912",
+    "slug": "maxai",
+    "category": "analytics"
+  },
+  {
+    "id": "4dc356ca-8e16-46e0-8fa7-870af0cbbedf",
+    "slug": "ai-experiments",
+    "category": "image"
+  },
+  {
+    "id": "2a1a293c-1b19-4c7a-a507-af04db7b19a5",
+    "slug": "captions",
+    "category": "video"
+  },
+  {
+    "id": "d0a029e3-bd53-4bbc-9ce3-6972b590e5f1",
+    "slug": "turnitin",
+    "category": "research"
+  },
+  {
+    "id": "739d54ed-8b80-47a0-ae0a-953fc3688e56",
+    "slug": "cactus-ai",
+    "category": "image"
+  },
+  {
+    "id": "f814aafd-0382-4cfc-ba8b-d14fccbb8bd1",
+    "slug": "mixoio",
+    "category": "code"
+  },
+  {
+    "id": "c7f50369-dc87-4bb2-88a2-6212589f0c93",
+    "slug": "whacka",
+    "category": "code"
+  },
+  {
+    "id": "b09f80e0-423c-4163-bf8d-bc78e4c76c9e",
+    "slug": "durable-co",
+    "category": "productivity"
+  },
+  {
+    "id": "23a4254f-86ac-4245-87e7-fafaf6e7a074",
+    "slug": "sonara",
+    "category": "productivity"
+  },
+  {
+    "id": "4a01b675-5f81-4cea-8ce0-bbc0975da8d1",
+    "slug": "soundraw",
+    "category": "audio"
+  },
+  {
+    "id": "114becc6-ffb4-452e-9f71-19ed6df0487c",
+    "slug": "mindos",
+    "category": "chatbots"
+  },
+  {
+    "id": "a3f36d2a-0490-4ed7-b27b-c587eb96f17d",
+    "slug": "renamer-ai",
+    "category": "productivity"
+  },
+  {
+    "id": "d181ce2e-882c-4ce9-bd28-130f85d2d276",
+    "slug": "sully-ai",
+    "category": "analytics"
+  },
+  {
+    "id": "ca4650ee-a7bd-4f1d-9f17-8633617cf0e1",
+    "slug": "aiml-api",
+    "category": "image"
+  },
+  {
+    "id": "9e0610f5-b9d7-483a-bb01-aebaf2a75159",
+    "slug": "ai-consulting-tools",
+    "category": "analytics"
+  },
+  {
+    "id": "dbdb89c5-a62d-444f-8d34-84da86a030e7",
+    "slug": "patterned-ai",
+    "category": "analytics"
+  },
+  {
+    "id": "1dd14463-051f-4b77-902f-4dbe496b0c57",
+    "slug": "wegic",
+    "category": "design"
+  },
+  {
+    "id": "c39576ce-bac7-4212-83dc-72d43bef21bd",
+    "slug": "freebeat",
+    "category": "video"
+  },
+  {
+    "id": "09d14e11-9076-428e-9c9b-3c4aa8abc657",
+    "slug": "speechify",
+    "category": "audio"
+  },
+  {
+    "id": "4ceae53f-7d2e-4048-9959-98b47fb27442",
+    "slug": "vacay",
+    "category": "chatbots"
+  },
+  {
+    "id": "1d9de3be-4f16-4c2f-9b8c-acba6281d650",
+    "slug": "bizcard",
+    "category": "business"
+  },
+  {
+    "id": "eb9cd774-c2f4-4027-838b-50e63240c573",
+    "slug": "deep-realms",
+    "category": "writing"
+  },
+  {
+    "id": "79477fc9-13fc-4666-812c-8af2cb52ef3b",
+    "slug": "replika",
+    "category": "chatbots"
+  },
+  {
+    "id": "80f58afe-ce92-4ce8-bdc1-dfefa5da0de6",
+    "slug": "cutout-pro",
+    "category": "image"
+  },
+  {
+    "id": "255eec6e-1931-495e-a55c-fcbfe09c4120",
+    "slug": "practalk",
+    "category": "productivity"
+  },
+  {
+    "id": "62823456-3d32-4af7-a467-0b91b2059072",
+    "slug": "bigshort",
+    "category": "analytics"
+  },
+  {
+    "id": "6fd301c9-4125-47be-9c46-ef7921199f29",
+    "slug": "immersive-translate",
+    "category": "productivity"
+  },
+  {
+    "id": "e90fa294-a57e-4bb7-89a7-e7ea0d311a6e",
+    "slug": "elai-io",
+    "category": "video"
+  },
+  {
+    "id": "abbae7a1-7188-47bb-b581-196b5b235a28",
+    "slug": "amira-learning",
+    "category": "productivity"
+  },
+  {
+    "id": "3409af98-e6a5-4d40-93b1-9d718600c5ae",
+    "slug": "saywhatt",
+    "category": "chatbots"
+  },
+  {
+    "id": "9637a99d-592f-4e97-b98e-d10516abe746",
+    "slug": "voxify",
+    "category": "audio"
+  },
+  {
+    "id": "1c0a286d-062e-4cf2-b8bb-fd784c1f274c",
+    "slug": "snackz-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "a3027c9b-c1f6-4034-b977-c03e2633cffa",
+    "slug": "salescloser-ai",
+    "category": "business"
+  },
+  {
+    "id": "91b8e80f-bc6b-4eff-82f5-02372fbe30b5",
+    "slug": "prophotos",
+    "category": "image"
+  },
+  {
+    "id": "a6eabbb2-b899-45c1-a1e6-fd4de1b3db68",
+    "slug": "ai-phone",
+    "category": "chatbots"
+  },
+  {
+    "id": "9360683f-b247-4fe6-b95c-ae4740d761cc",
+    "slug": "tutorai",
+    "category": "research"
+  },
+  {
+    "id": "aa664b5d-f970-48ff-b6cd-803f7f096ec5",
+    "slug": "appdeploy",
+    "category": "code"
+  },
+  {
+    "id": "74409b2f-4746-449c-9f6b-71f57c6f9803",
+    "slug": "flick",
+    "category": "marketing"
+  },
+  {
+    "id": "e5443e33-b0b1-46b8-9e5e-6cf201297b52",
+    "slug": "neurons-ai",
+    "category": "image"
+  },
+  {
+    "id": "350a8185-a785-4a79-9097-f3fbec063bba",
+    "slug": "vidiofy",
+    "category": "video"
+  },
+  {
+    "id": "9122be17-248c-404b-97a5-8ae540c6edad",
+    "slug": "praktika-ai",
+    "category": "other"
+  },
+  {
+    "id": "303f574f-ceff-4f6d-a8d7-21f7d96af40d",
+    "slug": "pandada-ai",
+    "category": "analytics"
+  },
+  {
+    "id": "4d8a5b27-78d3-4e9b-9834-633a4cd4489e",
+    "slug": "wondershare-virtulook",
+    "category": "image"
+  },
+  {
+    "id": "9cc6039b-e776-41de-ac53-250d5f127908",
+    "slug": "sync",
+    "category": "video"
+  },
+  {
+    "id": "71a9ca07-786c-4b44-993b-39ce8318b060",
+    "slug": "flowjin",
+    "category": "video"
+  },
+  {
+    "id": "7d281ac7-0899-4e43-a074-4e880ac66f8d",
+    "slug": "magicpost",
+    "category": "writing"
+  },
+  {
+    "id": "7cf3b125-8094-4005-9145-1a3b13bc65d1",
+    "slug": "suno-ai-bark",
+    "category": "audio"
+  },
+  {
+    "id": "4d45605e-4bee-4237-a43c-cc5eed93e0fe",
+    "slug": "ai2sql",
+    "category": "code"
+  },
+  {
+    "id": "2570de4f-414b-45b0-bfbc-9f1f7e9d6367",
+    "slug": "airmusic",
+    "category": "audio"
+  },
+  {
+    "id": "8683d90c-dcff-4cb3-844d-920883bfe305",
+    "slug": "langotalk",
+    "category": "chatbots"
+  },
+  {
+    "id": "1282faa6-3f1c-4bca-840b-e3a273873f1b",
+    "slug": "glean",
+    "category": "research"
+  },
+  {
+    "id": "2a0079e9-5d49-4827-82e1-92ee1cf4ea45",
+    "slug": "aicut",
+    "category": "video"
+  },
+  {
+    "id": "b305d354-adad-4676-8beb-e51ce0ab943d",
+    "slug": "fraimebot",
+    "category": "chatbots"
+  },
+  {
+    "id": "cc514ca8-22a2-43ea-903f-9c565013aa72",
+    "slug": "hyperbound",
+    "category": "chatbots"
+  },
+  {
+    "id": "389b75db-dfae-465f-898a-a8db2924a4cc",
+    "slug": "oss-insight",
+    "category": "research"
+  },
+  {
+    "id": "8903795c-183a-4068-b445-0cc6a3a3951f",
+    "slug": "uizard",
+    "category": "design"
+  },
+  {
+    "id": "7340d97c-d449-4899-97b0-265c66a9c530",
+    "slug": "travelnaut",
+    "category": "writing"
+  },
+  {
+    "id": "811ad637-23df-4358-b10a-25cddf67bac0",
+    "slug": "ema",
+    "category": "chatbots"
+  },
+  {
+    "id": "1b43a991-34ee-45e1-9491-ba3555092b58",
+    "slug": "topaz-labs",
+    "category": "image"
+  },
+  {
+    "id": "9517853e-2492-4ce3-8699-e4ffe9e3f5ab",
+    "slug": "personalai",
+    "category": "chatbots"
+  },
+  {
+    "id": "93a2bb5a-420c-47c9-b8d0-f9b476f0b03d",
+    "slug": "magic-studio",
+    "category": "image"
+  },
+  {
+    "id": "9a1c67b8-7980-4d72-9bfb-7d3d37c77cdb",
+    "slug": "pabbly-connect",
+    "category": "productivity"
+  },
+  {
+    "id": "9f15c3b0-856d-4266-ad0c-ac9f747db53c",
+    "slug": "dora-ai",
+    "category": "design"
+  },
+  {
+    "id": "9b6121e1-da52-4f4c-83f7-ab934f975bcb",
+    "slug": "bardeen-ai",
+    "category": "productivity"
+  },
+  {
+    "id": "75bf342d-25a2-4a42-beed-809a1e63e29a",
+    "slug": "receiptorai",
+    "category": "business"
+  },
+  {
+    "id": "7c9164c7-98a0-42a9-a8df-1d25b7efd527",
+    "slug": "coinfeeds",
+    "category": "research"
+  },
+  {
+    "id": "5bec11c1-1ce6-4a32-95db-b69809b323cc",
+    "slug": "writehuman",
+    "category": "writing"
+  },
+  {
+    "id": "aa7eb5eb-9056-4f27-a616-925303a20254",
+    "slug": "superagi",
+    "category": "code"
+  },
+  {
+    "id": "739a621c-0a67-428a-b1e9-076a231a0b8b",
+    "slug": "casetext",
+    "category": "research"
+  },
+  {
+    "id": "394a173f-5c6b-4fd9-9795-2268828c195f",
+    "slug": "argil",
+    "category": "video"
+  },
+  {
+    "id": "113757ab-2603-4beb-828f-d785e6a7f846",
+    "slug": "yoodli-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "ffb09b79-cb23-4e9f-ab37-11ee3d26251d",
+    "slug": "descript",
+    "category": "video"
+  },
+  {
+    "id": "f1324721-0503-44b4-98ea-da691eea49f3",
+    "slug": "socialbee",
+    "category": "image"
+  },
+  {
+    "id": "5c9fefb5-8e1e-4b3b-a105-5af549a933d4",
+    "slug": "autodesk-forma",
+    "category": "analytics"
+  },
+  {
+    "id": "80c58a61-5508-41e2-8550-80f6750cf68d",
+    "slug": "voice-agents",
+    "category": "chatbots"
+  },
+  {
+    "id": "0ca410a8-2f09-477d-9656-fdd3466d843a",
+    "slug": "text2sql",
+    "category": "code"
+  },
+  {
+    "id": "8b674fc4-0360-4f05-b545-bbcb36283a65",
+    "slug": "insmind",
+    "category": "image"
+  },
+  {
+    "id": "879d1e35-e454-47ca-929b-2345e1ffdda2",
+    "slug": "box",
+    "category": "productivity"
+  },
+  {
+    "id": "db515975-3997-498c-9d77-68b916e597d9",
+    "slug": "aiapply",
+    "category": "business"
+  },
+  {
+    "id": "fea6ecf3-69de-43de-b2c6-3a9a313dbe98",
+    "slug": "stratupai",
+    "category": "research"
+  },
+  {
+    "id": "f5df164b-dd1e-42df-8dfc-9b5afa64e801",
+    "slug": "hypergro",
+    "category": "video"
+  },
+  {
+    "id": "8da82e44-d51c-46c9-beb8-92bc44495f60",
+    "slug": "xeditai",
+    "category": "writing"
+  },
+  {
+    "id": "983fa510-eb6d-417a-8b46-a75484a0d05e",
+    "slug": "jobwizard",
+    "category": "productivity"
+  },
+  {
+    "id": "a3b8d5a4-6474-4b99-a926-a88a5bca6d9a",
+    "slug": "notta",
+    "category": "productivity"
+  },
+  {
+    "id": "1805aac8-6c92-43bc-a2ae-35807c85df8f",
+    "slug": "kaedim",
+    "category": "image"
+  },
+  {
+    "id": "74360e75-3f71-46d0-8894-3008335e3ddc",
+    "slug": "looka",
+    "category": "design"
+  },
+  {
+    "id": "494aac44-d2e9-4a93-b43d-f5f67a2cda5b",
+    "slug": "bridgewise",
+    "category": "analytics"
+  },
+  {
+    "id": "89805d8a-033d-4236-b5f4-0d66cf9040cc",
+    "slug": "pykaso-ai",
+    "category": "image"
+  },
+  {
+    "id": "a649565a-550c-411d-a95f-5cc45829034f",
+    "slug": "runware",
+    "category": "image"
+  },
+  {
+    "id": "0eef9598-fc7a-46d6-80b3-19a34d5f3d9b",
+    "slug": "karavideo",
+    "category": "video"
+  },
+  {
+    "id": "b5c66028-a6c8-4efc-93c2-6864536dda37",
+    "slug": "audyo",
+    "category": "audio"
+  },
+  {
+    "id": "8bae8b21-5211-4e3e-9927-e94d1ff005b5",
+    "slug": "zoho-social",
+    "category": "marketing"
+  },
+  {
+    "id": "48ae1de7-4bf0-40da-bb01-90da76cbb2b0",
+    "slug": "pencil",
+    "category": "analytics"
+  },
+  {
+    "id": "d48d465d-5590-4979-b304-7984de697d29",
+    "slug": "trello",
+    "category": "productivity"
+  },
+  {
+    "id": "43eb3f9b-5de8-43c2-9390-6e90d01f4324",
+    "slug": "noah",
+    "category": "code"
+  },
+  {
+    "id": "4a2f68ed-a0c3-4aa6-ae24-a1fe3108d487",
+    "slug": "chatplayground",
+    "category": "chatbots"
+  },
+  {
+    "id": "65837a94-57ca-4dd1-b2b2-3dcb34a0e014",
+    "slug": "verdent",
+    "category": "code"
+  },
+  {
+    "id": "4b93467a-5e46-4da1-ac8c-8c96c7461ade",
+    "slug": "carpl-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "15737121-7272-42c7-b4cf-bb7d115ef95a",
+    "slug": "pixaiart",
+    "category": "image"
+  },
+  {
+    "id": "dd919ac2-95a6-4214-9712-5de97ebe98d1",
+    "slug": "wan",
+    "category": "image"
+  },
+  {
+    "id": "802b9317-d722-4a7e-936d-9ef4a9a985a5",
+    "slug": "adobaro",
+    "category": "video"
+  },
+  {
+    "id": "65815b6f-48d1-4fcb-b318-522ed61c5b23",
+    "slug": "atlas-new",
+    "category": "analytics"
+  },
+  {
+    "id": "119d82eb-2096-490c-abb4-d31c37d03acd",
+    "slug": "promptperfect",
+    "category": "code"
+  },
+  {
+    "id": "aeedefd2-501b-47ce-91fa-1d754cf9f150",
+    "slug": "quadratic",
+    "category": "productivity"
+  },
+  {
+    "id": "918239b7-405e-4956-86c0-ca1d73647de1",
+    "slug": "magicform",
+    "category": "business"
+  },
+  {
+    "id": "c5bbb6e3-2d1a-41f3-9f2b-60df509732ba",
+    "slug": "aiphotoeditor",
+    "category": "image"
+  },
+  {
+    "id": "3b599704-341d-4a63-ac0d-96ecf0c937b2",
+    "slug": "collov",
+    "category": "image"
+  },
+  {
+    "id": "38541bc5-513a-4e82-b6a1-b4b2b752d7a2",
+    "slug": "free-ai-resume-generator",
+    "category": "writing"
+  },
+  {
+    "id": "66ee44f8-05c5-4921-b498-3e83521582c5",
+    "slug": "flot-ai",
+    "category": "writing"
+  },
+  {
+    "id": "b292c7ea-bde1-4e10-8b80-19f1dad34c74",
+    "slug": "turboscribe",
+    "category": "audio"
+  },
+  {
+    "id": "ce235321-ce46-495a-835d-fdad3162b721",
+    "slug": "gptgo",
+    "category": "code"
+  },
+  {
+    "id": "212fce0f-818e-4026-9ee1-2bedbeb3e330",
+    "slug": "runsybil",
+    "category": "analytics"
+  },
+  {
+    "id": "25420026-551e-4124-89a2-16c6eac3d0ec",
+    "slug": "novavoice",
+    "category": "audio"
+  },
+  {
+    "id": "a844c6b4-9979-4f97-8977-5df9a5371ad9",
+    "slug": "sensay",
+    "category": "chatbots"
+  },
+  {
+    "id": "b3d337d9-76da-4e91-bc67-fa872de0d2a0",
+    "slug": "microsoft-designer",
+    "category": "image"
+  },
+  {
+    "id": "478cb96c-818a-40dd-a142-3efb8724094b",
+    "slug": "ai-app-generator",
+    "category": "code"
+  },
+  {
+    "id": "6d1645da-1a49-4237-9ca2-88fb81531f08",
+    "slug": "kraftful",
+    "category": "analytics"
+  },
+  {
+    "id": "69b90fbb-be4b-4490-a998-0785e0362c16",
+    "slug": "gptconsole",
+    "category": "image"
+  },
+  {
+    "id": "b5a4bd5f-6e4f-4a22-95e4-0f23d53971ca",
+    "slug": "graswald",
+    "category": "image"
+  },
+  {
+    "id": "a1990594-1a7c-4d8d-929d-3edad698a0a4",
+    "slug": "tattoosai",
+    "category": "image"
+  },
+  {
+    "id": "ce17e007-ee25-4adf-8f33-3f990a387b46",
+    "slug": "copyai",
+    "category": "writing"
+  },
+  {
+    "id": "aea55983-3dcb-4e15-9295-f72e0c0808cd",
+    "slug": "tely-ai",
+    "category": "productivity"
+  },
+  {
+    "id": "b994c869-8745-4ff6-96c2-d81299ad7e61",
+    "slug": "deli",
+    "category": "business"
+  },
+  {
+    "id": "13235de1-ab9f-482b-9f4a-a2c517fd670f",
+    "slug": "docus",
+    "category": "other"
+  },
+  {
+    "id": "25a746e6-fb15-4cda-a999-655494b7837e",
+    "slug": "codegeex",
+    "category": "code"
+  },
+  {
+    "id": "c3c8d65c-a75a-49e3-baf3-0bfaf060a6df",
+    "slug": "network-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "a0d5aaa5-a63d-4c6f-b9db-516ebd022eb9",
+    "slug": "seozilla",
+    "category": "marketing"
+  },
+  {
+    "id": "f26585d8-4aa0-4eac-887a-5ea101119dc1",
+    "slug": "10web",
+    "category": "image"
+  },
+  {
+    "id": "b3965e1f-a6fe-4578-8349-b86c4f4cb164",
+    "slug": "gita-gpt",
+    "category": "chatbots"
+  },
+  {
+    "id": "3892cd4e-7b6c-4775-95bc-d583f220bff6",
+    "slug": "skoot",
+    "category": "chatbots"
+  },
+  {
+    "id": "bb997f9f-3b85-492c-919c-f56e186104c7",
+    "slug": "google-gemini",
+    "category": "writing"
+  },
+  {
+    "id": "893789ad-e5a1-479b-8733-5bf1f238906b",
+    "slug": "claude",
+    "category": "chatbots"
+  },
+  {
+    "id": "3f067c00-bc35-4556-b828-a97a2c8e7558",
+    "slug": "booke-ai",
+    "category": "analytics"
+  },
+  {
+    "id": "d1c480fc-265c-4cd4-b7a5-e12fca279f80",
+    "slug": "velona",
+    "category": "analytics"
+  },
+  {
+    "id": "e90b5d32-ade7-4208-ac16-7d9a682c7dd8",
+    "slug": "ai-social-media-post-generator-or-semrush",
+    "category": "marketing"
+  },
+  {
+    "id": "330405a8-6400-4404-a509-3da4cde49e4f",
+    "slug": "boomy",
+    "category": "audio"
+  },
+  {
+    "id": "4c702d80-8c4f-4d03-bcf8-416759b05262",
+    "slug": "aftersession",
+    "category": "productivity"
+  },
+  {
+    "id": "b63af9f3-aec7-4402-a9c4-7c5de0e7de4d",
+    "slug": "ella",
+    "category": "video"
+  },
+  {
+    "id": "debb3c69-24d9-4424-95a7-8fffa38bbb4e",
+    "slug": "upsynth",
+    "category": "image"
+  },
+  {
+    "id": "1469ce36-aefd-4983-9710-21f4b090d343",
+    "slug": "pixelcut",
+    "category": "image"
+  },
+  {
+    "id": "11386020-e0b5-4a87-90aa-22b27956eca2",
+    "slug": "toqan",
+    "category": "code"
+  },
+  {
+    "id": "0047d64a-6633-4cc0-9083-7a96b8441b8e",
+    "slug": "alphaai-capital",
+    "category": "chatbots"
+  },
+  {
+    "id": "9887d20d-6f6d-4904-b139-84310950afcf",
+    "slug": "civils-ai",
+    "category": "productivity"
+  },
+  {
+    "id": "0be04104-6c31-47b3-a840-f4d5e0d64534",
+    "slug": "esai",
+    "category": "writing"
+  },
+  {
+    "id": "7fa8df1c-0aa7-44c9-9de8-9ba8c92c86c8",
+    "slug": "anijam-ai",
+    "category": "video"
+  },
+  {
+    "id": "1fe9ffde-ac47-496f-a468-1e968f8cbe9e",
+    "slug": "artbreeder",
+    "category": "image"
+  },
+  {
+    "id": "67f27c4e-fcfb-475b-a0ca-d9fca1df96df",
+    "slug": "shadow",
+    "category": "productivity"
+  },
+  {
+    "id": "b617712c-0d5d-4385-85c4-79a91021dfdf",
+    "slug": "xpander-ai",
+    "category": "code"
+  },
+  {
+    "id": "915cb0e0-121f-4618-a7ed-94a39f6a2619",
+    "slug": "julius",
+    "category": "analytics"
+  },
+  {
+    "id": "f80f20e7-a2ee-415b-890b-6f0b3f30acfd",
+    "slug": "midjourney",
+    "category": "image"
+  },
+  {
+    "id": "de241092-306c-46c3-8a20-cdc98cf7f34e",
+    "slug": "protectai",
+    "category": "analytics"
+  },
+  {
+    "id": "299fb7bb-50b3-4e34-952e-bc9e6d357ec4",
+    "slug": "characterx",
+    "category": "image"
+  },
+  {
+    "id": "342878c0-38b5-4847-8df0-e01203f6d7e6",
+    "slug": "rapport",
+    "category": "chatbots"
+  },
+  {
+    "id": "3793e863-b602-4dc3-b6a2-3ac957e5716f",
+    "slug": "stable-horde",
+    "category": "writing"
+  },
+  {
+    "id": "8a07ab64-5367-46c3-922b-2e702c0fc4c7",
+    "slug": "undetectable-ai-pro",
+    "category": "writing"
+  },
+  {
+    "id": "467f9ccd-3bd5-4255-afdc-8fa173d38576",
+    "slug": "dall-e-3",
+    "category": "image"
+  },
+  {
+    "id": "d0194e8f-ebf7-433f-b14d-e9fefc99334e",
+    "slug": "poptask",
+    "category": "productivity"
+  },
+  {
+    "id": "a4704e36-b956-48f0-973b-4fa85592660a",
+    "slug": "get3d-nvidia",
+    "category": "design"
+  },
+  {
+    "id": "fc23e6d8-5300-4bce-adc1-714ffabd6230",
+    "slug": "sellerpic",
+    "category": "image"
+  },
+  {
+    "id": "d5c03e5a-2109-47d5-95a9-9a1c7152f012",
+    "slug": "publicai",
+    "category": "analytics"
+  },
+  {
+    "id": "387a1b8f-b148-4a5d-9646-6e92f55af5cd",
+    "slug": "vmeg",
+    "category": "video"
+  },
+  {
+    "id": "d90e1c72-6bfb-4d05-88b4-bb7ac8052ee0",
+    "slug": "summify",
+    "category": "marketing"
+  },
+  {
+    "id": "47be302c-8072-4cdf-a89f-146ed27d09ff",
+    "slug": "splutter-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "1d9c6b94-dd1c-4ed0-be7b-18288d3f2e83",
+    "slug": "omnia",
+    "category": "marketing"
+  },
+  {
+    "id": "17aef20b-198e-4ad5-91a0-e71435225e37",
+    "slug": "abby",
+    "category": "chatbots"
+  },
+  {
+    "id": "a98f255c-b386-467e-9ded-e1bdd86e618c",
+    "slug": "ai2image",
+    "category": "image"
+  },
+  {
+    "id": "940269ad-6794-4b94-b72f-672789805306",
+    "slug": "vectorize",
+    "category": "code"
+  },
+  {
+    "id": "2dddf9f1-f4f5-4870-baf3-f28c1d9b73f7",
+    "slug": "weryai",
+    "category": "image"
+  },
+  {
+    "id": "7e1e8216-74dd-40b2-abb2-9465d9de83c2",
+    "slug": "reclaim",
+    "category": "productivity"
+  },
+  {
+    "id": "9334e721-1e50-4692-a0ab-8183c7a0a726",
+    "slug": "questas",
+    "category": "writing"
+  },
+  {
+    "id": "daac9b6d-40b5-474b-93a2-42979daa3d7d",
+    "slug": "teachable-machine",
+    "category": "code"
+  },
+  {
+    "id": "f2a71a2a-9636-4691-8018-d3ae5b2aa857",
+    "slug": "helium-10",
+    "category": "chatbots"
+  },
+  {
+    "id": "78c77f43-3e09-492f-8d63-bdc74413326e",
+    "slug": "tortus",
+    "category": "other"
+  },
+  {
+    "id": "9d41bf5a-6d8b-4cb3-ad7b-d3d63d1458b6",
+    "slug": "chronicle",
+    "category": "design"
+  },
+  {
+    "id": "c5c297a9-a1ff-4fbe-8b4e-d10b96288619",
+    "slug": "vid-ai",
+    "category": "video"
+  },
+  {
+    "id": "21f21efb-5870-40f9-98a9-cb4e34e28daa",
+    "slug": "getfreed",
+    "category": "writing"
+  },
+  {
+    "id": "f6dc677d-8779-47a0-b366-b5b13574f9ad",
+    "slug": "namecheap-logo-maker",
+    "category": "design"
+  },
+  {
+    "id": "0b64042c-12a6-48a1-ad5d-d3afbe41cd29",
+    "slug": "evalyze",
+    "category": "code"
+  },
+  {
+    "id": "48217088-d2a8-41a6-b37b-4db82bedbd73",
+    "slug": "clickup",
+    "category": "productivity"
+  },
+  {
+    "id": "32741ef8-5d19-4b90-9655-f9279c431eb7",
+    "slug": "merlin",
+    "category": "writing"
+  },
+  {
+    "id": "8e721de2-3456-4143-8467-859e85ea235e",
+    "slug": "overjet",
+    "category": "other"
+  },
+  {
+    "id": "2f7ab0bb-4cdd-46b4-a84c-ca35fab6bd67",
+    "slug": "gamma",
+    "category": "design"
+  },
+  {
+    "id": "7c9ca22a-858c-4fd4-8b54-c868b8efc2d0",
+    "slug": "x-design",
+    "category": "image"
+  },
+  {
+    "id": "f96bd03c-f32d-472e-8be4-89ee7c7230d2",
+    "slug": "quilter",
+    "category": "productivity"
+  },
+  {
+    "id": "083195a2-67a1-4b0c-98c6-e3df27867d8c",
+    "slug": "magnific-ai",
+    "category": "image"
+  },
+  {
+    "id": "baa2a2eb-eee7-48cb-ae06-275988a38bcc",
+    "slug": "promptcompose",
+    "category": "code"
+  },
+  {
+    "id": "7bd9d51b-eb00-4624-9d92-91cb57e5c641",
+    "slug": "cxscore",
+    "category": "research"
+  },
+  {
+    "id": "91fe6052-5c47-47b2-b716-5d330269ed0b",
+    "slug": "etsygenerator",
+    "category": "writing"
+  },
+  {
+    "id": "53a11239-14c2-47a5-9557-4525c1d85cb7",
+    "slug": "magnific-ai-video-generator",
+    "category": "video"
+  },
+  {
+    "id": "db35360e-eb29-4a19-aeef-e942c37a45a1",
+    "slug": "call-annie",
+    "category": "chatbots"
+  },
+  {
+    "id": "051d4bd5-cdee-41b1-8644-6e85776e80fb",
+    "slug": "graphy",
+    "category": "analytics"
+  },
+  {
+    "id": "ee268878-3a98-42d5-9a88-59fbba4a92a7",
+    "slug": "document-crunch",
+    "category": "productivity"
+  },
+  {
+    "id": "c17268d4-6b63-462c-abe2-6ea897eb4899",
+    "slug": "swapp",
+    "category": "analytics"
+  },
+  {
+    "id": "b4a09c52-dc81-4594-9ae8-1952179ba400",
+    "slug": "hiclip",
+    "category": "video"
+  },
+  {
+    "id": "90d07da5-d8d7-454c-b1cd-61d9de7a03af",
+    "slug": "angry-email-translator",
+    "category": "writing"
+  },
+  {
+    "id": "b021de8e-6c45-41c9-a5f3-22e6a7706907",
+    "slug": "replyio",
+    "category": "marketing"
+  },
+  {
+    "id": "a1ed650d-beca-4bce-a244-71820432398d",
+    "slug": "vondy-ai",
+    "category": "analytics"
+  },
+  {
+    "id": "912b42fe-5941-4eea-8611-3dcbbe3b905f",
+    "slug": "twenty",
+    "category": "business"
+  },
+  {
+    "id": "3f44ea32-b4dd-4d0c-b191-b9bd3a38edfc",
+    "slug": "cgdream",
+    "category": "image"
+  },
+  {
+    "id": "9bf46413-9daa-40e0-95c0-984e31e3ef9e",
+    "slug": "free-ai-essay-writer",
+    "category": "writing"
+  },
+  {
+    "id": "3bc4546d-2d98-41ff-b7ce-ab553576013a",
+    "slug": "diffusionbee",
+    "category": "image"
+  },
+  {
+    "id": "3119c32c-b1a8-4e75-88e0-a60f65e54c78",
+    "slug": "getfloorplan",
+    "category": "image"
+  },
+  {
+    "id": "07f34d2d-0333-4691-82d3-b2fbc374768a",
+    "slug": "avatar-ai",
+    "category": "image"
+  },
+  {
+    "id": "937c94c0-0799-41b5-a2a7-f4fb8c11fa37",
+    "slug": "syllaby",
+    "category": "writing"
+  },
+  {
+    "id": "537d5b23-3fa0-4b9a-8f9d-2b0f3a796ee1",
+    "slug": "meshcapade",
+    "category": "image"
+  },
+  {
+    "id": "5ff568ac-defe-421e-a48e-3fe518044fb6",
+    "slug": "wondershare-presentory",
+    "category": "design"
+  },
+  {
+    "id": "79704808-bb90-4e3d-854e-79d10aaf161c",
+    "slug": "marketing-strategy-generator",
+    "category": "marketing"
+  },
+  {
+    "id": "256989f8-bf07-4593-b73b-dabe706567d1",
+    "slug": "werd",
+    "category": "writing"
+  },
+  {
+    "id": "bdcbdc98-58f4-492f-a350-91bf6853cab2",
+    "slug": "storyboard-hero",
+    "category": "image"
+  },
+  {
+    "id": "a14519bd-5fa1-4c67-aad0-358e1d0549b6",
+    "slug": "haiper",
+    "category": "video"
+  },
+  {
+    "id": "40863afa-6879-4a25-9eeb-285822e42ea6",
+    "slug": "cleo-comply",
+    "category": "business"
+  },
+  {
+    "id": "a8dd532f-5115-4fbd-8a11-ceb97ba970e0",
+    "slug": "swapfans",
+    "category": "image"
+  },
+  {
+    "id": "f44c7b62-11f0-429d-81eb-04c3a65508ff",
+    "slug": "miro",
+    "category": "image"
+  },
+  {
+    "id": "c30475e3-bcec-4c23-bb42-c39431f91326",
+    "slug": "softr",
+    "category": "business"
+  },
+  {
+    "id": "1b2993ae-ad4e-4d83-add4-8808fa0a6124",
+    "slug": "minion-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "33b8bd60-6d9a-4859-803b-9a2ffcd8e3ea",
+    "slug": "mnml-ai",
+    "category": "image"
+  },
+  {
+    "id": "7bef4164-c0dd-40e2-b85b-7b675ed0269e",
+    "slug": "dealsizeai",
+    "category": "business"
+  },
+  {
+    "id": "694cfa15-b7b3-467d-9191-fba192872322",
+    "slug": "tradeos-ai",
+    "category": "code"
+  },
+  {
+    "id": "94fa8bf4-4587-41cd-abfb-43775c2478d5",
+    "slug": "relativity",
+    "category": "business"
+  },
+  {
+    "id": "ed8423df-5e6d-4c4f-9899-85166dca218f",
+    "slug": "instantanswers",
+    "category": "chatbots"
+  },
+  {
+    "id": "54eb9dda-dda4-4d31-8d1b-025b36cc3e57",
+    "slug": "outread",
+    "category": "writing"
+  },
+  {
+    "id": "c8f6c546-4fb2-4581-bd11-de58adb76deb",
+    "slug": "rewarxstudio",
+    "category": "writing"
+  },
+  {
+    "id": "75734f2a-8513-4ced-9165-8c162b995305",
+    "slug": "seo-juice",
+    "category": "marketing"
+  },
+  {
+    "id": "ddf89f5c-1907-415d-87b4-43cfea843c56",
+    "slug": "cake-resume-checker",
+    "category": "business"
+  },
+  {
+    "id": "d8cbe415-4c4f-470a-9d6e-fc3142d25c1b",
+    "slug": "ask-layla",
+    "category": "research"
+  },
+  {
+    "id": "30633fb8-d1e0-49cd-b684-5c0b26467aa3",
+    "slug": "uncensored-com",
+    "category": "code"
+  },
+  {
+    "id": "fb825693-f77f-43cb-b426-e5e80f01ced6",
+    "slug": "adobe-premiere-pro",
+    "category": "video"
+  },
+  {
+    "id": "fc55c5c5-be43-41b8-9d0c-28ffd764c5a9",
+    "slug": "trupeer",
+    "category": "video"
+  },
+  {
+    "id": "4f272002-4593-4a54-acf5-d05d3c1aebfd",
+    "slug": "ren",
+    "category": "chatbots"
+  },
+  {
+    "id": "3c467e56-331e-4751-9fc9-779123ece83e",
+    "slug": "sprout-social",
+    "category": "marketing"
+  },
+  {
+    "id": "977badcc-19f6-4228-8ef7-514c906f249e",
+    "slug": "aurora",
+    "category": "research"
+  },
+  {
+    "id": "429d3ec7-df97-48e3-9a1b-585bae8fec82",
+    "slug": "creative-reality-studio-d-id",
+    "category": "video"
+  },
+  {
+    "id": "32321ead-f947-4f03-81de-e3673c0ff1cf",
+    "slug": "maps-gpt",
+    "category": "image"
+  },
+  {
+    "id": "a4ec603d-f75c-4125-98d1-297b234d5588",
+    "slug": "anakinai",
+    "category": "code"
+  },
+  {
+    "id": "6ba9f76a-2145-460c-88b5-54c57441b97c",
+    "slug": "otio-ai",
+    "category": "research"
+  },
+  {
+    "id": "65287936-3842-48af-91c0-8505b49534f0",
+    "slug": "questie-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "d366495e-ffb1-4a7b-8836-8958a13a9a17",
+    "slug": "aijobs-ai",
+    "category": "code"
+  },
+  {
+    "id": "ad11c2b4-0167-447b-b337-95973ca6114a",
+    "slug": "baby-agi",
+    "category": "code"
+  },
+  {
+    "id": "6baa8c27-5519-418d-82cd-9ac38b279736",
+    "slug": "taja-ai",
+    "category": "marketing"
+  },
+  {
+    "id": "9b224222-7f6b-4ef8-bd09-a33449c54e4e",
+    "slug": "thoughtful-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "c6a0efc2-dc9b-42bb-b527-08979341c510",
+    "slug": "dr-muscle",
+    "category": "chatbots"
+  },
+  {
+    "id": "470e7bce-8e17-4f58-aefa-9af94f7e2759",
+    "slug": "pikto-ai-studio",
+    "category": "image"
+  },
+  {
+    "id": "3826898f-679e-41ba-9865-3e67252e3c59",
+    "slug": "amelia",
+    "category": "chatbots"
+  },
+  {
+    "id": "80ef54f5-7a7c-4f36-b718-de3609905c52",
+    "slug": "wellsaid",
+    "category": "audio"
+  },
+  {
+    "id": "a8c2187d-929e-49de-89d9-fd0ff53ee1eb",
+    "slug": "dispute-panda",
+    "category": "business"
+  },
+  {
+    "id": "b1c8c6bd-4338-42ae-8d59-b08bbfdd28e7",
+    "slug": "airbrush",
+    "category": "image"
+  },
+  {
+    "id": "605fc14a-553d-4876-8fe4-163f0c1f3347",
+    "slug": "logoai",
+    "category": "image"
+  },
+  {
+    "id": "2dbc95bf-e1cd-4916-813e-2f02b4b1b805",
+    "slug": "ai-image-to-caption-generator",
+    "category": "writing"
+  },
+  {
+    "id": "0ba381eb-6cbe-4806-9026-85c490ad071d",
+    "slug": "stealthmole",
+    "category": "business"
+  },
+  {
+    "id": "80d506d3-ebef-43a0-ac42-a5697b8c7f13",
+    "slug": "arzule",
+    "category": "business"
+  },
+  {
+    "id": "0b1dfe94-1b8c-4c60-92ef-2a871750e408",
+    "slug": "bigideasdb",
+    "category": "code"
+  },
+  {
+    "id": "8dd5a286-726c-4804-9720-873618b27cfe",
+    "slug": "architectgpt",
+    "category": "design"
+  },
+  {
+    "id": "99617ce0-fa60-4d27-80b9-1fc8450d2d0e",
+    "slug": "audiosocket",
+    "category": "audio"
+  },
+  {
+    "id": "39b60424-c3e9-4e42-ae92-fa4ae0ec9347",
+    "slug": "munch-studio",
+    "category": "image"
+  },
+  {
+    "id": "7eebfae8-9779-414b-b9f8-72a15c816a40",
+    "slug": "sahara-ai",
+    "category": "code"
+  },
+  {
+    "id": "7756dc9b-16ac-4f62-bdb7-978e80cb4eee",
+    "slug": "studyx",
+    "category": "writing"
+  },
+  {
+    "id": "24e4f7c5-6a17-4f99-a58d-a4679c8a7a8b",
+    "slug": "zarla",
+    "category": "business"
+  },
+  {
+    "id": "6551959b-6856-42a3-9da2-2b13bd2094a2",
+    "slug": "sonia",
+    "category": "other"
+  },
+  {
+    "id": "4122c2a0-7b41-4a03-84bb-c5c6404f6848",
+    "slug": "outreach",
+    "category": "business"
+  },
+  {
+    "id": "0ddb5340-c75b-4bd8-9dc8-4355b20e1993",
+    "slug": "cogna",
+    "category": "research"
+  },
+  {
+    "id": "c6c9d593-448d-4c72-9e2e-b693f377efc7",
+    "slug": "clipchamp",
+    "category": "video"
+  },
+  {
+    "id": "86118a0e-ad52-4053-bdda-eb28a865d8db",
+    "slug": "hourone",
+    "category": "video"
+  },
+  {
+    "id": "7d6f0617-7ecd-4155-b6fe-933c467963b6",
+    "slug": "comment-generator",
+    "category": "marketing"
+  },
+  {
+    "id": "4e05884f-316c-4f4c-a0a9-dab83eee70c0",
+    "slug": "duolingo",
+    "category": "productivity"
+  },
+  {
+    "id": "20b073dc-2abf-44fb-9d60-538eac6e62fa",
+    "slug": "castmagic",
+    "category": "writing"
+  },
+  {
+    "id": "da6d5c52-bd2d-4a4b-a758-89a205127eda",
+    "slug": "numeric",
+    "category": "analytics"
+  },
+  {
+    "id": "18b81c93-148a-4581-a7c1-9a3fb197bb60",
+    "slug": "magic-travel",
+    "category": "chatbots"
+  },
+  {
+    "id": "85abbd9a-d36b-4ce1-a3bb-3f03fac5b8e7",
+    "slug": "getimgai",
+    "category": "image"
+  },
+  {
+    "id": "86b9b2cb-4f9e-44d7-b2ca-89b6844f7c7b",
+    "slug": "donely",
+    "category": "chatbots"
+  },
+  {
+    "id": "af81ffe2-4f02-4af4-9efa-a9b4fa2eca26",
+    "slug": "tabnine",
+    "category": "code"
+  },
+  {
+    "id": "3e46e8a0-b124-4289-ac6f-e7c5aa3bba83",
+    "slug": "retell",
+    "category": "audio"
+  },
+  {
+    "id": "b48f15d6-5373-41f4-bb9d-218b1975aa92",
+    "slug": "alethea",
+    "category": "chatbots"
+  },
+  {
+    "id": "fa3f8247-79b2-4542-9894-01f5808a0c39",
+    "slug": "gling",
+    "category": "video"
+  },
+  {
+    "id": "db80d85d-8649-4b37-bbd4-9f4cdddf07fd",
+    "slug": "zylon",
+    "category": "analytics"
+  },
+  {
+    "id": "b5838283-42b7-4e0b-b555-a9730355f630",
+    "slug": "yarnit",
+    "category": "marketing"
+  },
+  {
+    "id": "31030e7b-a611-436f-9caf-85fa7d75cfae",
+    "slug": "dreamlux",
+    "category": "video"
+  },
+  {
+    "id": "b79475ed-f614-4260-927d-c6b6e32eadd7",
+    "slug": "mem0",
+    "category": "chatbots"
+  },
+  {
+    "id": "5bce56ad-c245-4dda-9ab2-0d39badf1d1b",
+    "slug": "editapp-ai",
+    "category": "video"
+  },
+  {
+    "id": "cbac5bb8-b418-4c6b-95a8-03778068a02e",
+    "slug": "micro1",
+    "category": "business"
+  },
+  {
+    "id": "392bd17e-f537-496a-be18-b05a67c74c69",
+    "slug": "youware",
+    "category": "code"
+  },
+  {
+    "id": "d1b972b1-4edd-4fde-b1eb-c0f1a08ed822",
+    "slug": "mcp-showcase",
+    "category": "code"
+  },
+  {
+    "id": "b470c06a-c98e-4f95-b4c1-0f7ba6d4d4cb",
+    "slug": "cosupport-ai",
+    "category": "analytics"
+  },
+  {
+    "id": "7424ceb1-87b7-4107-93ca-103efe7e2ba2",
+    "slug": "gumloop",
+    "category": "chatbots"
+  },
+  {
+    "id": "a18d45cd-e303-4a5f-bc65-72b6ab350280",
+    "slug": "dreamstudio",
+    "category": "image"
+  },
+  {
+    "id": "c575b95e-df45-4a9e-99d6-fe2e09ba1189",
+    "slug": "gobii",
+    "category": "business"
+  },
+  {
+    "id": "32f1c97d-c211-403e-bba9-681e04b818b3",
+    "slug": "luma-ai",
+    "category": "design"
+  },
+  {
+    "id": "efda1c40-3453-4bf5-becb-51fb4915a67a",
+    "slug": "speaktor",
+    "category": "audio"
+  },
+  {
+    "id": "6594404f-b850-4bb5-8e02-e66db0e60cc5",
+    "slug": "beebee",
+    "category": "research"
+  },
+  {
+    "id": "db43f659-e700-4e50-ad9a-6e4a6c69e8ba",
+    "slug": "atomic-bot",
+    "category": "code"
+  },
+  {
+    "id": "9e5adfab-2abe-4bb1-9e82-3249e2c32140",
+    "slug": "incredible",
+    "category": "productivity"
+  },
+  {
+    "id": "ae8f94c1-8a69-46bc-ac6e-c2edc7779ae9",
+    "slug": "giselle",
+    "category": "productivity"
+  },
+  {
+    "id": "ed1f4e56-2b09-43dd-a1c4-1dea3f474ed8",
+    "slug": "lyzr",
+    "category": "productivity"
+  },
+  {
+    "id": "317ade70-a924-438b-9531-76deb1f87559",
+    "slug": "thesys",
+    "category": "code"
+  },
+  {
+    "id": "7a19c8d6-33a0-4deb-b0ce-4a6102e5a2b7",
+    "slug": "riverside",
+    "category": "video"
+  },
+  {
+    "id": "d0442880-621e-4fdf-a4d6-154ea3d4ba78",
+    "slug": "hatz-ai",
+    "category": "code"
+  },
+  {
+    "id": "643a2b37-ae01-4c84-bb70-56f6f8923c46",
+    "slug": "hostinger-horizons",
+    "category": "chatbots"
+  },
+  {
+    "id": "1b88fbcc-c819-474a-b8e0-480749a0c75c",
+    "slug": "conversica",
+    "category": "chatbots"
+  },
+  {
+    "id": "fa778863-0c00-4ba0-8ff7-92754bcf5d99",
+    "slug": "where-to",
+    "category": "analytics"
+  },
+  {
+    "id": "71ca4f6e-bc7d-42f3-9574-702a4702bbdc",
+    "slug": "harvey",
+    "category": "business"
+  },
+  {
+    "id": "67a988b6-4b8b-4312-89fc-146c2296d448",
+    "slug": "osum",
+    "category": "research"
+  },
+  {
+    "id": "523a3a31-4d7c-4cba-9143-864f1d23cb5b",
+    "slug": "safebet",
+    "category": "chatbots"
+  },
+  {
+    "id": "68aeb8a7-1e92-4bf0-b630-0efcb25c6b28",
+    "slug": "dema-ai",
+    "category": "analytics"
+  },
+  {
+    "id": "8683f716-e7a0-4871-b8f8-ddb517b83030",
+    "slug": "anaplan",
+    "category": "business"
+  },
+  {
+    "id": "e509b5c5-9273-42d3-97dc-83fc74156a05",
+    "slug": "marscode",
+    "category": "code"
+  },
+  {
+    "id": "28bb4260-a4a0-4223-93f4-1a74b335ff09",
+    "slug": "ai-lawyer",
+    "category": "business"
+  },
+  {
+    "id": "92203940-091c-42db-96cd-f45d0d04ef80",
+    "slug": "spiritt",
+    "category": "analytics"
+  },
+  {
+    "id": "3c45eecd-ada6-4324-b1c5-8f20782c19cd",
+    "slug": "llama",
+    "category": "writing"
+  },
+  {
+    "id": "aafb8efd-a001-4463-993d-bc508544178c",
+    "slug": "meta-ai",
+    "category": "image"
+  },
+  {
+    "id": "d2e935cb-6e5f-4d31-b759-5b2cbf039332",
+    "slug": "gifthuntr",
+    "category": "writing"
+  },
+  {
+    "id": "4eb2d6f7-5ae3-4f48-bfcd-96417211edda",
+    "slug": "tradinglab",
+    "category": "chatbots"
+  },
+  {
+    "id": "78aab9ab-8374-4765-b6fa-50b864f379d4",
+    "slug": "univerbal",
+    "category": "chatbots"
+  },
+  {
+    "id": "ad016af6-0672-4f96-a001-4ba9174b70e2",
+    "slug": "gong",
+    "category": "business"
+  },
+  {
+    "id": "ef1b33fe-7fbb-4cbf-ab0a-e3de92333088",
+    "slug": "artlist",
+    "category": "audio"
+  },
+  {
+    "id": "d4f94031-2845-4b38-b193-0012f7dbf514",
+    "slug": "juno-research",
+    "category": "analytics"
+  },
+  {
+    "id": "8b418902-caab-466a-b98e-b83217de3182",
+    "slug": "sightsai",
+    "category": "research"
+  },
+  {
+    "id": "33a0f68d-b40e-41cc-95de-71a0c0c93c3f",
+    "slug": "photomyne",
+    "category": "image"
+  },
+  {
+    "id": "9a73c4af-9106-4d5e-860a-c03e566361d1",
+    "slug": "fliz",
+    "category": "video"
+  },
+  {
+    "id": "4cd4cff9-8920-4283-8c85-74d5cd5119c4",
+    "slug": "layer-ai",
+    "category": "image"
+  },
+  {
+    "id": "9f957c8c-083a-4ee1-bf48-8dcfb2551887",
+    "slug": "lily-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "5cf2b59a-2804-4443-9062-8f791e58e4da",
+    "slug": "dream-decoder",
+    "category": "chatbots"
+  },
+  {
+    "id": "3a0e53d4-ae19-4d0b-a649-b080c04dd46a",
+    "slug": "flux1",
+    "category": "image"
+  },
+  {
+    "id": "e5e9894f-f645-4780-b284-1aa64e63c0d7",
+    "slug": "arya-ai",
+    "category": "analytics"
+  },
+  {
+    "id": "1d9e6b8a-7ba4-4dbd-9c02-7ea0e25ceb21",
+    "slug": "thumbnailcreator",
+    "category": "image"
+  },
+  {
+    "id": "e9538c3b-c5ef-4e65-b1b0-06714a6fa011",
+    "slug": "paxton-ai",
+    "category": "research"
+  },
+  {
+    "id": "d824bd6f-c9ec-41b1-99c3-7256c7358eb0",
+    "slug": "kiloclaw",
+    "category": "code"
+  },
+  {
+    "id": "76a98153-36b6-47f5-9b10-e80c157a62fe",
+    "slug": "everlaw",
+    "category": "business"
+  },
+  {
+    "id": "3e3e1032-ac91-4f7e-bdf4-140fe122b7be",
+    "slug": "twee",
+    "category": "writing"
+  },
+  {
+    "id": "aa46d2ea-8f1d-4b64-b24f-6868ae991164",
+    "slug": "quick-creator",
+    "category": "writing"
+  },
+  {
+    "id": "6ba88fdf-8f82-4404-b771-44f85eb586e7",
+    "slug": "respan",
+    "category": "analytics"
+  },
+  {
+    "id": "4603946a-05bf-48fb-a3a7-a447a32f4625",
+    "slug": "sudowrite",
+    "category": "writing"
+  },
+  {
+    "id": "fb490f58-1e0d-4650-8101-855a5a0bb831",
+    "slug": "synthesys-x",
+    "category": "image"
+  },
+  {
+    "id": "ccaa06b9-4c01-41d3-a092-9724d33b364f",
+    "slug": "navina",
+    "category": "analytics"
+  },
+  {
+    "id": "b52af2a9-0480-4a80-8c02-bff562862c8c",
+    "slug": "evermemos",
+    "category": "code"
+  },
+  {
+    "id": "b938ace0-b72a-49f1-9c05-97d453e04aa7",
+    "slug": "playcode",
+    "category": "code"
+  },
+  {
+    "id": "0edad0f6-3672-41f8-99cf-8d882ec43cee",
+    "slug": "educatorlab",
+    "category": "chatbots"
+  },
+  {
+    "id": "dd1ae29e-99be-4a36-b9af-741ffb6d1169",
+    "slug": "harmonai",
+    "category": "audio"
+  },
+  {
+    "id": "42e76cd0-b1a3-4feb-8cff-1c078f9b5701",
+    "slug": "comet",
+    "category": "productivity"
+  },
+  {
+    "id": "8f2753c7-1210-4a13-8ed1-92cdab30fe27",
+    "slug": "vyro-ai",
+    "category": "writing"
+  },
+  {
+    "id": "4b8416f6-6415-411b-8018-4decd44b6324",
+    "slug": "enso",
+    "category": "writing"
+  },
+  {
+    "id": "f263c04a-c73c-4ecb-89e5-57d352121662",
+    "slug": "viktor",
+    "category": "code"
+  },
+  {
+    "id": "8c3f93f0-9282-46b9-b485-737f48ec8197",
+    "slug": "munch",
+    "category": "video"
+  },
+  {
+    "id": "51f562a7-9414-4de5-b82d-2c9ba002abd2",
+    "slug": "ai-data-sidekick",
+    "category": "code"
+  },
+  {
+    "id": "eb19a4e0-46c2-4a03-92e4-44d89bae5392",
+    "slug": "wondershare-virbo",
+    "category": "video"
+  },
+  {
+    "id": "bdab1b44-59ff-4366-ba9d-ef3e347a2dbb",
+    "slug": "imagine-dev",
+    "category": "code"
+  },
+  {
+    "id": "72192efc-0adf-4b3f-8345-ee10e020d378",
+    "slug": "heymilo",
+    "category": "chatbots"
+  },
+  {
+    "id": "06e747b5-d337-48c9-a66c-a5c7b56355d4",
+    "slug": "surething",
+    "category": "chatbots"
+  },
+  {
+    "id": "8ace41e1-cc82-4f08-8d65-d12aeb9578c7",
+    "slug": "assemblyai",
+    "category": "audio"
+  },
+  {
+    "id": "b2ddb9c4-e865-4a7c-9964-d5b1c4524d17",
+    "slug": "sema4-ai",
+    "category": "code"
+  },
+  {
+    "id": "d285d230-af6b-44c2-9a2a-3541578629c6",
+    "slug": "soniox-speech-to-text",
+    "category": "audio"
+  },
+  {
+    "id": "817814b4-1181-4414-b9a2-120d24298cf3",
+    "slug": "doctrina-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "2c8c0d6d-ae30-4bf7-8ad3-c996319779b2",
+    "slug": "napier",
+    "category": "business"
+  },
+  {
+    "id": "046ddbc6-6ab7-425c-9a01-af3f93ee7394",
+    "slug": "asseti",
+    "category": "analytics"
+  },
+  {
+    "id": "78ccb9fc-972c-4f85-9fed-7e8132c5e545",
+    "slug": "lore",
+    "category": "chatbots"
+  },
+  {
+    "id": "1f7fcf55-8cc9-4c42-b151-ab4462327ef0",
+    "slug": "meetgeek",
+    "category": "productivity"
+  },
+  {
+    "id": "cdb581a8-4997-4fdc-add8-4c0f3e199ae1",
+    "slug": "moosend",
+    "category": "marketing"
+  },
+  {
+    "id": "66e744e7-1c77-41f8-afa6-81d02a600c5b",
+    "slug": "chatronix",
+    "category": "chatbots"
+  },
+  {
+    "id": "9be5a288-853d-4db2-b60e-791abadaae20",
+    "slug": "chat-prompt-genius",
+    "category": "writing"
+  },
+  {
+    "id": "86e6f4c6-8847-452b-8763-648a7a69b1f3",
+    "slug": "magicflow",
+    "category": "code"
+  },
+  {
+    "id": "800ab8d6-1e89-4326-bc93-0ad1566191bb",
+    "slug": "dezgo",
+    "category": "image"
+  },
+  {
+    "id": "b36797a7-f9ba-4f20-8c83-540f7a1692be",
+    "slug": "generor",
+    "category": "writing"
+  },
+  {
+    "id": "3b97a3f8-ba05-47a3-aae1-8bd5fca8ddc5",
+    "slug": "backlinkgpt",
+    "category": "marketing"
+  },
+  {
+    "id": "5bb6c19e-d2e6-48d0-8416-a82b3960cf8a",
+    "slug": "tubemagic",
+    "category": "video"
+  },
+  {
+    "id": "ac21f18b-9629-420a-8127-92c4a438699b",
+    "slug": "gptbots",
+    "category": "chatbots"
+  },
+  {
+    "id": "0b31a989-484b-46f8-b4b1-89d8164554e6",
+    "slug": "superintelligent",
+    "category": "productivity"
+  },
+  {
+    "id": "35910705-3fcd-4882-9c2d-95af4f9b4105",
+    "slug": "imagecreator",
+    "category": "image"
+  },
+  {
+    "id": "92021bf6-a5f2-4cf1-959c-c522ec4db59d",
+    "slug": "roamaround",
+    "category": "image"
+  },
+  {
+    "id": "5d9a7f4d-b745-49df-9d84-ad23e28f43ac",
+    "slug": "gajix",
+    "category": "code"
+  },
+  {
+    "id": "dd7761fa-882d-411d-a98c-64293ca55ae9",
+    "slug": "cades",
+    "category": "code"
+  },
+  {
+    "id": "f6d18b05-cd80-4b10-a6c0-f9544f2ec1d7",
+    "slug": "consensus",
+    "category": "research"
+  },
+  {
+    "id": "c37fbd1f-1711-4163-9d1a-a29ef85b394f",
+    "slug": "justcopy-ai",
+    "category": "code"
+  },
+  {
+    "id": "387d8079-ff66-4824-b54b-5d0a96e5e200",
+    "slug": "ai-storyboard-generator",
+    "category": "image"
+  },
+  {
+    "id": "09eeba12-c122-4573-bc3a-22b9e5c57dac",
+    "slug": "murmurcast",
+    "category": "audio"
+  },
+  {
+    "id": "bc59679d-1e90-4714-83ec-10f63c2acd22",
+    "slug": "pthai",
+    "category": "productivity"
+  },
+  {
+    "id": "f72ca21c-556b-4828-99a6-db9ba19e0033",
+    "slug": "magic-hour-ai",
+    "category": "video"
+  },
+  {
+    "id": "8393e2da-bc38-483e-9235-57c5ad4c9e72",
+    "slug": "adept",
+    "category": "analytics"
+  },
+  {
+    "id": "031c9991-e918-4b50-8c3a-5afd195af72b",
+    "slug": "daloopa",
+    "category": "analytics"
+  },
+  {
+    "id": "abcca527-d9ab-49f3-b058-5a417bbd1523",
+    "slug": "ironclaw",
+    "category": "code"
+  },
+  {
+    "id": "a7fa2451-ed7a-4057-a81f-5cb5ac24d6d6",
+    "slug": "qoves",
+    "category": "image"
+  },
+  {
+    "id": "97795e89-79ca-4b94-ac0f-2c013325344a",
+    "slug": "ninjachat-ai",
+    "category": "writing"
+  },
+  {
+    "id": "f6bd009c-dc88-4312-bf8f-8e76e518be4f",
+    "slug": "vidau",
+    "category": "marketing"
+  },
+  {
+    "id": "61857227-7a3d-48b1-8a72-63d1e2c1123a",
+    "slug": "scholarcy",
+    "category": "research"
+  },
+  {
+    "id": "0f37f96e-72e6-428d-b3ea-d8201520688e",
+    "slug": "sapling",
+    "category": "chatbots"
+  },
+  {
+    "id": "9324a8a0-6afa-44ae-a834-6293b5b8e627",
+    "slug": "upwin",
+    "category": "analytics"
+  },
+  {
+    "id": "4d0b64f7-4499-44e0-8508-fb5c88afa450",
+    "slug": "liveperson",
+    "category": "chatbots"
+  },
+  {
+    "id": "8b86dcd1-fbb2-4092-8380-88725f5174e5",
+    "slug": "snapdress",
+    "category": "design"
+  },
+  {
+    "id": "f9f6178f-3e5f-4577-a54f-a8350b9ac2d2",
+    "slug": "playht",
+    "category": "audio"
+  },
+  {
+    "id": "8d9ec815-c1e0-404a-a3e6-bd7f6c912a8a",
+    "slug": "guardrail-technologies",
+    "category": "business"
+  },
+  {
+    "id": "a9204338-b83c-4b9b-9fd9-181cf9945640",
+    "slug": "wisedocs",
+    "category": "analytics"
+  },
+  {
+    "id": "3978a097-4c3c-4430-b0e6-e1d2c659f0a5",
+    "slug": "rightjoin",
+    "category": "productivity"
+  },
+  {
+    "id": "69d73f31-8fa2-438c-8bd9-f5eb317f2d3c",
+    "slug": "hubspot-ai-website-generator",
+    "category": "code"
+  },
+  {
+    "id": "c47dc57d-e670-4883-88b2-f6505f92a6ae",
+    "slug": "rose-ai",
+    "category": "analytics"
+  },
+  {
+    "id": "8043b879-a2dd-4ff1-ab3a-b0d169709a81",
+    "slug": "slidesai",
+    "category": "design"
+  },
+  {
+    "id": "9391bdec-7a5e-4e57-b1f2-fa916feb5021",
+    "slug": "travel-plan-ai",
+    "category": "writing"
+  },
+  {
+    "id": "c64c4b7d-d95a-4f57-af7d-4c791935aea0",
+    "slug": "vimerse-studio",
+    "category": "video"
+  },
+  {
+    "id": "3b34d16a-378b-4ae9-addb-c454c5087487",
+    "slug": "gyro-autopilot",
+    "category": "chatbots"
+  },
+  {
+    "id": "a6837708-2fc4-49ce-a59d-9155ad093f20",
+    "slug": "ambient",
+    "category": "chatbots"
+  },
+  {
+    "id": "14e9c950-266e-4d62-a4cb-8a7387ed996a",
+    "slug": "runcell",
+    "category": "code"
+  },
+  {
+    "id": "e7143671-e283-4cbe-820c-e2541074d565",
+    "slug": "magic-school-ai",
+    "category": "video"
+  },
+  {
+    "id": "a0bc2459-dfc1-4718-b49c-f5efb50cef5e",
+    "slug": "luminance",
+    "category": "business"
+  },
+  {
+    "id": "6cc51ed9-d940-4702-a24e-18e787771340",
+    "slug": "quillbot",
+    "category": "writing"
+  },
+  {
+    "id": "92845bb6-48fe-4ea4-b5b7-b358f6a9e62a",
+    "slug": "creatify",
+    "category": "video"
+  },
+  {
+    "id": "0ff4493a-1ab6-41ea-bad9-8007b18fd0ea",
+    "slug": "myessaywriter-ai",
+    "category": "writing"
+  },
+  {
+    "id": "61077338-e3c7-4c1b-b799-26668c7c18ee",
+    "slug": "blink-inc",
+    "category": "code"
+  },
+  {
+    "id": "d8e47a31-5990-4f66-940c-bcab06c7b1fe",
+    "slug": "pantera-deals",
+    "category": "marketing"
+  },
+  {
+    "id": "5e750053-72e4-425d-809a-29303c5227cc",
+    "slug": "goheather",
+    "category": "business"
+  },
+  {
+    "id": "d337a20f-4644-468a-ac3d-488d07cfdaef",
+    "slug": "slazzer",
+    "category": "image"
+  },
+  {
+    "id": "fdcd1c59-acf6-482f-9139-98045e261c2b",
+    "slug": "mailmodo",
+    "category": "chatbots"
+  },
+  {
+    "id": "56a1ce81-031c-44bf-8a62-78ce82ba43d3",
+    "slug": "solid",
+    "category": "code"
+  },
+  {
+    "id": "8c306b5d-924f-4ccc-b418-5e1799ae0cd8",
+    "slug": "site123",
+    "category": "design"
+  },
+  {
+    "id": "e511a436-ffd5-4e0f-bcfe-cdf235836ba5",
+    "slug": "pine-ai",
+    "category": "analytics"
+  },
+  {
+    "id": "fe8b9a39-daf8-4f50-833e-b23a2484d4d1",
+    "slug": "conch-video",
+    "category": "video"
+  },
+  {
+    "id": "a58fcf00-2af9-4483-9d8f-ffa4ef2298f1",
+    "slug": "paradox",
+    "category": "business"
+  },
+  {
+    "id": "70a03f88-7637-4a89-aa72-05b4ba09e0e1",
+    "slug": "gptforwork",
+    "category": "productivity"
+  },
+  {
+    "id": "7ff8b1a2-4af4-4a2f-95f9-2c8bc2d6ebdc",
+    "slug": "beatwave",
+    "category": "video"
+  },
+  {
+    "id": "da206cd9-0a85-4b61-ba90-c0834695b6ed",
+    "slug": "validator-ai",
+    "category": "image"
+  },
+  {
+    "id": "3ac4912a-158e-44bd-8ee4-92f100de49f1",
+    "slug": "ai-pdf-summarizer-by-pdf-guru",
+    "category": "productivity"
+  },
+  {
+    "id": "6c5eb8bf-857c-41e9-9794-ac2c08497328",
+    "slug": "uipath",
+    "category": "business"
+  },
+  {
+    "id": "a3424666-25b1-4933-b20e-cbc109c8c41e",
+    "slug": "youmind",
+    "category": "writing"
+  },
+  {
+    "id": "eda8fd1a-8d5a-478c-a3a7-b6f3328afe61",
+    "slug": "mindra",
+    "category": "marketing"
+  },
+  {
+    "id": "35f4eb6c-14fc-4115-8b11-53908524cee5",
+    "slug": "rows-ai",
+    "category": "productivity"
+  },
+  {
+    "id": "e70f3d94-620a-462b-8bc2-c01a13968aba",
+    "slug": "findable",
+    "category": "chatbots"
+  },
+  {
+    "id": "87d936e7-7b2e-433b-95f3-b30e4819a998",
+    "slug": "mexty",
+    "category": "writing"
+  },
+  {
+    "id": "01bfa45b-0e78-4fc3-9506-01dac561753c",
+    "slug": "mulerun",
+    "category": "video"
+  },
+  {
+    "id": "f33a4b4e-71b4-48ea-a014-876f938543b2",
+    "slug": "fakeyou",
+    "category": "writing"
+  },
+  {
+    "id": "a3b269e9-f89c-46cb-8876-97ad6b58f86e",
+    "slug": "stimuler",
+    "category": "chatbots"
+  },
+  {
+    "id": "7f8d6beb-1d30-41d7-a73c-ea7e9f05df77",
+    "slug": "ovom-care",
+    "category": "analytics"
+  },
+  {
+    "id": "b1ce88ca-8014-4df2-a5f8-ba0ca0332e74",
+    "slug": "top-vs-best",
+    "category": "marketing"
+  },
+  {
+    "id": "e25edc18-6b75-46e6-8d4d-164fd5a930ed",
+    "slug": "wisdomise",
+    "category": "research"
+  },
+  {
+    "id": "35423c58-2d07-4cbf-b22f-d4525506ba28",
+    "slug": "align-ai",
+    "category": "analytics"
+  },
+  {
+    "id": "00ae0d49-6206-4398-9ac9-ba21a4e249d4",
+    "slug": "wpturbo",
+    "category": "code"
+  },
+  {
+    "id": "f9117dff-2006-4767-9abe-18b2f566ae31",
+    "slug": "chatcomparison-ai",
+    "category": "research"
+  },
+  {
+    "id": "96ab994c-75ab-48f5-b493-e7a17fb09ec1",
+    "slug": "relevance-ai",
+    "category": "business"
+  },
+  {
+    "id": "deb2a958-f856-4a60-9415-aee72c6e1d8c",
+    "slug": "housecanary",
+    "category": "analytics"
+  },
+  {
+    "id": "e9cec575-0c67-4dcb-bfc2-0aaf3d0ee301",
+    "slug": "prisma",
+    "category": "image"
+  },
+  {
+    "id": "2f156a4c-ea2e-4890-8150-537b0e65163e",
+    "slug": "parthean",
+    "category": "business"
+  },
+  {
+    "id": "4a19f3c9-8827-49e9-93b7-515c532a1abb",
+    "slug": "hyprnote",
+    "category": "productivity"
+  },
+  {
+    "id": "300eb622-d23c-4b03-b3fc-ac5e70d6d393",
+    "slug": "camb-ai",
+    "category": "video"
+  },
+  {
+    "id": "ffc86a87-9a90-4c38-8fac-9c6e46078506",
+    "slug": "jitera",
+    "category": "productivity"
+  },
+  {
+    "id": "72034f7c-13a4-4919-85b3-e853b4cec427",
+    "slug": "fiddl-art",
+    "category": "image"
+  },
+  {
+    "id": "69240ce3-6751-4117-8488-ebd827e15dcc",
+    "slug": "ascend-io",
+    "category": "productivity"
+  },
+  {
+    "id": "6be9a0ca-98a7-44a4-b313-b87f6e7aab20",
+    "slug": "writehybrid",
+    "category": "writing"
+  },
+  {
+    "id": "b6cdb718-d5e9-40dd-9411-0e1e40e2b66f",
+    "slug": "smodin",
+    "category": "writing"
+  },
+  {
+    "id": "8a0dee43-17b7-448e-89f0-bb34fd11891d",
+    "slug": "caspa-ai",
+    "category": "image"
+  },
+  {
+    "id": "8b99513f-06fe-484c-8d82-0b2d8981edc2",
+    "slug": "rad-ai",
+    "category": "business"
+  },
+  {
+    "id": "eca79ca4-5032-4ea6-b546-6e36d322cbdd",
+    "slug": "prophet-security",
+    "category": "analytics"
+  },
+  {
+    "id": "cea489c1-be94-4b07-91d3-650d189afdab",
+    "slug": "google-cloud-vision-ai",
+    "category": "image"
+  },
+  {
+    "id": "53791d1c-cc67-494e-bb1e-67a2cd078fc8",
+    "slug": "visionstory",
+    "category": "video"
+  },
+  {
+    "id": "71d838e5-33fd-4317-bfdd-6a5a2f36ff7a",
+    "slug": "seeker",
+    "category": "chatbots"
+  },
+  {
+    "id": "954aacb2-b7e1-4b5c-a80f-908d1624a200",
+    "slug": "lorelight",
+    "category": "chatbots"
+  },
+  {
+    "id": "3386f912-066c-4662-b49a-7931c6836af2",
+    "slug": "moclaw",
+    "category": "productivity"
+  },
+  {
+    "id": "45907942-19e8-4d49-b679-e042aaf8bf06",
+    "slug": "gptinf",
+    "category": "marketing"
+  },
+  {
+    "id": "3778a762-4484-42d1-8a2d-8be34a0fa64d",
+    "slug": "frase",
+    "category": "marketing"
+  },
+  {
+    "id": "793f4a5d-f366-46b0-a14e-c17ffbe1e711",
+    "slug": "atoms",
+    "category": "code"
+  },
+  {
+    "id": "0de0f2de-3061-4cf0-ac84-78aef1482205",
+    "slug": "ai-hub",
+    "category": "image"
+  },
+  {
+    "id": "f054629d-1537-4653-8cc4-484af6725e51",
+    "slug": "mirror",
+    "category": "code"
+  },
+  {
+    "id": "8e259153-1a92-406f-85f4-0e64c5f1f21f",
+    "slug": "project-mirage",
+    "category": "productivity"
+  },
+  {
+    "id": "e8c3483b-c290-468f-95ca-7c3f63a63917",
+    "slug": "goenhance-ai",
+    "category": "image"
+  },
+  {
+    "id": "23ec81d3-555f-41f1-b327-3e0de2a5a428",
+    "slug": "cleanuppictures",
+    "category": "image"
+  },
+  {
+    "id": "0bc618a9-50df-49a0-8347-f8c688e6874f",
+    "slug": "postly",
+    "category": "marketing"
+  },
+  {
+    "id": "b8eadd75-6cca-444f-901e-c62f44e8874d",
+    "slug": "hostcomm-ai-agent",
+    "category": "chatbots"
+  },
+  {
+    "id": "505f17e7-0c80-4048-b0d4-8a0ef9b0f8f1",
+    "slug": "turbo",
+    "category": "chatbots"
+  },
+  {
+    "id": "c52db23b-b0b4-4e3c-ad46-b00dee0f6e79",
+    "slug": "zenity",
+    "category": "analytics"
+  },
+  {
+    "id": "33b7b5bd-249b-4012-8c5d-27e0ee305427",
+    "slug": "falcon-llm",
+    "category": "writing"
+  },
+  {
+    "id": "f202a1f0-7362-4bec-a2ee-d4bb1d4c2293",
+    "slug": "amazon-sage-maker",
+    "category": "analytics"
+  },
+  {
+    "id": "5a2a55dd-bf7a-4c9b-aede-2b6b02e8763b",
+    "slug": "whoop",
+    "category": "analytics"
+  },
+  {
+    "id": "7ff6cef8-b1b6-49cc-a426-6edd19dd305c",
+    "slug": "flow",
+    "category": "audio"
+  },
+  {
+    "id": "796d35cb-8e6e-4beb-b300-b29b6cc3867a",
+    "slug": "agentx",
+    "category": "chatbots"
+  },
+  {
+    "id": "18232721-4cbc-4245-8f70-666a252d8980",
+    "slug": "mindy",
+    "category": "productivity"
+  },
+  {
+    "id": "788c13d7-a72a-43b5-8c1c-dd2a7fe8ae19",
+    "slug": "ai-video-cut",
+    "category": "video"
+  },
+  {
+    "id": "159730d6-6ce7-44e9-be66-9ea8ca9de21e",
+    "slug": "dreamina",
+    "category": "image"
+  },
+  {
+    "id": "c4f5ecb1-e16d-4aeb-bbf1-c424ba46327a",
+    "slug": "canva",
+    "category": "image"
+  },
+  {
+    "id": "d524dfd8-a013-48b4-9cbe-763368c847e3",
+    "slug": "tldv",
+    "category": "productivity"
+  },
+  {
+    "id": "fe67fdd3-ef3c-4945-9d2d-7f12d7b96483",
+    "slug": "ai-photo-filter",
+    "category": "image"
+  },
+  {
+    "id": "fafaad14-7f7a-4b14-ad00-2eda1aa4400d",
+    "slug": "namy-ai",
+    "category": "code"
+  },
+  {
+    "id": "9b7cf894-39a6-415d-8616-b5b740ac1876",
+    "slug": "customgpt",
+    "category": "chatbots"
+  },
+  {
+    "id": "7a4feee3-60fa-4a3a-b2ac-708d5460be3e",
+    "slug": "insightbase",
+    "category": "analytics"
+  },
+  {
+    "id": "24e0a324-035c-4973-82e9-bc888561f027",
+    "slug": "hear",
+    "category": "chatbots"
+  },
+  {
+    "id": "9f7bde78-a4fc-40e9-b8b2-ed1eeea03182",
+    "slug": "vivagoai",
+    "category": "writing"
+  },
+  {
+    "id": "84f2b7d9-654b-4c4f-bc4a-c159ad6619f7",
+    "slug": "numra",
+    "category": "analytics"
+  },
+  {
+    "id": "ee651f8b-7978-4fec-8b94-70eed4ee96f1",
+    "slug": "pdnob-image-translator",
+    "category": "marketing"
+  },
+  {
+    "id": "d550a53d-cf58-45f3-a877-7ecc8f02d495",
+    "slug": "parspec",
+    "category": "image"
+  },
+  {
+    "id": "be597f3d-3310-454c-b8b8-b34444936c55",
+    "slug": "guidde",
+    "category": "video"
+  },
+  {
+    "id": "f0421bcf-91a4-4b76-8e4e-166bb3beb2c7",
+    "slug": "cody",
+    "category": "chatbots"
+  },
+  {
+    "id": "bd18d1b6-bc3e-4ecf-8c5f-7f390bf609eb",
+    "slug": "ai-magicx",
+    "category": "code"
+  },
+  {
+    "id": "4ddaf36e-cfca-4735-8a5f-1ce992de15b6",
+    "slug": "livedocs",
+    "category": "analytics"
+  },
+  {
+    "id": "138e8224-6bde-41a0-a5d9-9c54db70654d",
+    "slug": "freeletics",
+    "category": "other"
+  },
+  {
+    "id": "6b884cee-a28f-4907-8af3-0f20763c246f",
+    "slug": "seowriting-ai",
+    "category": "writing"
+  },
+  {
+    "id": "79182e41-b5dc-48a9-869a-376d9281cee9",
+    "slug": "perplexity-ai",
+    "category": "research"
+  },
+  {
+    "id": "91b3833c-3fd4-4583-bcd0-39ef71c2d1f3",
+    "slug": "pixela-ai",
+    "category": "image"
+  },
+  {
+    "id": "927c48c7-71d6-47ae-88ed-275c4fc77ecd",
+    "slug": "anara",
+    "category": "research"
+  },
+  {
+    "id": "9a476f73-cbcf-4a18-9630-6fefe8e37437",
+    "slug": "amazon-q-developer",
+    "category": "code"
+  },
+  {
+    "id": "bc1a49e4-9bb6-453f-9f2b-cee2cdff9f90",
+    "slug": "geoevident",
+    "category": "analytics"
+  },
+  {
+    "id": "99944756-7c6a-458f-992c-291eaec6dce3",
+    "slug": "supermanage-ai",
+    "category": "analytics"
+  },
+  {
+    "id": "71c727dc-49b1-4454-beba-994cb5b55828",
+    "slug": "listnr",
+    "category": "audio"
+  },
+  {
+    "id": "b01871db-af67-4eb2-9215-69a9b613a30e",
+    "slug": "uberduck",
+    "category": "audio"
+  },
+  {
+    "id": "ff549e9c-0923-4e85-8ed9-5f8a6dfca900",
+    "slug": "vidnoz",
+    "category": "video"
+  },
+  {
+    "id": "8bed7e54-4a1d-4fbc-9f87-46cd0177f842",
+    "slug": "angel-ai-company",
+    "category": "video"
+  },
+  {
+    "id": "72246c9f-93bc-403b-ab25-dcbfc8987d4d",
+    "slug": "pixmaker-ai",
+    "category": "image"
+  },
+  {
+    "id": "a4b665d6-5fe4-4d70-a4b1-194937eb7361",
+    "slug": "solda-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "a8dee535-b822-46fe-acac-73df4975add2",
+    "slug": "agentverse",
+    "category": "code"
+  },
+  {
+    "id": "effe117f-5ff5-4c1a-b015-6dfed44d452b",
+    "slug": "coursera",
+    "category": "other"
+  },
+  {
+    "id": "e0ef0d25-efc1-4b2d-ad5b-ec57d1a8c22c",
+    "slug": "jace",
+    "category": "analytics"
+  },
+  {
+    "id": "acc662a9-cde2-4161-8026-aa29a7c37587",
+    "slug": "redactable",
+    "category": "writing"
+  },
+  {
+    "id": "0eaa5740-fd8b-43ed-8abd-46464b8e379e",
+    "slug": "typeless",
+    "category": "productivity"
+  },
+  {
+    "id": "a71cc4b3-7c0d-45c6-b7c6-d851e66f3729",
+    "slug": "strikezone",
+    "category": "business"
+  },
+  {
+    "id": "d4d04282-3c04-4e7e-ac72-9bd66cafe189",
+    "slug": "bagoodex",
+    "category": "chatbots"
+  },
+  {
+    "id": "ae49a25a-fbb9-4c54-9615-574d5c50b695",
+    "slug": "penelope-ai",
+    "category": "writing"
+  },
+  {
+    "id": "e03bbad4-6121-4545-a303-cc9589fda009",
+    "slug": "mental-models-ai",
+    "category": "analytics"
+  },
+  {
+    "id": "4a3d1a8b-8450-4511-b599-cdd8d47dc6bc",
+    "slug": "sketchbubble-ai",
+    "category": "design"
+  },
+  {
+    "id": "2a5abf20-30dd-44b6-ab8b-ab785f987c42",
+    "slug": "vidnix-ai",
+    "category": "video"
+  },
+  {
+    "id": "864e77ce-27d4-461b-9e37-1063c6891247",
+    "slug": "powtoon",
+    "category": "video"
+  },
+  {
+    "id": "26b3cafb-2db9-4200-9110-f4c9c73714da",
+    "slug": "interiorai",
+    "category": "image"
+  },
+  {
+    "id": "2056c50c-30bd-4cf6-a08e-848be6e5ff8b",
+    "slug": "qbiq",
+    "category": "chatbots"
+  },
+  {
+    "id": "97f9204e-f0b3-47a7-8987-1c6e7a0e13be",
+    "slug": "writingmate",
+    "category": "writing"
+  },
+  {
+    "id": "6e28ffe3-74ed-4ea1-a591-004f5dc75823",
+    "slug": "tobira",
+    "category": "code"
+  },
+  {
+    "id": "722c3572-0e94-498d-9655-ebb4166d2116",
+    "slug": "imagecolorizer",
+    "category": "image"
+  },
+  {
+    "id": "a292edbf-3865-4126-b1ad-b617447ba7b7",
+    "slug": "topaz-video-ai",
+    "category": "video"
+  },
+  {
+    "id": "d6014b0f-bb92-4a4b-8da9-136ea5aebf08",
+    "slug": "pixero",
+    "category": "analytics"
+  },
+  {
+    "id": "92e8a487-4c93-485c-a862-a1926e8f643c",
+    "slug": "ai-home-design",
+    "category": "image"
+  },
+  {
+    "id": "4b743510-ca75-4def-a48e-b56d4ace10d2",
+    "slug": "izotope-rx",
+    "category": "audio"
+  },
+  {
+    "id": "8f41f90b-c996-452f-ac0f-63260dcdc33d",
+    "slug": "phototagai",
+    "category": "image"
+  },
+  {
+    "id": "a64b3c76-8156-4868-ab1e-9a9213c99d76",
+    "slug": "typli-ai",
+    "category": "writing"
+  },
+  {
+    "id": "3b356052-b060-41e7-8d50-882198b50414",
+    "slug": "thumbly",
+    "category": "image"
+  },
+  {
+    "id": "926450ed-4176-47b0-8721-491ea101b2af",
+    "slug": "aidoc",
+    "category": "research"
+  },
+  {
+    "id": "41a8afe3-bb5c-45b6-86de-7f30b2be6b6d",
+    "slug": "resoomer",
+    "category": "research"
+  },
+  {
+    "id": "dbcea345-a250-45c3-9c79-5815249a4071",
+    "slug": "powder",
+    "category": "video"
+  },
+  {
+    "id": "190ac0dc-cd9c-4814-83d9-1461ecead819",
+    "slug": "scribble-diffusion",
+    "category": "image"
+  },
+  {
+    "id": "a050222d-83e0-4ac0-afe5-540514ce9a8d",
+    "slug": "dataspot",
+    "category": "writing"
+  },
+  {
+    "id": "fe66a041-6a73-45a7-9edd-57bfc8a9e4fe",
+    "slug": "straico",
+    "category": "image"
+  },
+  {
+    "id": "90871bc8-7cb3-4169-8849-057eb3ab422f",
+    "slug": "moksa-ai",
+    "category": "analytics"
+  },
+  {
+    "id": "ba109bc4-2daf-40e9-b8b2-56440c6b4d4e",
+    "slug": "factory",
+    "category": "code"
+  },
+  {
+    "id": "80bd310d-b1a1-43c4-8f03-ab0119f8b886",
+    "slug": "rosebud",
+    "category": "code"
+  },
+  {
+    "id": "6fd3f7da-faeb-472e-a274-c0b742555114",
+    "slug": "gptzero",
+    "category": "research"
+  },
+  {
+    "id": "20b67b33-77ac-4075-a36e-fef29d7ce94c",
+    "slug": "brandblast",
+    "category": "marketing"
+  },
+  {
+    "id": "e538af7c-eecf-433a-92ff-31a049b11b7a",
+    "slug": "scottie",
+    "category": "analytics"
+  },
+  {
+    "id": "aaea9d76-f464-4e9f-ab7a-c419de3f80c5",
+    "slug": "veedio",
+    "category": "video"
+  },
+  {
+    "id": "2dd25be0-5d86-43bd-810e-dc370b2648c5",
+    "slug": "chatgpt",
+    "category": "chatbots"
+  },
+  {
+    "id": "367267a6-85d2-4243-a93d-533bdc075a15",
+    "slug": "kittl",
+    "category": "image"
+  },
+  {
+    "id": "22606097-b7c8-4dea-a7ad-0795a5374216",
+    "slug": "udio",
+    "category": "audio"
+  },
+  {
+    "id": "71e5915c-27b1-4634-8366-9ac45fcb8549",
+    "slug": "jobjump",
+    "category": "chatbots"
+  },
+  {
+    "id": "59906ad8-cc75-4e86-ba73-5fddbf27c2b5",
+    "slug": "autosana",
+    "category": "code"
+  },
+  {
+    "id": "7ac906b8-a0d5-4e5d-a8a5-ab8f45b6f630",
+    "slug": "axion-ray",
+    "category": "image"
+  },
+  {
+    "id": "a6a69134-3a24-4ba4-97e0-3ec074cea8dd",
+    "slug": "alpine",
+    "category": "productivity"
+  },
+  {
+    "id": "2ae1fb2f-5941-4fe6-af5d-041c1376d133",
+    "slug": "recruit-crm",
+    "category": "business"
+  },
+  {
+    "id": "38788101-e8d0-4a4f-9058-90be80b0a17b",
+    "slug": "fimo",
+    "category": "productivity"
+  },
+  {
+    "id": "034b463a-9e2b-486f-af8e-5aadbfe9a1e2",
+    "slug": "ai-credit-repair",
+    "category": "business"
+  },
+  {
+    "id": "9530c6f8-1f82-4537-95e1-4febe7eccb7e",
+    "slug": "stormy",
+    "category": "marketing"
+  },
+  {
+    "id": "b551257b-b876-443c-b404-d005cebf8db8",
+    "slug": "sloneek",
+    "category": "business"
+  },
+  {
+    "id": "f692761a-86d2-487b-9a6c-911bbf77755f",
+    "slug": "recall",
+    "category": "research"
+  },
+  {
+    "id": "d25bc3a6-d8cc-4a20-9ca9-e234730e9c3a",
+    "slug": "casablanca",
+    "category": "video"
+  },
+  {
+    "id": "18d01dcd-5aa1-4cfd-ae1c-02087c8966fb",
+    "slug": "midjourney-prompt-helper",
+    "category": "image"
+  },
+  {
+    "id": "af5ceeca-30cf-40a0-9ba8-e20469776d8f",
+    "slug": "lets-enhance",
+    "category": "image"
+  },
+  {
+    "id": "40804e7d-40e1-4006-8d4e-5584acb1e54e",
+    "slug": "beedone",
+    "category": "productivity"
+  },
+  {
+    "id": "f3f4a22c-ad4d-49af-9dba-8935d7c6f267",
+    "slug": "tambo-ai",
+    "category": "code"
+  },
+  {
+    "id": "85f3e24b-816d-4ca3-8728-f765543ef1ce",
+    "slug": "paintshoppro",
+    "category": "image"
+  },
+  {
+    "id": "a90cd439-bbbd-4716-ac6f-3b3cd65b02cc",
+    "slug": "create",
+    "category": "code"
+  },
+  {
+    "id": "a2b722e7-c18f-4b81-ab83-54e6b519d02a",
+    "slug": "boost-space",
+    "category": "productivity"
+  },
+  {
+    "id": "aa80aeaa-8cf9-41bd-9929-27b7c085ce68",
+    "slug": "altindex",
+    "category": "analytics"
+  },
+  {
+    "id": "a333e64b-c297-43e2-897b-eecf3836d967",
+    "slug": "rendernet",
+    "category": "image"
+  },
+  {
+    "id": "1b8741ab-e60a-4e9c-8ce9-94a38e0c8217",
+    "slug": "dzine-ai",
+    "category": "image"
+  },
+  {
+    "id": "e67a775d-e7de-4dad-b6c2-4007e76208c0",
+    "slug": "capacity",
+    "category": "code"
+  },
+  {
+    "id": "f5e8d572-8d8e-41d2-857b-31e6f0174b66",
+    "slug": "liberate",
+    "category": "analytics"
+  },
+  {
+    "id": "cd8575d9-eaac-4987-bb44-d6eca3edfc3d",
+    "slug": "youtube-summarizer",
+    "category": "video"
+  },
+  {
+    "id": "511a38b4-3f1e-4efc-b67c-b37fc9821465",
+    "slug": "tempolor",
+    "category": "audio"
+  },
+  {
+    "id": "8985c99b-4352-4f00-86e2-df3c417ca6ff",
+    "slug": "iplan-ai",
+    "category": "productivity"
+  },
+  {
+    "id": "cef09acd-b173-4b3c-a0b5-eef6838b6806",
+    "slug": "legalon",
+    "category": "analytics"
+  },
+  {
+    "id": "03f0eba3-1aae-4799-b27f-413fa7959aa3",
+    "slug": "ivo",
+    "category": "business"
+  },
+  {
+    "id": "3db3f90e-30af-4c43-bbb6-7b498176bdf0",
+    "slug": "flowrite",
+    "category": "chatbots"
+  },
+  {
+    "id": "fb84f388-ac7a-4811-9243-510b2a944a11",
+    "slug": "windsurf",
+    "category": "video"
+  },
+  {
+    "id": "e3425c62-23ba-494b-a3e4-4014719f58dd",
+    "slug": "finster-ai",
+    "category": "analytics"
+  },
+  {
+    "id": "6bd60d1e-799c-477a-b4d4-0449597949ce",
+    "slug": "assert-ai",
+    "category": "other"
+  },
+  {
+    "id": "b5e34c05-fd74-4f84-b3c4-46e35ba6b1bb",
+    "slug": "normain",
+    "category": "chatbots"
+  },
+  {
+    "id": "259732af-562d-4490-ac6c-579e8e80dfba",
+    "slug": "stagehq-ai",
+    "category": "image"
+  },
+  {
+    "id": "989f08da-549e-49b0-88f9-e8751acdb42d",
+    "slug": "charisma",
+    "category": "chatbots"
+  },
+  {
+    "id": "db30018d-7ca7-45e8-a682-c7beec5add62",
+    "slug": "endel",
+    "category": "audio"
+  },
+  {
+    "id": "c451bf28-0be4-47b1-8063-c3cb5a938164",
+    "slug": "postsam",
+    "category": "marketing"
+  },
+  {
+    "id": "be985147-12d5-480e-9967-14b791edf007",
+    "slug": "tripplanner-ai",
+    "category": "productivity"
+  },
+  {
+    "id": "d7b7dd2f-4ee0-4e7e-85ec-fca2fb956e66",
+    "slug": "coldconvert",
+    "category": "marketing"
+  },
+  {
+    "id": "8a7beeae-b606-403f-815e-f016e2008a54",
+    "slug": "leonardoai",
+    "category": "image"
+  },
+  {
+    "id": "1a281dcb-b4ba-403e-9ff5-1e5c2bddb2a4",
+    "slug": "desksense",
+    "category": "writing"
+  },
+  {
+    "id": "96516931-30f6-4fde-8f78-7087a978833b",
+    "slug": "glambase",
+    "category": "image"
+  },
+  {
+    "id": "4034e3f1-4e02-466c-a8e7-3b67cdddb8c3",
+    "slug": "osam-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "6f3af0ce-2cd0-4558-906e-5faeaabbbf2e",
+    "slug": "augment-code",
+    "category": "code"
+  },
+  {
+    "id": "0f234427-f806-4746-93d2-ce1bf61bf0d4",
+    "slug": "prompthero",
+    "category": "code"
+  },
+  {
+    "id": "ff6d9785-9263-491f-9b40-1c563c3af18c",
+    "slug": "the-brief",
+    "category": "marketing"
+  },
+  {
+    "id": "6e20f32f-aeeb-4bcc-89a4-25344ffc006e",
+    "slug": "gymbuddy-ai",
+    "category": "productivity"
+  },
+  {
+    "id": "f45be491-0e28-496c-bf60-8d803d251c5a",
+    "slug": "blend-ai",
+    "category": "design"
+  },
+  {
+    "id": "f426f947-6ba3-4874-9c95-0177e8e66d89",
+    "slug": "shakespeare",
+    "category": "code"
+  },
+  {
+    "id": "ef913ec6-2f1b-4e9a-88f9-0fc7fa765721",
+    "slug": "ifoto",
+    "category": "image"
+  },
+  {
+    "id": "45b3736e-75ed-4886-83b5-e316b40a1a04",
+    "slug": "aicarousels",
+    "category": "image"
+  },
+  {
+    "id": "e7324f90-e81f-4ed6-85fa-666e6d884fac",
+    "slug": "shopify",
+    "category": "business"
+  },
+  {
+    "id": "8ac7b9f6-42d4-4297-86e3-bfb37aa9758c",
+    "slug": "hailo",
+    "category": "other"
+  },
+  {
+    "id": "03721fd8-8e8f-4d04-89dc-dcb76cbaa93f",
+    "slug": "picsart",
+    "category": "image"
+  },
+  {
+    "id": "13e93a67-84eb-4725-be42-1524c9f55468",
+    "slug": "vance-video-ai",
+    "category": "video"
+  },
+  {
+    "id": "465c7743-e4c1-4c73-880e-1e83cad1dd9d",
+    "slug": "ai-studios",
+    "category": "video"
+  },
+  {
+    "id": "4f577e24-f8fa-4cf4-b7aa-afaaf0d1bff9",
+    "slug": "bhava",
+    "category": "image"
+  },
+  {
+    "id": "4df04afd-c40d-4a01-8a5f-4d18e2fba7b4",
+    "slug": "profile-picture-ai",
+    "category": "image"
+  },
+  {
+    "id": "6edb3f57-00d3-47b1-8bf1-8657f12a7a97",
+    "slug": "your-next-store",
+    "category": "image"
+  },
+  {
+    "id": "17f3feae-0efd-405b-96ce-22b44655c664",
+    "slug": "caseguard-studio",
+    "category": "video"
+  },
+  {
+    "id": "7cd8be1d-ba1f-4e1e-998d-0f4c0495514d",
+    "slug": "lookbook-ai",
+    "category": "image"
+  },
+  {
+    "id": "c64b4dc7-68b2-4611-9178-f119f6da2ea0",
+    "slug": "deepchecks",
+    "category": "code"
+  },
+  {
+    "id": "9b0e23a6-76a5-4b14-b572-b0258e38f193",
+    "slug": "zoom-ai-companion",
+    "category": "productivity"
+  },
+  {
+    "id": "b31c17a3-3aea-45bd-a5bb-c046fe1d879a",
+    "slug": "hugo",
+    "category": "chatbots"
+  },
+  {
+    "id": "f53ca3f5-c574-4519-a187-53381557d24d",
+    "slug": "seo-gpt",
+    "category": "writing"
+  },
+  {
+    "id": "f55ea163-2b6f-4561-8358-b398e7976d14",
+    "slug": "leni",
+    "category": "analytics"
+  },
+  {
+    "id": "b01303ef-4ec2-49be-a1ee-f74f37254d31",
+    "slug": "nabla",
+    "category": "productivity"
+  },
+  {
+    "id": "87bb0130-3184-43db-83d2-925b5c6e3280",
+    "slug": "jungleai",
+    "category": "writing"
+  },
+  {
+    "id": "8db079b8-0434-4775-aef1-ed567a1bc56b",
+    "slug": "assembly",
+    "category": "analytics"
+  },
+  {
+    "id": "d3d0ae92-93af-4d29-bc6d-a244d061e7d9",
+    "slug": "qualgent",
+    "category": "code"
+  },
+  {
+    "id": "708927fb-9aec-40ba-be82-1f21432fc696",
+    "slug": "creative-fast-aid",
+    "category": "marketing"
+  },
+  {
+    "id": "990c9374-ccf6-4f1b-ad2d-86b3eb269c34",
+    "slug": "loudly",
+    "category": "audio"
+  },
+  {
+    "id": "fb86335e-72d3-42b9-a342-a447c6848705",
+    "slug": "arcwise-ai",
+    "category": "analytics"
+  },
+  {
+    "id": "4d9a6521-73b6-4f66-b0c3-979c85579d33",
+    "slug": "trading-literacy",
+    "category": "writing"
+  },
+  {
+    "id": "f6bedf4e-37d1-4091-b6ff-271589de540c",
+    "slug": "hostinger-reach",
+    "category": "marketing"
+  },
+  {
+    "id": "a5301ad1-22a4-4787-9033-56da6b796af7",
+    "slug": "miri",
+    "category": "chatbots"
+  },
+  {
+    "id": "585b6175-f029-425d-93b8-98f2f2f95cdf",
+    "slug": "heygen",
+    "category": "video"
+  },
+  {
+    "id": "01a89a14-3e3f-4173-9ff6-c0011bf5faf5",
+    "slug": "jetwriter-ai",
+    "category": "writing"
+  },
+  {
+    "id": "d56f9340-810f-445e-8f26-34b2f404c0eb",
+    "slug": "catdoes",
+    "category": "code"
+  },
+  {
+    "id": "571260e9-53b0-4f0c-aa3f-b8d2e0b0e596",
+    "slug": "intrascope",
+    "category": "writing"
+  },
+  {
+    "id": "96849377-d442-4446-bd48-077b425de397",
+    "slug": "rogo",
+    "category": "analytics"
+  },
+  {
+    "id": "55341337-ccce-436a-8167-574637aafce5",
+    "slug": "copilot-for-microsoft-365",
+    "category": "productivity"
+  },
+  {
+    "id": "f979f620-12b6-44e5-8aeb-0e88cc3cfbcc",
+    "slug": "trade-ideas",
+    "category": "analytics"
+  },
+  {
+    "id": "f0faf75d-4035-4c9d-9085-7da8ab39a569",
+    "slug": "lutra-ai",
+    "category": "code"
+  },
+  {
+    "id": "811035f9-45ea-4e0c-a8dc-2295cb88625e",
+    "slug": "skarbe",
+    "category": "chatbots"
+  },
+  {
+    "id": "89d29419-e682-4e46-a148-f8edb1a23ddf",
+    "slug": "facecheck-id",
+    "category": "other"
+  },
+  {
+    "id": "9712efdf-a76c-43e2-a276-5907ae6fa91b",
+    "slug": "ai-commerce-visibility",
+    "category": "marketing"
+  },
+  {
+    "id": "a6592d7a-73dc-4fe2-a164-6d59d1b36ed9",
+    "slug": "ai-flashcard-maker",
+    "category": "writing"
+  },
+  {
+    "id": "6e9e7584-572a-4bc4-a551-58d866e36238",
+    "slug": "starwriter-ai",
+    "category": "writing"
+  },
+  {
+    "id": "3b204631-3007-4e69-8a7d-b76cb0537098",
+    "slug": "tinyfish",
+    "category": "productivity"
+  },
+  {
+    "id": "c33a97f5-d528-4ab5-9227-c68de44a5c40",
+    "slug": "kindredmind",
+    "category": "chatbots"
+  },
+  {
+    "id": "aa17ad78-0c3d-4776-9419-9038f240f187",
+    "slug": "hostinger-openclaw",
+    "category": "business"
+  },
+  {
+    "id": "141c8d7b-9768-432d-9137-4bd4d1be1a54",
+    "slug": "couplework",
+    "category": "chatbots"
+  },
+  {
+    "id": "efc18ad3-2b70-47cc-8434-018eb1fcaef9",
+    "slug": "arkdesign",
+    "category": "code"
+  },
+  {
+    "id": "75ad66e9-a762-4f29-bc78-ce6165afc672",
+    "slug": "devaito",
+    "category": "business"
+  },
+  {
+    "id": "efb52bfd-2c38-43bf-bc70-ec9a39fba034",
+    "slug": "mirai",
+    "category": "code"
+  },
+  {
+    "id": "98a7369f-c7a9-407f-b3aa-e2ec0b4f3e98",
+    "slug": "dreamgift",
+    "category": "chatbots"
+  },
+  {
+    "id": "969ace6d-5702-4552-ad29-61bd84120d13",
+    "slug": "veesual",
+    "category": "image"
+  },
+  {
+    "id": "c44c6301-63b3-4934-9f6d-0de0ecba78dc",
+    "slug": "langdock",
+    "category": "productivity"
+  },
+  {
+    "id": "58f6aafc-34f7-4ed3-98bd-7341c2c1c787",
+    "slug": "vidu-ai",
+    "category": "writing"
+  },
+  {
+    "id": "1d910e92-3acb-4d63-a3fa-40fddd97ff17",
+    "slug": "jupid",
+    "category": "business"
+  },
+  {
+    "id": "e99be78b-5c0a-4b02-babc-6c788786da22",
+    "slug": "vibeo",
+    "category": "video"
+  },
+  {
+    "id": "927d43ee-6cd1-477d-9eab-2d389168bc84",
+    "slug": "videogen",
+    "category": "video"
+  },
+  {
+    "id": "b9e5155b-5bb0-47ab-8e26-43fdf58e46ca",
+    "slug": "zoho-sheet",
+    "category": "analytics"
+  },
+  {
+    "id": "41d8e4ae-45b6-4892-b5d3-e51e4a5b02fa",
+    "slug": "videoleap",
+    "category": "video"
+  },
+  {
+    "id": "9f32695c-a1f5-4270-9e9f-207e810fac99",
+    "slug": "captain",
+    "category": "marketing"
+  },
+  {
+    "id": "e7bf5d28-16d7-45de-9d64-60991faea138",
+    "slug": "krispcall",
+    "category": "business"
+  },
+  {
+    "id": "e424d904-98b8-4ed7-85b6-e1563d66203f",
+    "slug": "lumi",
+    "category": "code"
+  },
+  {
+    "id": "15b9f042-6342-408b-a87a-c00d422a3b41",
+    "slug": "cron-ai",
+    "category": "code"
+  },
+  {
+    "id": "03f90209-1bd4-4d6b-b9a3-9b93e4bb2aac",
+    "slug": "wordai",
+    "category": "writing"
+  },
+  {
+    "id": "e1f1ea00-45f6-4234-96af-0fb2fa140241",
+    "slug": "loom",
+    "category": "video"
+  },
+  {
+    "id": "b4ec942e-05dd-4f12-81ef-47d269131b41",
+    "slug": "elevenlabs",
+    "category": "audio"
+  },
+  {
+    "id": "ee3e6df0-6107-434d-a1b9-f942fce47634",
+    "slug": "promptomania",
+    "category": "image"
+  },
+  {
+    "id": "4006cece-7a32-4e93-9571-c848d1392060",
+    "slug": "procurement-sciences-ai",
+    "category": "analytics"
+  },
+  {
+    "id": "6c8d4126-2f0e-4a00-9832-6a8c0cd843a3",
+    "slug": "gigasheet",
+    "category": "analytics"
+  },
+  {
+    "id": "7552cd62-9c03-49f9-aabb-3fedd4ab4756",
+    "slug": "canva-text-to-image",
+    "category": "image"
+  },
+  {
+    "id": "5a41d48a-81db-4e6a-9c92-7e1b0b827e24",
+    "slug": "regie",
+    "category": "writing"
+  },
+  {
+    "id": "069471e7-b6a3-47d8-940b-4b24775c6ee7",
+    "slug": "visenze",
+    "category": "image"
+  },
+  {
+    "id": "d73ba572-b9c4-49be-98b7-841fafe7c285",
+    "slug": "echowin",
+    "category": "chatbots"
+  },
+  {
+    "id": "d6aeba3b-4b35-42ab-9d0c-c5a9a55bfeb0",
+    "slug": "clera",
+    "category": "business"
+  },
+  {
+    "id": "d4cd6260-4dfe-4935-98ef-10bb1dbb9237",
+    "slug": "pollinations",
+    "category": "image"
+  },
+  {
+    "id": "8dd86ae1-7222-4c27-a22a-a1780de5872d",
+    "slug": "wonder-studio",
+    "category": "video"
+  },
+  {
+    "id": "8da70dd0-205a-413f-ba8a-8582bfc51111",
+    "slug": "scite",
+    "category": "research"
+  },
+  {
+    "id": "006d77c0-e5cc-491f-9b2e-8762035712c7",
+    "slug": "reimagine-home",
+    "category": "image"
+  },
+  {
+    "id": "c1ed3541-17cd-4d9d-a0d8-232a10d456a1",
+    "slug": "dynal-ai",
+    "category": "marketing"
+  },
+  {
+    "id": "21d73d15-18ee-43cd-9508-7ac77ec11bfc",
+    "slug": "xano",
+    "category": "code"
+  },
+  {
+    "id": "8c481e27-8d50-44eb-97e0-bcad73aefea7",
+    "slug": "mirror-ai",
+    "category": "image"
+  },
+  {
+    "id": "2cb5726c-b9dc-4d31-9303-54ab185a127c",
+    "slug": "finch-3d",
+    "category": "analytics"
+  },
+  {
+    "id": "cbbd1b6a-05d9-4485-b603-bf93108af4dc",
+    "slug": "rytr",
+    "category": "writing"
+  },
+  {
+    "id": "16c81c6a-60eb-42f0-8451-0eb1e81e2f06",
+    "slug": "tokyo",
+    "category": "analytics"
+  },
+  {
+    "id": "eaecd732-d709-43dd-b2fd-70cef9825d14",
+    "slug": "sibyl-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "42d08994-6dd6-4f5a-a02a-9b9c09bc18f4",
+    "slug": "notebooklm",
+    "category": "research"
+  },
+  {
+    "id": "b4a3b598-3e55-499c-a617-e4026b3722ae",
+    "slug": "qoder",
+    "category": "code"
+  },
+  {
+    "id": "e2d4322d-1252-4293-b0b5-8b8dcf438fcb",
+    "slug": "you",
+    "category": "chatbots"
+  },
+  {
+    "id": "9c6d77ea-f743-47d9-ba94-55f7ad2159fd",
+    "slug": "elephant",
+    "category": "chatbots"
+  },
+  {
+    "id": "a559b04b-c4fe-41df-985a-061fd4befcad",
+    "slug": "promptbase",
+    "category": "other"
+  },
+  {
+    "id": "2a0c03be-59f2-4adb-b1cb-902238dfe446",
+    "slug": "thema",
+    "category": "analytics"
+  },
+  {
+    "id": "053c1ba3-4787-4541-af4d-e1d16fc2f693",
+    "slug": "ebsynth",
+    "category": "video"
+  },
+  {
+    "id": "7d2d8420-14fd-468a-b0b3-4644c7b46fa9",
+    "slug": "pfpmaker",
+    "category": "image"
+  },
+  {
+    "id": "38d29040-cca9-4207-b93a-c813e7e34ea2",
+    "slug": "tenorshare-ai",
+    "category": "research"
+  },
+  {
+    "id": "65a733b5-43e1-4ed7-b8fb-68f79c57e604",
+    "slug": "feedeo",
+    "category": "video"
+  },
+  {
+    "id": "b2b97ba6-d913-4dfb-9044-99baf4cfedb5",
+    "slug": "blaze",
+    "category": "writing"
+  },
+  {
+    "id": "119bf6ef-7969-4178-b66c-e19eb6d12550",
+    "slug": "gitmind-ai",
+    "category": "design"
+  },
+  {
+    "id": "a196e33a-4c70-42bb-885c-5701ab006b5e",
+    "slug": "fluid-topics",
+    "category": "research"
+  },
+  {
+    "id": "6e85ad36-9df6-42ea-8540-84c552062ce7",
+    "slug": "real-time-design-collov",
+    "category": "image"
+  },
+  {
+    "id": "66d7d0ae-3ce4-4419-9c0a-4c519a954db0",
+    "slug": "superdial",
+    "category": "business"
+  },
+  {
+    "id": "174de303-a522-44c3-8c55-11840f149655",
+    "slug": "ollama",
+    "category": "code"
+  },
+  {
+    "id": "bfcb64f3-624b-4112-b764-ac2a4db7f0ca",
+    "slug": "video-magic",
+    "category": "video"
+  },
+  {
+    "id": "a64aaac9-329b-411d-9ad0-bc45efebb265",
+    "slug": "deepseek",
+    "category": "writing"
+  },
+  {
+    "id": "cac42aef-08d3-4af9-8b16-0e16ad7143cf",
+    "slug": "google-earth-studio",
+    "category": "video"
+  },
+  {
+    "id": "8131b42c-b19f-4545-a3b9-1f71448db950",
+    "slug": "fliki",
+    "category": "video"
+  },
+  {
+    "id": "a007eaf2-f862-4735-b4d9-4e5054a5ae12",
+    "slug": "promptsignal",
+    "category": "analytics"
+  },
+  {
+    "id": "b272bbb9-66b0-41a6-82c0-7c20b4bdcbda",
+    "slug": "ipicai",
+    "category": "image"
+  },
+  {
+    "id": "7fe5163e-0d4f-41e5-87c0-c1373fc4c3da",
+    "slug": "langchain",
+    "category": "code"
+  },
+  {
+    "id": "c202ee8e-d779-4fdd-b210-077b1a4f5a4e",
+    "slug": "just-build-things",
+    "category": "writing"
+  },
+  {
+    "id": "cd370593-9b0b-44eb-9373-d3793c9f3a76",
+    "slug": "chatbeat",
+    "category": "chatbots"
+  },
+  {
+    "id": "39314668-dbd7-4964-8065-a8b52597c1e0",
+    "slug": "social-catfish",
+    "category": "research"
+  },
+  {
+    "id": "826b594e-3f57-48b4-b7e0-d014cf53a2f1",
+    "slug": "stable-audio",
+    "category": "audio"
+  },
+  {
+    "id": "60e47559-a31d-415f-93bf-384e087a2d90",
+    "slug": "lindyai",
+    "category": "code"
+  },
+  {
+    "id": "9562bd5b-6da0-4de0-8325-9e8f9c5115e5",
+    "slug": "cureskin",
+    "category": "analytics"
+  },
+  {
+    "id": "30c55220-d8e8-4a5b-8c2e-c2fefb8b417d",
+    "slug": "x-pilot-ai",
+    "category": "video"
+  },
+  {
+    "id": "e0d3e091-9804-4710-99dc-ae206202c7a4",
+    "slug": "trigify",
+    "category": "business"
+  },
+  {
+    "id": "f16a5a9a-7bb7-49ac-8825-c5cdcbaf814b",
+    "slug": "soroco",
+    "category": "analytics"
+  },
+  {
+    "id": "3142960a-f15b-439d-9f83-b2e4dabb8788",
+    "slug": "notion-ai",
+    "category": "productivity"
+  },
+  {
+    "id": "750a0a95-34ec-4c3c-8bdf-b2ad8efc85f1",
+    "slug": "bluesheets",
+    "category": "analytics"
+  },
+  {
+    "id": "63536001-6379-4707-ac07-f33ff23e517a",
+    "slug": "nightcafe-studio",
+    "category": "image"
+  },
+  {
+    "id": "42682210-60a8-4679-a1c3-6782b9229daf",
+    "slug": "resume-worded",
+    "category": "productivity"
+  },
+  {
+    "id": "3d0fb4b7-eb99-40ec-806a-26e693d050a9",
+    "slug": "noodle-seed",
+    "category": "chatbots"
+  },
+  {
+    "id": "73209b91-7f58-4780-83cb-8ae78ed00d6b",
+    "slug": "dola",
+    "category": "productivity"
+  },
+  {
+    "id": "cfdca7fc-ece4-44c6-bf8b-8dff804ace6b",
+    "slug": "anon",
+    "category": "code"
+  },
+  {
+    "id": "a79bb2c8-b54e-4885-86b5-f7d33caf86ac",
+    "slug": "wokelo",
+    "category": "analytics"
+  },
+  {
+    "id": "ff3b6248-a6fd-45b2-be21-4e410c40bd92",
+    "slug": "semrush-ai-visibility-toolkit",
+    "category": "marketing"
+  },
+  {
+    "id": "9a9abcd5-71ad-43ed-b0ee-29f24b8fa092",
+    "slug": "fellow",
+    "category": "productivity"
+  },
+  {
+    "id": "2688ab33-36df-46a2-9a04-0ce22f43400d",
+    "slug": "blackore",
+    "category": "business"
+  },
+  {
+    "id": "c2555fcd-7a88-45d1-9fb7-88fb82f037f7",
+    "slug": "build-ai",
+    "category": "code"
+  },
+  {
+    "id": "9b6e28be-b7c6-481a-b545-6444b6b929c4",
+    "slug": "11x",
+    "category": "business"
+  },
+  {
+    "id": "02d2935e-d72d-4c3a-ab95-8a0c2d9dac3e",
+    "slug": "explee",
+    "category": "business"
+  },
+  {
+    "id": "cd6d4012-d10c-4906-adb3-d2df8da7f499",
+    "slug": "vmake",
+    "category": "image"
+  },
+  {
+    "id": "41b936e6-d186-43a5-b57b-2156ce2a3aa1",
+    "slug": "imean-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "783e3034-6be2-4153-adc5-b6664e8a4785",
+    "slug": "option-alpha",
+    "category": "business"
+  },
+  {
+    "id": "fef77749-c65e-425f-93bf-1ed1bd74c2b3",
+    "slug": "pizi",
+    "category": "image"
+  },
+  {
+    "id": "6cf1d4fa-4627-4cde-88e1-b4c1db1a978e",
+    "slug": "pictory",
+    "category": "video"
+  },
+  {
+    "id": "74cc9f5d-d367-4d86-87ce-201a9edb9c84",
+    "slug": "noisee-ai",
+    "category": "image"
+  },
+  {
+    "id": "b9e98b5a-bc21-4dc6-9bb6-ed2c51720525",
+    "slug": "dex",
+    "category": "business"
+  },
+  {
+    "id": "29dfe491-6066-4161-9c10-8c3ccca15615",
+    "slug": "blueshift",
+    "category": "marketing"
+  },
+  {
+    "id": "cf7b2dcb-4d20-4270-ba83-037b4cdc014d",
+    "slug": "shortmake",
+    "category": "image"
+  },
+  {
+    "id": "363328fb-20fb-4445-9156-ce81546e8c9c",
+    "slug": "plusdocs",
+    "category": "design"
+  },
+  {
+    "id": "13f76b55-e47f-4de7-8e73-d9b6625d3b64",
+    "slug": "kimi",
+    "category": "code"
+  },
+  {
+    "id": "2130c120-6300-4ebb-9651-bd7757a55c2c",
+    "slug": "public-prompts",
+    "category": "image"
+  },
+  {
+    "id": "c849ab12-8f4d-4d4f-9dfb-46f3a40dd756",
+    "slug": "photo-ai-",
+    "category": "image"
+  },
+  {
+    "id": "6cc72116-6e02-4cd4-817c-9c26f6ba8bde",
+    "slug": "vibescan",
+    "category": "code"
+  },
+  {
+    "id": "be67575e-ac43-45df-9f9e-bd335924d216",
+    "slug": "the-new-black",
+    "category": "design"
+  },
+  {
+    "id": "2f4005fd-d3b7-442a-a13c-9bf6424195c3",
+    "slug": "ai-trip-planner",
+    "category": "chatbots"
+  },
+  {
+    "id": "2f11c564-2fd8-4d09-b56e-9043b962111c",
+    "slug": "sourcetable",
+    "category": "analytics"
+  },
+  {
+    "id": "04f3942e-cfb1-4196-8be5-155e85269b7a",
+    "slug": "fastai",
+    "category": "video"
+  },
+  {
+    "id": "b5ffee2c-23fd-4c0c-92d1-0c73e59dc7d2",
+    "slug": "mymind",
+    "category": "productivity"
+  },
+  {
+    "id": "32670405-bff2-430f-8363-69a414b42f06",
+    "slug": "alphastream",
+    "category": "analytics"
+  },
+  {
+    "id": "015aabe2-0172-468f-9f4f-2480213dfa18",
+    "slug": "robopost-ai",
+    "category": "marketing"
+  },
+  {
+    "id": "8e80ce50-06df-4d30-8392-87defd4bd21d",
+    "slug": "blizzy-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "8359c250-1cad-4735-b560-3fafe3d7634d",
+    "slug": "crewai",
+    "category": "code"
+  },
+  {
+    "id": "e58ae97a-5e82-4bf2-83d9-8d2039d1dc2f",
+    "slug": "smart-targeting",
+    "category": "marketing"
+  },
+  {
+    "id": "809edb1e-319c-49b0-87c1-be1396b28357",
+    "slug": "nanonets-resume-builder",
+    "category": "writing"
+  },
+  {
+    "id": "0d3b36d7-8d89-4e3b-b167-48c527cd8b51",
+    "slug": "krisp",
+    "category": "audio"
+  },
+  {
+    "id": "c24dfc4a-5a80-4776-ba28-90a9705003f6",
+    "slug": "slashit-app",
+    "category": "productivity"
+  },
+  {
+    "id": "32a1f560-ae89-4985-a05f-52b1ba351df8",
+    "slug": "detectgpt",
+    "category": "writing"
+  },
+  {
+    "id": "e8ff73f9-bc9f-4652-acb4-4b69a10dc043",
+    "slug": "superapp",
+    "category": "code"
+  },
+  {
+    "id": "e0501473-76ef-4641-8d65-88e3998d10cd",
+    "slug": "magicphotos",
+    "category": "image"
+  },
+  {
+    "id": "b3af7785-e31a-4e4a-8dd9-c90545d91938",
+    "slug": "newhero",
+    "category": "image"
+  },
+  {
+    "id": "62602850-3c8c-42a1-8f2c-f12f23a75d22",
+    "slug": "apriora",
+    "category": "business"
+  },
+  {
+    "id": "b1ee7b65-458e-4c82-86b8-6a14a9e0b83a",
+    "slug": "ada",
+    "category": "chatbots"
+  },
+  {
+    "id": "33ca9f24-dd6f-49d4-98e7-9a86aa0d00b0",
+    "slug": "magictrips",
+    "category": "chatbots"
+  },
+  {
+    "id": "76e8ce00-76c9-4643-81ab-31cc63359ed7",
+    "slug": "komo-search",
+    "category": "chatbots"
+  },
+  {
+    "id": "a2572852-c361-40e0-97dc-57b11dbd54d9",
+    "slug": "suggest-gift",
+    "category": "other"
+  },
+  {
+    "id": "767e4310-8068-4cdd-946b-941b8bace1d9",
+    "slug": "nexa-sdk",
+    "category": "code"
+  },
+  {
+    "id": "4d438312-3676-4bcf-86a3-914efbb5d537",
+    "slug": "salespeak-ai-website-grader",
+    "category": "analytics"
+  },
+  {
+    "id": "2c29947d-7051-42e7-8abf-985741144285",
+    "slug": "converse-now",
+    "category": "chatbots"
+  },
+  {
+    "id": "1dfac1d1-fb69-408f-93a5-7791c4666c41",
+    "slug": "hubspot",
+    "category": "business"
+  },
+  {
+    "id": "9892da76-47da-432e-9175-df62127e21ff",
+    "slug": "skygen",
+    "category": "productivity"
+  },
+  {
+    "id": "63dffec9-000b-48b5-9ae5-a4f325e9e608",
+    "slug": "kling-ai",
+    "category": "video"
+  },
+  {
+    "id": "12da7386-6fc7-442e-8419-3c570342603e",
+    "slug": "design-com",
+    "category": "design"
+  },
+  {
+    "id": "c3058ea7-c900-4d3d-9fb2-580c3fbbc3a4",
+    "slug": "2-b-ai",
+    "category": "productivity"
+  },
+  {
+    "id": "8faeef35-0a49-42ef-94f5-6f70156bff03",
+    "slug": "zendesk",
+    "category": "business"
+  },
+  {
+    "id": "c7a82c75-4098-468c-accb-187c13583a7d",
+    "slug": "productai",
+    "category": "image"
+  },
+  {
+    "id": "9eade563-72d5-4187-870b-d640a211b891",
+    "slug": "singify",
+    "category": "audio"
+  },
+  {
+    "id": "fa413bc8-c689-46aa-923e-ce903a20d5fb",
+    "slug": "we-made-a-story",
+    "category": "writing"
+  },
+  {
+    "id": "cd4f4aa5-1ccc-4188-9a6a-e8052308607e",
+    "slug": "visual-translate",
+    "category": "video"
+  },
+  {
+    "id": "c42fc23b-0471-453a-aae3-4a7c0d1dc8d8",
+    "slug": "talk-to-dai",
+    "category": "chatbots"
+  },
+  {
+    "id": "75091018-4fcd-46bb-a388-1ff53ef59bff",
+    "slug": "jogg-ai",
+    "category": "video"
+  },
+  {
+    "id": "6c7f66fb-96c9-490d-87e3-780afb56473c",
+    "slug": "voila",
+    "category": "productivity"
+  },
+  {
+    "id": "6c677457-cd70-451a-b0da-fd4a7354db0a",
+    "slug": "storyd",
+    "category": "design"
+  },
+  {
+    "id": "1751241b-8c60-49ae-9cab-2cdaf4bfc7df",
+    "slug": "1forall",
+    "category": "writing"
+  },
+  {
+    "id": "177738a8-9377-4680-8a37-609c35e11a67",
+    "slug": "fineshare-finecam",
+    "category": "audio"
+  },
+  {
+    "id": "38940da6-ba68-4960-be33-5129c4307c3a",
+    "slug": "stunning",
+    "category": "design"
+  },
+  {
+    "id": "c6601dea-6993-44a3-913e-0ca2f637bf4d",
+    "slug": "tollbit",
+    "category": "code"
+  },
+  {
+    "id": "2e2069d0-9ef3-489b-b609-54834be10dc8",
+    "slug": "wallpapersfyi",
+    "category": "image"
+  },
+  {
+    "id": "55f70e05-85d2-46d2-9cd0-fecaf961d74e",
+    "slug": "luminar-neo",
+    "category": "image"
+  },
+  {
+    "id": "aaff2ad2-0d50-409e-a743-f704ad29d32d",
+    "slug": "remio",
+    "category": "research"
+  },
+  {
+    "id": "0b819633-e308-4d25-ad6b-19083d4d6674",
+    "slug": "hypotenuse-ai",
+    "category": "writing"
+  },
+  {
+    "id": "429c75c0-05fc-4ef1-b52a-c8e9b01cb18c",
+    "slug": "floutwork",
+    "category": "productivity"
+  },
+  {
+    "id": "1b106f2c-3ae4-42f1-bada-576bd71f320c",
+    "slug": "ganttpro",
+    "category": "productivity"
+  },
+  {
+    "id": "8837909d-7472-4dc3-916f-22c5546757ab",
+    "slug": "tailor-brands",
+    "category": "business"
+  },
+  {
+    "id": "e98d07f3-5903-4fb5-bf93-d098081c2110",
+    "slug": "blackbox-ai",
+    "category": "code"
+  },
+  {
+    "id": "f50893f4-e57c-4349-b10f-fe6f6435f218",
+    "slug": "krev-ai",
+    "category": "image"
+  },
+  {
+    "id": "93af4b6f-c71f-4198-9ea4-34f175ef03a8",
+    "slug": "vetted",
+    "category": "productivity"
+  },
+  {
+    "id": "81c33a0b-a08f-4b89-8535-657407a27965",
+    "slug": "leap",
+    "category": "marketing"
+  },
+  {
+    "id": "c3a1c5c9-f858-4038-b20c-9c2a24e04a9c",
+    "slug": "adobe-photoshop",
+    "category": "image"
+  },
+  {
+    "id": "74e52ecb-7639-4eb9-8bb2-caf90cbfda45",
+    "slug": "synthesys-studio",
+    "category": "image"
+  },
+  {
+    "id": "d052e472-bbd7-423a-b4f0-977d8e9af8c4",
+    "slug": "kaiberai",
+    "category": "video"
+  },
+  {
+    "id": "809faa05-ecfc-4993-96d0-f4813033fb00",
+    "slug": "lumen5",
+    "category": "video"
+  },
+  {
+    "id": "64c0380c-e65b-48c7-8406-d0e3a12b769c",
+    "slug": "ceartas-dmca",
+    "category": "business"
+  },
+  {
+    "id": "a818252d-eebd-4534-abaa-d4c8f7d65d92",
+    "slug": "google-translate",
+    "category": "other"
+  },
+  {
+    "id": "b55c76fa-1486-461f-8926-e90b2176dedc",
+    "slug": "cabinaai",
+    "category": "image"
+  },
+  {
+    "id": "08b89210-d0aa-46f2-b107-febbb403fb67",
+    "slug": "riffusion",
+    "category": "audio"
+  },
+  {
+    "id": "946db336-b0ec-4ae1-8eab-e38cc5b71d8f",
+    "slug": "brandwatch",
+    "category": "analytics"
+  },
+  {
+    "id": "65559c6e-04a2-4acc-93ac-a5b377c94a2e",
+    "slug": "alai",
+    "category": "design"
+  },
+  {
+    "id": "dbf8b488-5d68-4aca-987f-39cc81ea14f6",
+    "slug": "bluedot",
+    "category": "business"
+  },
+  {
+    "id": "a8c46cbc-294a-42ab-b328-efe00d4bdedb",
+    "slug": "chatbase",
+    "category": "chatbots"
+  },
+  {
+    "id": "9abbf4cc-7ddf-43e2-a71f-33ca20943d06",
+    "slug": "gen-2-by-runway",
+    "category": "video"
+  },
+  {
+    "id": "a91dae6c-9b91-491a-979d-bfc38039df16",
+    "slug": "magnific-ai-voice-generator",
+    "category": "audio"
+  },
+  {
+    "id": "32ab5b74-e1a5-4699-951a-0577082bd1cf",
+    "slug": "talo",
+    "category": "business"
+  },
+  {
+    "id": "502c4e21-ede8-4435-8f0c-2ccb456112c8",
+    "slug": "replicastudios",
+    "category": "audio"
+  },
+  {
+    "id": "9c54441e-6449-43e4-8fa0-c5e5ab2e9e55",
+    "slug": "jotform-ai-agents",
+    "category": "chatbots"
+  },
+  {
+    "id": "55edb4a8-55a8-40bb-8fbe-6a79d97bd133",
+    "slug": "pi",
+    "category": "chatbots"
+  },
+  {
+    "id": "e36081a8-860d-4d03-bd1e-7abdad4651ac",
+    "slug": "meshy",
+    "category": "image"
+  },
+  {
+    "id": "275e173f-b42e-4567-928f-5996a191270e",
+    "slug": "teal-resume-builder",
+    "category": "productivity"
+  },
+  {
+    "id": "6bf3fad9-82ff-4127-9ee1-1834903c30e3",
+    "slug": "aragon-ai",
+    "category": "image"
+  },
+  {
+    "id": "d5e239f2-4eec-4340-a5c9-8f008ec43a7c",
+    "slug": "memegen-ai",
+    "category": "image"
+  },
+  {
+    "id": "96ed4832-4c67-41e9-a1cc-26182ec0dab5",
+    "slug": "magify-design",
+    "category": "image"
+  },
+  {
+    "id": "6e439c33-e484-4ad7-ae78-bff6c9c4dcef",
+    "slug": "pixelicious",
+    "category": "image"
+  },
+  {
+    "id": "42483c1d-af6d-4757-bb2f-ef6b29213a94",
+    "slug": "fileai",
+    "category": "productivity"
+  },
+  {
+    "id": "358d3f26-104e-488f-96aa-d5f6f125fe7b",
+    "slug": "emergent",
+    "category": "code"
+  },
+  {
+    "id": "746ca500-517c-4334-b091-b0904af745e2",
+    "slug": "dhisana-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "1be39420-a791-48ab-a45a-5eeafcdb0a05",
+    "slug": "andi",
+    "category": "chatbots"
+  },
+  {
+    "id": "3fac2670-8354-46bb-8c51-cba075c03e4f",
+    "slug": "sider",
+    "category": "writing"
+  },
+  {
+    "id": "38d582af-d3df-4fa5-abe0-d409a657a78e",
+    "slug": "zonka-feedback",
+    "category": "analytics"
+  },
+  {
+    "id": "ba2037f4-8be0-43ad-96f9-0f0b1dd863fb",
+    "slug": "buffer",
+    "category": "marketing"
+  },
+  {
+    "id": "b45798a0-abae-4994-b01e-ab58c92ee34d",
+    "slug": "qodo",
+    "category": "code"
+  },
+  {
+    "id": "bcc6aa64-ab47-4aae-a73e-a88cd38c551e",
+    "slug": "vic-ai",
+    "category": "business"
+  },
+  {
+    "id": "bc2bb2e1-0be7-4613-ae23-4f836bde8bdb",
+    "slug": "neubird",
+    "category": "image"
+  },
+  {
+    "id": "412d76c5-14c7-4b77-bf60-a4f5cae7db31",
+    "slug": "aaavatar",
+    "category": "image"
+  },
+  {
+    "id": "21c23aab-40b5-4299-8da2-1b97b57f8e6f",
+    "slug": "sketch2app",
+    "category": "code"
+  },
+  {
+    "id": "fcab92ab-9a8b-4d9d-9a38-4673f78cebec",
+    "slug": "kira-systems",
+    "category": "business"
+  },
+  {
+    "id": "fcb2cef2-2cc1-49cd-be9a-fe56582c7eea",
+    "slug": "pdf-flex",
+    "category": "chatbots"
+  },
+  {
+    "id": "aa58488f-3fbe-4771-a406-fe31b44cc7f1",
+    "slug": "powermode-ai",
+    "category": "analytics"
+  },
+  {
+    "id": "ff0cea9e-772a-4ba2-abe8-280001b48e6b",
+    "slug": "nametastic",
+    "category": "productivity"
+  },
+  {
+    "id": "5146c728-de28-40f5-b404-d8d36e3f7ac8",
+    "slug": "crypto-co-pilot",
+    "category": "chatbots"
+  },
+  {
+    "id": "6ea60a52-620c-48bd-96d5-c8446ad7b466",
+    "slug": "deci",
+    "category": "code"
+  },
+  {
+    "id": "6d7d442b-fdc3-4a0d-8101-8ae8a3f72864",
+    "slug": "picma-studio",
+    "category": "image"
+  },
+  {
+    "id": "f477189f-9922-4095-bca0-15a439622fc8",
+    "slug": "systran",
+    "category": "research"
+  },
+  {
+    "id": "b5a8be38-89b6-4d69-bcd0-2235d36c7e0f",
+    "slug": "cometapi",
+    "category": "code"
+  },
+  {
+    "id": "c64e14ef-90a7-4726-b1c4-94e277321eaa",
+    "slug": "zapt",
+    "category": "code"
+  },
+  {
+    "id": "85593319-8892-46da-9d82-9127477d0ef2",
+    "slug": "jimdo",
+    "category": "design"
+  },
+  {
+    "id": "d5542cd1-5929-47e5-a0b3-40d57f4e29ad",
+    "slug": "magnific-ai-image-generator",
+    "category": "image"
+  },
+  {
+    "id": "be642e5c-1d6a-4a75-b049-b3cfe0d26192",
+    "slug": "wix-adi",
+    "category": "design"
+  },
+  {
+    "id": "4e05a3b9-d141-4b75-8b43-b2d1ad009bc7",
+    "slug": "influencer-ai",
+    "category": "image"
+  },
+  {
+    "id": "6bb60964-6bb0-4781-81dd-6d80e2989c3a",
+    "slug": "taplio",
+    "category": "marketing"
+  },
+  {
+    "id": "4e3a4b12-02e3-4431-8853-a8c0505e6a63",
+    "slug": "tines",
+    "category": "productivity"
+  },
+  {
+    "id": "9add13df-f2ca-4e5b-a52b-1c30a8c3008e",
+    "slug": "podcast",
+    "category": "audio"
+  },
+  {
+    "id": "8ac14dff-a7b2-4088-a24d-967e77fbb1f1",
+    "slug": "edge-hound",
+    "category": "research"
+  },
+  {
+    "id": "b0bb9fcb-25f2-49ff-9b40-8d4737e8e1c4",
+    "slug": "spellbook",
+    "category": "writing"
+  },
+  {
+    "id": "b4cf657d-c700-4957-9077-13e830914f54",
+    "slug": "kira",
+    "category": "image"
+  },
+  {
+    "id": "17e516cc-bfa8-4251-8352-ab806e0365b7",
+    "slug": "mobirise-ai-website-builder",
+    "category": "design"
+  },
+  {
+    "id": "1a3e36c8-9cff-4641-86a5-b48f3393eaad",
+    "slug": "befreed",
+    "category": "code"
+  },
+  {
+    "id": "32a2f068-46f8-4a01-9c29-5a0d94cca32f",
+    "slug": "nxn-labs",
+    "category": "image"
+  },
+  {
+    "id": "ceaaf207-b581-405f-892a-4ba77a24757e",
+    "slug": "ingestai",
+    "category": "code"
+  },
+  {
+    "id": "81e4b0a1-47db-4a53-a6f2-45c5ea8bc031",
+    "slug": "abridge",
+    "category": "chatbots"
+  },
+  {
+    "id": "4ee66166-2c4e-49d3-803a-ddc2308741eb",
+    "slug": "textero",
+    "category": "writing"
+  },
+  {
+    "id": "328f1329-7ce2-4935-ad56-eb9adf64c5bc",
+    "slug": "n8n",
+    "category": "productivity"
+  },
+  {
+    "id": "054e35fd-880f-41d9-b797-530f143b357f",
+    "slug": "stable-diffusion",
+    "category": "image"
+  },
+  {
+    "id": "86d393ae-3ec8-4f18-86ea-b75e1513a9d1",
+    "slug": "pplegpt",
+    "category": "other"
+  },
+  {
+    "id": "f1062940-b3ca-4f41-adf7-f1d99afb5959",
+    "slug": "backlink-management",
+    "category": "marketing"
+  },
+  {
+    "id": "ff9bacdf-8af3-4490-83e1-58a1ba32803b",
+    "slug": "cheat-layer",
+    "category": "marketing"
+  },
+  {
+    "id": "f3fff955-98da-4bbe-8501-069b5ce2fcb9",
+    "slug": "flash",
+    "category": "analytics"
+  },
+  {
+    "id": "d0d499da-5aea-4639-8b97-a1ffaa2c1baf",
+    "slug": "paraflow",
+    "category": "image"
+  },
+  {
+    "id": "f53494b7-44bd-4481-a45f-8f3aa49950ba",
+    "slug": "vertech-academy",
+    "category": "code"
+  },
+  {
+    "id": "ed7b8ef2-2e48-4eb1-a35e-e52360a6a9f8",
+    "slug": "turncage",
+    "category": "image"
+  },
+  {
+    "id": "52878974-3932-4bb7-a2b1-de9918971ced",
+    "slug": "simple-phones",
+    "category": "chatbots"
+  },
+  {
+    "id": "92c928ce-5d9c-4c57-b633-7f779e8ca1ab",
+    "slug": "trace",
+    "category": "productivity"
+  },
+  {
+    "id": "ee1cd968-8cf9-423d-b468-21534721de24",
+    "slug": "akkio",
+    "category": "code"
+  },
+  {
+    "id": "aecb0224-66e5-4e64-bf0f-944f4b4cc234",
+    "slug": "activecampaign-ai",
+    "category": "marketing"
+  },
+  {
+    "id": "fcfe67f3-6b69-4f22-8f7d-e17c4a7db40c",
+    "slug": "tarotap",
+    "category": "code"
+  },
+  {
+    "id": "8c86e82c-8134-40a4-98ce-a566789e56e5",
+    "slug": "ovren",
+    "category": "code"
+  },
+  {
+    "id": "52dd73b5-1444-43f2-9a22-7697bba1624d",
+    "slug": "sferal",
+    "category": "productivity"
+  },
+  {
+    "id": "1beb6787-1696-48f5-ad6f-41cbe798e283",
+    "slug": "roomgpt",
+    "category": "image"
+  },
+  {
+    "id": "7045c4d6-269c-4990-9ac7-7cdfb5634090",
+    "slug": "intenseye",
+    "category": "business"
+  },
+  {
+    "id": "8d7cc2eb-fb86-4d26-9e2f-ac0c24d506cb",
+    "slug": "ponzu",
+    "category": "image"
+  },
+  {
+    "id": "3586d63d-3652-424c-9d46-ad988c7c5c62",
+    "slug": "studyable",
+    "category": "productivity"
+  },
+  {
+    "id": "433f19f8-c958-41fe-831d-a3479ace6980",
+    "slug": "brandwell",
+    "category": "writing"
+  },
+  {
+    "id": "c7b69ddd-6d0c-47a0-8347-4eb3ca8f3ba6",
+    "slug": "google-imagen-3",
+    "category": "image"
+  },
+  {
+    "id": "8ee95686-20ab-4ccd-a6b5-e37c9b04a80e",
+    "slug": "sloyd",
+    "category": "image"
+  },
+  {
+    "id": "80c8aef4-fca3-46f1-ac9b-cd7f982688cd",
+    "slug": "videotoblog",
+    "category": "writing"
+  },
+  {
+    "id": "d7d7ae17-b2ce-4288-950c-f007076a3ec5",
+    "slug": "muze-ai",
+    "category": "image"
+  },
+  {
+    "id": "4785e746-5fe6-4624-971b-fa5e561c48d6",
+    "slug": "ascn",
+    "category": "analytics"
+  },
+  {
+    "id": "e84beb01-75ae-407f-a99a-d72ea4d153b1",
+    "slug": "jinna-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "c884d122-b6f9-447b-b2fb-e32ee695a170",
+    "slug": "painnt",
+    "category": "image"
+  },
+  {
+    "id": "35e651f6-9609-4c67-b8a6-f655c57f8900",
+    "slug": "marketalerts-ai",
+    "category": "analytics"
+  },
+  {
+    "id": "8fbe7b13-3cd8-48cb-ad80-423b4a3a279e",
+    "slug": "all-voice-lab",
+    "category": "audio"
+  },
+  {
+    "id": "0048d384-b674-4e7d-8104-89ab24fe9469",
+    "slug": "book-summaries",
+    "category": "other"
+  },
+  {
+    "id": "db4a8dbc-3735-45d7-a188-7db6c7c9e7ef",
+    "slug": "flakes",
+    "category": "productivity"
+  },
+  {
+    "id": "90ae40ff-5774-4adb-b783-495876abcf0e",
+    "slug": "wolframalpha",
+    "category": "research"
+  },
+  {
+    "id": "55770e3a-c7b0-4ad0-8e47-e38a9ed7a892",
+    "slug": "rev",
+    "category": "audio"
+  },
+  {
+    "id": "0325478d-b758-4c92-b25c-14bf32f19aec",
+    "slug": "solvely",
+    "category": "productivity"
+  },
+  {
+    "id": "90bf0ef7-32ae-4d84-a3c7-93ef4bfd46ca",
+    "slug": "hatch",
+    "category": "productivity"
+  },
+  {
+    "id": "8e1d609a-ca86-498b-88cc-55ec0bb8f1ca",
+    "slug": "pitchbob-io",
+    "category": "business"
+  },
+  {
+    "id": "cfea3bb6-366c-4b1e-bd73-da114bf561e0",
+    "slug": "nanonets",
+    "category": "productivity"
+  },
+  {
+    "id": "445878da-ce7c-45d0-ae4f-de8423ce8026",
+    "slug": "glam-ai",
+    "category": "image"
+  },
+  {
+    "id": "adfb2b94-44ac-48a0-819c-192dc05970dd",
+    "slug": "deepl-translator",
+    "category": "other"
+  },
+  {
+    "id": "c45b27ee-888a-4539-9c33-e4148c45051b",
+    "slug": "automateed",
+    "category": "image"
+  },
+  {
+    "id": "44a86d9b-ec50-46e8-aee9-ff5a4f1cf794",
+    "slug": "velo",
+    "category": "video"
+  },
+  {
+    "id": "51eadc75-12d3-4480-8c9d-a41449bbeed5",
+    "slug": "limbic",
+    "category": "chatbots"
+  },
+  {
+    "id": "d62b596b-d822-4110-a0c9-3094a15877eb",
+    "slug": "salesforce-ai",
+    "category": "business"
+  },
+  {
+    "id": "452d3a47-99fc-4c86-bee6-0679741bc26c",
+    "slug": "ludo",
+    "category": "image"
+  },
+  {
+    "id": "05232e8c-5135-4371-9efc-d45ecad84e4c",
+    "slug": "jeffrey-celavie",
+    "category": "chatbots"
+  },
+  {
+    "id": "36f3eff6-17b8-45e6-ad7d-8abec4c6ec1c",
+    "slug": "kinetix",
+    "category": "video"
+  },
+  {
+    "id": "e91bc502-a5c9-41d9-a2e4-8d503a1bc326",
+    "slug": "huntr",
+    "category": "design"
+  },
+  {
+    "id": "91cae5d3-d49a-4165-818f-1245cd5c37a7",
+    "slug": "notch",
+    "category": "image"
+  },
+  {
+    "id": "ed19cd48-dbfa-406a-bed5-53aea214d25e",
+    "slug": "coursebox",
+    "category": "video"
+  },
+  {
+    "id": "0562689d-54d4-4fe7-af97-120bcee62c8d",
+    "slug": "eskilled-ai-course-creator",
+    "category": "productivity"
+  },
+  {
+    "id": "39a99475-d95f-45df-a0dd-598d9f30464f",
+    "slug": "watchnow-ai",
+    "category": "research"
+  },
+  {
+    "id": "92aad12b-d1a9-4e9b-82fc-0450fd0f643d",
+    "slug": "proposal-genie",
+    "category": "writing"
+  },
+  {
+    "id": "e8ca1738-913d-426a-8a73-121bdc3f9ea7",
+    "slug": "thumbnailai",
+    "category": "code"
+  },
+  {
+    "id": "3bd0513c-1344-4eca-bd37-11360f5694b5",
+    "slug": "sobrief",
+    "category": "other"
+  },
+  {
+    "id": "cbdedf1b-1fc3-40c3-b1f1-1ea2195b6c7f",
+    "slug": "adaptive-insights",
+    "category": "analytics"
+  },
+  {
+    "id": "45c7cc0d-4706-4de0-a899-0660633ed969",
+    "slug": "zoer",
+    "category": "code"
+  },
+  {
+    "id": "338c3aa0-301c-4309-8dac-641398769ae4",
+    "slug": "drafthorse-ai",
+    "category": "marketing"
+  },
+  {
+    "id": "465554f2-35e7-4041-8636-84ac1793ec62",
+    "slug": "cimphony",
+    "category": "business"
+  },
+  {
+    "id": "d649d75e-d10b-4e7f-8322-d49d5d7c14c9",
+    "slug": "mindsera",
+    "category": "other"
+  },
+  {
+    "id": "8f4717c9-3c77-4ed4-a112-613e8ab9709e",
+    "slug": "listing-pro-ai",
+    "category": "other"
+  },
+  {
+    "id": "5bd8aab3-bf83-49ad-a0e4-fcd3b339dbe9",
+    "slug": "tektonic-ai",
+    "category": "other"
+  },
+  {
+    "id": "e90b2974-58d3-4f44-881e-ce9c0f961d09",
+    "slug": "eesel-ai",
+    "category": "other"
+  },
+  {
+    "id": "4766fd16-c6c5-4cc9-b41a-2c057384ec22",
+    "slug": "capcut-commerce",
+    "category": "other"
+  },
+  {
+    "id": "f0cc524d-ec26-48ef-9ae1-cda403f5fc56",
+    "slug": "kwakwa",
+    "category": "other"
+  },
+  {
+    "id": "fd5724b1-bc4c-452c-82ab-91c43a137ae1",
+    "slug": "moderne",
+    "category": "other"
+  },
+  {
+    "id": "3aff19a1-178a-4cd0-a7ad-472486f40f77",
+    "slug": "autodraft",
+    "category": "other"
+  },
+  {
+    "id": "ed7035be-d791-435f-ae71-a14b60b73830",
+    "slug": "ai-video-course-generator",
+    "category": "other"
+  },
+  {
+    "id": "4894983d-14b2-4f46-8853-9b36d10cbe91",
+    "slug": "dcipher-insight-booster",
+    "category": "other"
+  },
+  {
+    "id": "3bbc5ce7-c66e-4676-b243-3266436d0ed2",
+    "slug": "character-ai",
+    "category": "other"
+  },
+  {
+    "id": "294b7d29-73e3-483b-a268-48aac27160c9",
+    "slug": "gencraft",
+    "category": "other"
+  },
+  {
+    "id": "cf574fae-d4c9-4411-b372-e8dd8aa61776",
+    "slug": "genmo-ai",
+    "category": "other"
+  },
+  {
+    "id": "f612b4ab-95dd-413f-8d7c-f61c5fc5d558",
+    "slug": "filo",
+    "category": "other"
+  },
+  {
+    "id": "584f3f44-ed04-45d8-84cd-1446d22b942f",
+    "slug": "viggle",
+    "category": "other"
+  },
+  {
+    "id": "3764f807-c50a-4e43-9b83-e20dedbcdbcf",
+    "slug": "ai-text-humanizer",
+    "category": "other"
+  },
+  {
+    "id": "5a34dd2f-1d78-4d4a-a126-3b7fa3d9bf83",
+    "slug": "deamoy",
+    "category": "other"
+  },
+  {
+    "id": "aad39459-4476-453d-ae7f-ddb2963c3286",
+    "slug": "hostinger",
+    "category": "other"
+  },
+  {
+    "id": "dd4e7b55-3cb0-43f7-90e2-53b261957144",
+    "slug": "simcam",
+    "category": "other"
+  },
+  {
+    "id": "e2847db3-80d3-4e7f-b4af-04e2f743d61d",
+    "slug": "kubiya",
+    "category": "other"
+  },
+  {
+    "id": "2a70a75c-2530-4764-af5f-8215838b5936",
+    "slug": "mimicpc",
+    "category": "other"
+  },
+  {
+    "id": "ddf86eef-a57a-4d8c-a5d0-941ea22bbd59",
+    "slug": "zenai",
+    "category": "other"
+  },
+  {
+    "id": "d5a2a6af-2121-4079-afbb-7d15d130664f",
+    "slug": "sapien",
+    "category": "other"
+  },
+  {
+    "id": "c902b163-5d4b-41fb-b459-d9249298814b",
+    "slug": "rebeccai",
+    "category": "other"
+  },
+  {
+    "id": "b640714e-2f68-4942-be08-e1bf3304ebe1",
+    "slug": "browse-ai",
+    "category": "other"
+  },
+  {
+    "id": "b74ce497-f6f8-43b5-9a15-6640ae5eea45",
+    "slug": "productbot",
+    "category": "other"
+  },
+  {
+    "id": "5bcf3ab2-3723-49ef-9823-4bdf83154ef8",
+    "slug": "caffeine",
+    "category": "other"
+  },
+  {
+    "id": "ae0fa4be-d1be-424b-9026-8247ab27b98c",
+    "slug": "asana",
+    "category": "other"
+  },
+  {
+    "id": "5c0b5ebc-3f3e-4756-b592-921feba91e5d",
+    "slug": "casper-ai",
+    "category": "other"
+  },
+  {
+    "id": "db8f602f-bf68-4bd6-9797-5a1aef531e6f",
+    "slug": "b12io",
+    "category": "other"
+  },
+  {
+    "id": "b788266a-5023-43ef-a97a-dedc1604cae7",
+    "slug": "monica",
+    "category": "other"
+  },
+  {
+    "id": "b8d182a3-2c68-4bc8-82f4-9008720a33f6",
+    "slug": "katalis-ai",
+    "category": "other"
+  },
+  {
+    "id": "dd3b86c8-a107-44ec-9637-4c100fc0d4e7",
+    "slug": "lucidpic",
+    "category": "other"
+  },
+  {
+    "id": "5d69cda2-927e-49bb-bdc6-4f133860cdc9",
+    "slug": "netus-ai",
+    "category": "other"
+  },
+  {
+    "id": "b8f3f2a0-d750-4918-b0f8-665670364907",
+    "slug": "moda",
+    "category": "other"
+  },
+  {
+    "id": "f3ff6a36-e7a3-405b-afa3-91cbc7ba5b08",
+    "slug": "hirevue",
+    "category": "other"
+  },
+  {
+    "id": "fc87608b-5dd6-4aad-a734-c59ae5b3e2dc",
+    "slug": "recapext",
+    "category": "other"
+  },
+  {
+    "id": "b9382b57-f3fd-4dd5-95a6-649c152a687e",
+    "slug": "plot-factory",
+    "category": "other"
+  },
+  {
+    "id": "999a7312-73b8-42f8-bf56-dd8a8ee15ed2",
+    "slug": "shortwave",
+    "category": "other"
+  },
+  {
+    "id": "b93954f4-367b-4fe8-97b4-0aa7500a21a1",
+    "slug": "mindflow",
+    "category": "other"
+  },
+  {
+    "id": "99f1a466-e233-45ad-84e7-e63c4429d2d4",
+    "slug": "lessie-ai",
+    "category": "other"
+  },
+  {
+    "id": "9470301a-0a2e-429e-ad99-f9d43e4ce659",
+    "slug": "repoclip",
+    "category": "other"
+  },
+  {
+    "id": "018e2960-2c59-4edd-9b38-f1567df9b396",
+    "slug": "vimi",
+    "category": "other"
+  },
+  {
+    "id": "ccb0a685-6a20-4cc8-95eb-ff3f1db8cdcd",
+    "slug": "video-candy",
+    "category": "other"
+  },
+  {
+    "id": "5e16b8a8-12ff-43a9-a340-060352be32e8",
+    "slug": "superx",
+    "category": "other"
+  },
+  {
+    "id": "b9d8344f-af8d-4f75-898e-8c235f3f48ea",
+    "slug": "talkpal",
+    "category": "other"
+  },
+  {
+    "id": "c8270f1a-13cf-40c4-a1a5-84cbb7926e87",
+    "slug": "sierra",
+    "category": "other"
+  },
+  {
+    "id": "e9715d91-ea2b-47d4-93b2-9b5788421178",
+    "slug": "apollo",
+    "category": "other"
+  },
+  {
+    "id": "3e25535a-791f-47ea-bf31-586b8b5ad51b",
+    "slug": "spikes-studio",
+    "category": "other"
+  },
+  {
+    "id": "9b3f6b23-6363-4923-bcda-039b1d82fc52",
+    "slug": "manus",
+    "category": "other"
+  },
+  {
+    "id": "d6cddf03-d564-4b6f-a7b6-346e6d38e9b3",
+    "slug": "squirrly-seo",
+    "category": "other"
+  },
+  {
+    "id": "9bf27f90-c236-424d-9bc4-94c658de9593",
+    "slug": "vidflux-ai",
+    "category": "other"
+  },
+  {
+    "id": "e11682ad-0af0-43e3-a04c-83bebe420777",
+    "slug": "jestor",
+    "category": "other"
+  },
+  {
+    "id": "5f31ecb6-fea8-4834-b7dc-3a148a16d5e2",
+    "slug": "vimeo-ai",
+    "category": "other"
+  },
+  {
+    "id": "5fc46c63-4ad4-489f-8eb5-f348c689d73f",
+    "slug": "gptexcel",
+    "category": "other"
+  },
+  {
+    "id": "2db6ac00-6871-44d3-89e7-012da3862b9f",
+    "slug": "tennr",
+    "category": "other"
+  },
+  {
+    "id": "edd1ee4f-2c79-4487-b97a-490d930094f8",
+    "slug": "sigma-ai-browser",
+    "category": "other"
+  },
+  {
+    "id": "402bb552-6a8d-49f6-be6d-27872f8179a4",
+    "slug": "janitor-ai",
+    "category": "other"
+  },
+  {
+    "id": "605aa030-292c-411d-b696-0318966484f5",
+    "slug": "runway",
+    "category": "other"
+  },
+  {
+    "id": "8dbc1200-2d53-4c98-a21b-fc8760776a94",
+    "slug": "bika-ai",
+    "category": "other"
+  },
+  {
+    "id": "cff845d3-a357-4dd7-a15d-ee153905da15",
+    "slug": "semrush-advertising-toolkit",
+    "category": "other"
+  },
+  {
+    "id": "bb8d5340-d361-4bc4-b3f0-a4e6dfe91c5f",
+    "slug": "parliant-ai",
+    "category": "other"
+  },
+  {
+    "id": "929a9ada-f902-4215-9f8d-d4015dcd7755",
+    "slug": "logofast",
+    "category": "other"
+  },
+  {
+    "id": "9e000f61-2015-4503-99c6-3d8d845b2735",
+    "slug": "humaniser",
+    "category": "other"
+  },
+  {
+    "id": "bbc0789f-2e99-406d-a655-c37d20f1bfa9",
+    "slug": "rehearsenow",
+    "category": "other"
+  },
+  {
+    "id": "fa789022-4227-4288-b367-bcd949a48aac",
+    "slug": "lido",
+    "category": "other"
+  },
+  {
+    "id": "f1414d1c-79d0-4fdb-9ac6-5a563b201f7c",
+    "slug": "floqer",
+    "category": "other"
+  },
+  {
+    "id": "e68efdee-65fa-4da6-a4a8-c9bd8de03e0a",
+    "slug": "unriddle",
+    "category": "other"
+  },
+  {
+    "id": "fa520141-951f-4d94-aaa2-c32c806e98d7",
+    "slug": "faceswap-ai",
+    "category": "other"
+  },
+  {
+    "id": "9e5ef4c0-15b3-4bbe-9f42-61257030c571",
+    "slug": "woxo-idea-to-videos",
+    "category": "other"
+  },
+  {
+    "id": "a04d271d-a0de-4684-baba-290c8239d159",
+    "slug": "finden",
+    "category": "other"
+  },
+  {
+    "id": "055ec28c-913f-42b0-98e5-846657f055d1",
+    "slug": "spiritme",
+    "category": "other"
+  },
+  {
+    "id": "02d00e81-ca53-463e-9197-692123094348",
+    "slug": "pathfinder",
+    "category": "other"
+  },
+  {
+    "id": "05e5dd3d-71a4-417b-b303-1013f4f62c5a",
+    "slug": "giglish",
+    "category": "other"
+  },
+  {
+    "id": "f452c122-7a85-4c2c-afae-e20d439b57d1",
+    "slug": "niomake",
+    "category": "other"
+  },
+  {
+    "id": "c73486e9-092b-40f1-bf4b-d7e84cc42ce0",
+    "slug": "molypix-ai",
+    "category": "other"
+  },
+  {
+    "id": "9a8d655a-d421-41dd-8b67-115b82cba075",
+    "slug": "kits-ai",
+    "category": "other"
+  },
+  {
+    "id": "9ee03681-7d8c-4e6d-9a5c-7b92c4c12cfc",
+    "slug": "replit",
+    "category": "other"
+  },
+  {
+    "id": "0681ff2a-8ac5-4def-8220-55ea1c9968a1",
+    "slug": "insta-headshots",
+    "category": "other"
+  },
+  {
+    "id": "64a9d70c-c58d-4d6e-a40a-fc01154aed9c",
+    "slug": "suno",
+    "category": "other"
+  },
+  {
+    "id": "df388c30-ed0b-44cf-8273-37e01feb56c3",
+    "slug": "hootsuite",
+    "category": "other"
+  },
+  {
+    "id": "085698c6-f5d8-4000-bd2b-cb79fd754ff8",
+    "slug": "ai-song-maker",
+    "category": "other"
+  },
+  {
+    "id": "ef99ac51-50bd-40aa-a909-321e83d178d0",
+    "slug": "zing-coach",
+    "category": "other"
+  },
+  {
+    "id": "9bcd7e94-5631-4edf-8244-9573ec620ed3",
+    "slug": "accio-sourcing",
+    "category": "other"
+  },
+  {
+    "id": "a04b898c-2963-4d18-81c9-ffd64c616daf",
+    "slug": "traycer",
+    "category": "other"
+  },
+  {
+    "id": "08dd3818-b524-4cac-8ec0-31352f4a9d31",
+    "slug": "faceswap",
+    "category": "other"
+  },
+  {
+    "id": "a0eb73d1-339e-4c0f-b3b9-f47f1be30929",
+    "slug": "voctiv",
+    "category": "other"
+  },
+  {
+    "id": "e59ac03c-45cb-4113-9431-6a560056735e",
+    "slug": "resumetrick",
+    "category": "other"
+  },
+  {
+    "id": "9ddc2f38-4ab2-4fbc-a8e7-cd9297f2f39c",
+    "slug": "audioshake",
+    "category": "other"
+  },
+  {
+    "id": "d811ea63-3493-4b91-9321-4ac73e7195c7",
+    "slug": "e2b",
+    "category": "other"
+  },
+  {
+    "id": "09808e1d-3a1e-4e15-afea-b3dc64e4ec69",
+    "slug": "accountabilabuddy",
+    "category": "other"
+  },
+  {
+    "id": "613470b8-eece-4e01-80f2-10123c507682",
+    "slug": "nanaimage",
+    "category": "other"
+  },
+  {
+    "id": "d7db1592-c1af-4ad4-adb3-f706e59d8755",
+    "slug": "theb-ai",
+    "category": "other"
+  },
+  {
+    "id": "a1bfd061-acf9-45dd-8dd8-9eb7aaf27852",
+    "slug": "fusionos-ai",
+    "category": "other"
+  },
+  {
+    "id": "435d39ef-9af2-43cc-8986-eee4d30d8183",
+    "slug": "nominal",
+    "category": "other"
+  },
+  {
+    "id": "b569a3cf-6bfc-45c8-abe8-d6b8047b8e7d",
+    "slug": "invideo",
+    "category": "other"
+  },
+  {
+    "id": "f48ccd85-7a73-47f2-bde7-f3043e71b516",
+    "slug": "replicate",
+    "category": "other"
+  },
+  {
+    "id": "ccf2730a-cba3-4578-a91b-85f3476f9bd7",
+    "slug": "hiddenlayer",
+    "category": "other"
+  },
+  {
+    "id": "d0ab2e56-e694-4327-860c-358d99c4072b",
+    "slug": "writesonic",
+    "category": "other"
+  },
+  {
+    "id": "0bc44bb1-83c0-46b7-9e65-374677babe77",
+    "slug": "synthesia",
+    "category": "other"
+  },
+  {
+    "id": "0c3df53b-4742-41f2-8b70-1538f21517a9",
+    "slug": "fitbod",
+    "category": "other"
+  },
+  {
+    "id": "0d35ef8a-a531-49b9-983d-f855071036fa",
+    "slug": "wix-logo-maker",
+    "category": "other"
+  },
+  {
+    "id": "f0e0b75f-7cf3-463f-ba2f-2e0ddaed1dd6",
+    "slug": "leya-ai",
+    "category": "other"
+  },
+  {
+    "id": "0e0a52d4-6105-45b3-8ebe-bfc57e43b484",
+    "slug": "openowl",
+    "category": "other"
+  },
+  {
+    "id": "a2f83b34-fdd2-4b02-8d11-5abdf8b05a05",
+    "slug": "creativai",
+    "category": "other"
+  },
+  {
+    "id": "617a5569-6344-417b-9565-d2960775c662",
+    "slug": "respeecher",
+    "category": "other"
+  },
+  {
+    "id": "cd40366a-523d-4ffb-8bd7-60815ba68aa0",
+    "slug": "eskritor",
+    "category": "other"
+  },
+  {
+    "id": "e02c95c1-a9c3-4c7b-a645-2cb2a08e3564",
+    "slug": "sheetai-app",
+    "category": "other"
+  },
+  {
+    "id": "c3e8051a-abd2-4a18-b569-2679303f246a",
+    "slug": "transcriptlol",
+    "category": "other"
+  },
+  {
+    "id": "0e1a2584-3321-4eb7-bf6b-9f0d35c35b80",
+    "slug": "playground-ai",
+    "category": "other"
+  },
+  {
+    "id": "fd74bf24-dd9e-46bd-aa6f-d7f5002f50eb",
+    "slug": "trint",
+    "category": "other"
+  },
+  {
+    "id": "0e78d961-a000-4048-b221-a5e5af9eb648",
+    "slug": "image-candy",
+    "category": "other"
+  },
+  {
+    "id": "9f72ae9b-0306-4f6c-8d6c-9a392a099562",
+    "slug": "vidmage",
+    "category": "other"
+  },
+  {
+    "id": "55b68015-c750-4e82-aba8-9b80e444432d",
+    "slug": "unreal-speech",
+    "category": "other"
+  },
+  {
+    "id": "daef6a43-1e01-43ba-85ae-7e563a41a7b5",
+    "slug": "mixus",
+    "category": "other"
+  },
+  {
+    "id": "cdf764e7-99a3-4a41-84c5-d0469a08aeb9",
+    "slug": "parabola",
+    "category": "other"
+  },
+  {
+    "id": "a01fc727-b360-4c5b-8e5b-555d3f5cd6a5",
+    "slug": "freed",
+    "category": "other"
+  },
+  {
+    "id": "619eaaf3-e4c3-4e7b-803e-a0c4e979abd9",
+    "slug": "zepic",
+    "category": "other"
+  },
+  {
+    "id": "a5624288-5a48-4da8-bea3-a528d31a9de0",
+    "slug": "timelaps",
+    "category": "other"
+  },
+  {
+    "id": "5c8fd87e-8a70-4a47-a5bf-9efc771544cd",
+    "slug": "timeos",
+    "category": "other"
+  },
+  {
+    "id": "f91acabf-6ea2-4814-9eee-a17412a1041e",
+    "slug": "perso-ai",
+    "category": "other"
+  },
+  {
+    "id": "e43e7643-fb8b-4152-aada-9474d2372dba",
+    "slug": "dexa-ai",
+    "category": "other"
+  },
+  {
+    "id": "a584dc59-94b7-43a9-8a9d-df42d0ae343a",
+    "slug": "odysseygpt",
+    "category": "other"
+  },
+  {
+    "id": "eb8bbbea-4bd9-465a-a541-74f350d9a503",
+    "slug": "perfectessaywriterai",
+    "category": "other"
+  },
+  {
+    "id": "d346adc6-5c35-480d-894c-0ac6d9b708d7",
+    "slug": "salescred-pro",
+    "category": "other"
+  },
+  {
+    "id": "a61001f0-97e6-4592-b226-836ccea67292",
+    "slug": "typeface",
+    "category": "other"
+  },
+  {
+    "id": "e3acd7fb-b7d2-4695-8e97-fcdf98159b62",
+    "slug": "namelix",
+    "category": "other"
+  },
+  {
+    "id": "df518226-1400-4cc0-9d76-17efe9c31c7b",
+    "slug": "natix-network",
+    "category": "other"
+  },
+  {
+    "id": "0ef1ff2b-cc91-437b-9a4e-c84e93256630",
+    "slug": "superhuman",
+    "category": "other"
+  },
+  {
+    "id": "fa7d6402-8c61-45d8-94d6-a70e0a8eacfe",
+    "slug": "integrity",
+    "category": "other"
+  },
+  {
+    "id": "0fdb3725-b49d-4d1c-bd3e-d0f9eb69b3ea",
+    "slug": "vsub",
+    "category": "other"
+  },
+  {
+    "id": "637e7685-da1c-4732-b804-0d553956bd6e",
+    "slug": "simplified",
+    "category": "other"
+  },
+  {
+    "id": "63bd1fc7-29f7-4dab-b999-dcd88d3e724c",
+    "slug": "otter-ai",
+    "category": "other"
+  },
+  {
+    "id": "113600d7-e7bf-4c35-8ed2-fed1013fa9a4",
+    "slug": "siteexplainer",
+    "category": "other"
+  },
+  {
+    "id": "e0a0fcaa-3f67-4c43-bf3e-5e560fee61ed",
+    "slug": "jigso",
+    "category": "other"
+  },
+  {
+    "id": "facb9628-3cee-40cc-9528-e2825c9a55f9",
+    "slug": "one-ai",
+    "category": "other"
+  },
+  {
+    "id": "e2937065-6924-45c7-b86c-c36ddc2202be",
+    "slug": "resumecoach",
+    "category": "other"
+  },
+  {
+    "id": "5137a29f-91f6-4836-8e5d-71d89e5903c7",
+    "slug": "make",
+    "category": "other"
+  },
+  {
+    "id": "f14516d1-a61f-435f-bd61-a5cab0b19848",
+    "slug": "gitfluence",
+    "category": "other"
+  },
+  {
+    "id": "16764ed1-b481-4f9d-9130-6943d5401a27",
+    "slug": "shuffll",
+    "category": "other"
+  },
+  {
+    "id": "16cc7d72-a615-4250-837d-8677413aff97",
+    "slug": "smartsheet",
+    "category": "other"
+  },
+  {
+    "id": "e85e9530-6247-49b0-b630-18233431840b",
+    "slug": "pixelmotion",
+    "category": "other"
+  },
+  {
+    "id": "dfdf63e7-e671-4778-ba34-3b56e457dd04",
+    "slug": "geminigen-ai",
+    "category": "other"
+  },
+  {
+    "id": "16e85812-18e1-4f5e-b934-adff322752e3",
+    "slug": "cursor",
+    "category": "other"
+  },
+  {
+    "id": "175ef432-714b-4263-a011-4babbcfc843e",
+    "slug": "sofabrain",
+    "category": "other"
+  },
+  {
+    "id": "e979c700-bbf1-42b0-bff1-19eff31a3b73",
+    "slug": "cala",
+    "category": "other"
+  },
+  {
+    "id": "46680f6b-1f7e-4ef4-8a4e-345865311c5a",
+    "slug": "ordinary-people-prompts",
+    "category": "other"
+  },
+  {
+    "id": "dd311ebc-cd3b-446b-9999-5eed41f3d6ab",
+    "slug": "humanize-ai-pro",
+    "category": "other"
+  },
+  {
+    "id": "469993b4-77f4-4ef0-b134-95777accceda",
+    "slug": "happyrobot",
+    "category": "other"
+  },
+  {
+    "id": "beecbd9d-9ce9-43d9-a36c-61f19293b0ef",
+    "slug": "transkriptor",
+    "category": "other"
+  },
+  {
+    "id": "ea08b96e-34a4-40f0-a789-edfd7b842edf",
+    "slug": "lakera",
+    "category": "other"
+  },
+  {
+    "id": "186e5f76-1821-46b8-9cfc-f99522b229dd",
+    "slug": "seowritex",
+    "category": "other"
+  },
+  {
+    "id": "d3e5f444-17d1-4af2-a4a6-6f8fa101632e",
+    "slug": "capcut",
+    "category": "other"
+  },
+  {
+    "id": "81492477-2725-48ae-b60c-7a4a278925ad",
+    "slug": "kinovi",
+    "category": "other"
+  },
+  {
+    "id": "a775c318-8c41-4831-97c7-5fe18bf0eed2",
+    "slug": "preswald",
+    "category": "other"
+  },
+  {
+    "id": "18ea6608-3377-49aa-895e-53aaebd9e316",
+    "slug": "superflows",
+    "category": "other"
+  },
+  {
+    "id": "a796707d-18c7-4c92-89c0-ab482b7a42f2",
+    "slug": "overchat-ai",
+    "category": "other"
+  },
+  {
+    "id": "6555c4a3-d9a6-4214-ac40-5b3134561c08",
+    "slug": "prompt-security",
+    "category": "other"
+  },
+  {
+    "id": "e280e804-b950-4ddb-bf27-243dffe85c27",
+    "slug": "mimica",
+    "category": "other"
+  },
+  {
+    "id": "a7a93d77-7c81-44d9-940e-6211c0fd8742",
+    "slug": "civitai",
+    "category": "other"
+  },
+  {
+    "id": "40ecfda4-e437-41f5-95c8-326896cffc31",
+    "slug": "perfectgift",
+    "category": "other"
+  },
+  {
+    "id": "dc18bfa5-0353-40d1-9e83-77602c694b1c",
+    "slug": "mixaudio",
+    "category": "other"
+  },
+  {
+    "id": "a675bf6b-c940-4df4-b19f-360868d7ba48",
+    "slug": "animoto",
+    "category": "other"
+  },
+  {
+    "id": "4c33b8cd-3638-4fdf-9604-e86616c928b4",
+    "slug": "markopolo",
+    "category": "other"
+  },
+  {
+    "id": "4aab6eab-6bc6-4630-96fa-a80d67575c76",
+    "slug": "vocal-remover",
+    "category": "other"
+  },
+  {
+    "id": "4ad9d434-7fab-4a34-af72-ae30c55bee0c",
+    "slug": "openart",
+    "category": "other"
+  },
+  {
+    "id": "a872a045-8c71-404c-81cc-251d782d756e",
+    "slug": "deepmotion",
+    "category": "other"
+  },
+  {
+    "id": "0e9cbb02-ea38-4d39-8fa7-3996c65edfd8",
+    "slug": "writecream",
+    "category": "other"
+  },
+  {
+    "id": "1c8f24d2-44da-47f0-8e87-8e0d25304014",
+    "slug": "happycapy",
+    "category": "other"
+  },
+  {
+    "id": "1d2cd066-4bc8-494e-9e95-a3b3c38c52b9",
+    "slug": "easy-peasy-ai",
+    "category": "other"
+  },
+  {
+    "id": "65709647-ee93-4dc5-815c-24252e8480bb",
+    "slug": "color-palette-flow",
+    "category": "other"
+  },
+  {
+    "id": "e43eea10-066c-482b-a054-7cfb19526c69",
+    "slug": "thoughtly",
+    "category": "other"
+  },
+  {
+    "id": "1e9fabe3-0ab8-49e8-8c0b-b8d571bd31cf",
+    "slug": "moonshot-ai",
+    "category": "other"
+  },
+  {
+    "id": "0b2e9473-fc63-4e85-857a-a3cdb617a205",
+    "slug": "mymap-ai",
+    "category": "other"
+  },
+  {
+    "id": "e21ca2f8-6ab4-46b9-8969-a1b926f07626",
+    "slug": "one-photo-raw",
+    "category": "other"
+  },
+  {
+    "id": "1f521544-caa9-452f-8aed-2facafe34765",
+    "slug": "viralmoment",
+    "category": "other"
+  },
+  {
+    "id": "4cb2c5dd-90bd-44cd-9ac1-467f4915bfb4",
+    "slug": "paraphraser-io",
+    "category": "other"
+  },
+  {
+    "id": "0243d2b2-6b92-44a3-8244-b57f917a92f3",
+    "slug": "qashboard",
+    "category": "other"
+  },
+  {
+    "id": "4b4f57ea-ac2e-408a-97aa-8799575c156b",
+    "slug": "jasper-art",
+    "category": "other"
+  },
+  {
+    "id": "b8c7c8bf-d448-48d3-8985-7c0aab2b96e0",
+    "slug": "woebot-health",
+    "category": "other"
+  },
+  {
+    "id": "19e39f6b-47ae-4db8-88df-08f76969c3ee",
+    "slug": "streamalive",
+    "category": "other"
+  },
+  {
+    "id": "a793f5ea-c821-4391-afc4-a771292fbe2a",
+    "slug": "virtual-staging-ai",
+    "category": "other"
+  },
+  {
+    "id": "50652f69-524d-4374-82fc-34a9022a8565",
+    "slug": "durable-ai",
+    "category": "other"
+  },
+  {
+    "id": "1a56391b-1b6d-44e4-ac2b-eabd007f9012",
+    "slug": "lorka-ai",
+    "category": "other"
+  },
+  {
+    "id": "1d07b190-ebc0-4510-a172-0d124fa8e6b7",
+    "slug": "mymemo-ai",
+    "category": "other"
+  },
+  {
+    "id": "1cf8b0c8-7b21-45cb-a47c-06e2d8b3bbb3",
+    "slug": "microsoft-bing",
+    "category": "other"
+  },
+  {
+    "id": "678fcff8-d996-48eb-a9ce-4fdbb41ff24d",
+    "slug": "adobe-podcast",
+    "category": "other"
+  },
+  {
+    "id": "cbec57e0-547b-47ab-843c-d10ad69042dd",
+    "slug": "agentgpt",
+    "category": "other"
+  },
+  {
+    "id": "1facefac-a883-4070-a220-3e3390e9630e",
+    "slug": "motiff",
+    "category": "other"
+  },
+  {
+    "id": "6845443b-1ce7-45f8-98f3-6bb88876dfab",
+    "slug": "airbook",
+    "category": "other"
+  },
+  {
+    "id": "1e7d754e-de05-48cd-9fad-2357bf98c282",
+    "slug": "dr-fone",
+    "category": "other"
+  },
+  {
+    "id": "1fe2deae-a4d9-4af8-9d6e-352a74f1ead9",
+    "slug": "siteline",
+    "category": "other"
+  },
+  {
+    "id": "1fe4ba8a-4b5f-488e-a7a4-1b75d5f63b46",
+    "slug": "autocut",
+    "category": "other"
+  },
+  {
+    "id": "ccaf3677-2e4c-4838-8274-725a3b4fa5c9",
+    "slug": "quickmagic",
+    "category": "other"
+  },
+  {
+    "id": "207dd05c-2d1e-42ff-b0fe-9ee0e5544c08",
+    "slug": "promptdriveai",
+    "category": "other"
+  },
+  {
+    "id": "699f547e-8128-418d-824f-e7f1a6bcc80a",
+    "slug": "moonbeam",
+    "category": "other"
+  },
+  {
+    "id": "221c2666-0598-4568-998a-73d300e2034b",
+    "slug": "fluig-ai",
+    "category": "other"
+  },
+  {
+    "id": "ef9c2e5b-ff11-4694-95c7-3c7c6dfa61b7",
+    "slug": "microsoft-translator",
+    "category": "other"
+  },
+  {
+    "id": "22bdabe3-372a-469e-a5c8-7f35e942121a",
+    "slug": "chartpixel",
+    "category": "other"
+  },
+  {
+    "id": "f93fba2f-8539-410c-b5ba-1a6c4d0beb4b",
+    "slug": "anything-api",
+    "category": "other"
+  },
+  {
+    "id": "239642d7-4c0c-4327-a3bc-a6e42b9c36ff",
+    "slug": "voiceappear",
+    "category": "other"
+  },
+  {
+    "id": "e14325df-e0f4-4788-a6c6-078110a5668e",
+    "slug": "pixite",
+    "category": "other"
+  },
+  {
+    "id": "373103c1-1b3f-4bed-a750-91c601914513",
+    "slug": "quizgecko",
+    "category": "other"
+  },
+  {
+    "id": "4d72c54f-0bf6-4480-9195-18d1c3bb56c1",
+    "slug": "healthee",
+    "category": "other"
+  },
+  {
+    "id": "242e2772-738e-4640-9d68-099da2d281db",
+    "slug": "eduaideai",
+    "category": "other"
+  },
+  {
+    "id": "9a8068b8-8d0f-4ac9-893b-5c2a058db4c6",
+    "slug": "evenup-law",
+    "category": "other"
+  },
+  {
+    "id": "6aec196f-dfd7-45ad-958d-e4abae4d7764",
+    "slug": "mumble-note",
+    "category": "other"
+  },
+  {
+    "id": "2473f782-f019-45a6-ae45-6cde8067f75d",
+    "slug": "tripo-ai",
+    "category": "other"
+  },
+  {
+    "id": "3a6c870c-f1da-4dbb-a166-95cd11237583",
+    "slug": "vidiq",
+    "category": "other"
+  },
+  {
+    "id": "ab59c636-0104-4877-8363-32726c5d8fe2",
+    "slug": "inner-ai",
+    "category": "other"
+  },
+  {
+    "id": "249b6571-4dfe-4e37-bbb4-342f102bfafe",
+    "slug": "paintitai",
+    "category": "other"
+  },
+  {
+    "id": "126fb2c0-824c-4fb0-90b0-d3d931f0f1d7",
+    "slug": "atlas",
+    "category": "other"
+  },
+  {
+    "id": "24b0f71d-8ce5-42c7-bb4f-9264ba8da42b",
+    "slug": "qusoai",
+    "category": "other"
+  },
+  {
+    "id": "ab50485a-9862-4e03-94e4-be0ee0de0ca2",
+    "slug": "hippocratic-ai",
+    "category": "other"
+  },
+  {
+    "id": "12de994e-876b-4ba3-b07d-5747309f3278",
+    "slug": "lambda",
+    "category": "other"
+  },
+  {
+    "id": "136393dc-b95a-47f1-abf2-8dc69ea55a50",
+    "slug": "insight7",
+    "category": "other"
+  },
+  {
+    "id": "1375b6ac-192c-4111-80d1-b68d538eb514",
+    "slug": "copilot2trip",
+    "category": "other"
+  },
+  {
+    "id": "c82a07bf-1774-49df-8bf0-1d842df38d9d",
+    "slug": "assemblio",
+    "category": "other"
+  },
+  {
+    "id": "ed9112e8-aa22-43ff-b4e5-4918fe9912d6",
+    "slug": "creatify-ai-product-video-generator",
+    "category": "other"
+  },
+  {
+    "id": "147ec6f0-68e2-4daf-9fc6-4c136479670b",
+    "slug": "bible-chat",
+    "category": "other"
+  },
+  {
+    "id": "14ea8735-37ab-4919-87e8-1de6c43b37eb",
+    "slug": "air",
+    "category": "other"
+  },
+  {
+    "id": "14fa70e6-5d1b-44dd-bffb-733fba73f0cc",
+    "slug": "headshot-generator-io",
+    "category": "other"
+  },
+  {
+    "id": "adf68478-f3ff-4e7f-83fe-843ef0519cff",
+    "slug": "socratic-by-google",
+    "category": "other"
+  },
+  {
+    "id": "29586213-8a25-49e1-9b78-9e2066f85217",
+    "slug": "chromox",
+    "category": "other"
+  },
+  {
+    "id": "28f5bc44-8e13-4996-a6bf-0220bc956a2e",
+    "slug": "giftpack",
+    "category": "other"
+  },
+  {
+    "id": "298801e3-7ca1-45e6-bf2a-e7fcebced9b7",
+    "slug": "algolia",
+    "category": "other"
+  },
+  {
+    "id": "dbbc72dc-f400-446a-994f-1352a11334d1",
+    "slug": "inkfluence-ai",
+    "category": "other"
+  },
+  {
+    "id": "298f0523-b14e-49a0-9597-16878282934b",
+    "slug": "reccloud",
+    "category": "other"
+  },
+  {
+    "id": "f132d3a3-81e5-4e62-9174-ed01c37128b2",
+    "slug": "linerai",
+    "category": "other"
+  },
+  {
+    "id": "2a09a9fe-39ed-451d-94b9-273e58e85538",
+    "slug": "ai-first",
+    "category": "other"
+  },
+  {
+    "id": "2b23a6a3-6cc3-42ed-8c5c-08708f78fefa",
+    "slug": "ambience",
+    "category": "other"
+  },
+  {
+    "id": "41759366-d61a-4a68-8d70-ccca63cff313",
+    "slug": "powerdirector",
+    "category": "other"
+  },
+  {
+    "id": "2b58cec5-56fe-43ca-91d1-ea4cb25a732e",
+    "slug": "free-ai-therapist",
+    "category": "other"
+  },
+  {
+    "id": "de87d6de-5166-485d-976e-d0f5bf46ff33",
+    "slug": "flickify",
+    "category": "other"
+  },
+  {
+    "id": "422fd57c-2bf8-4048-afa9-73371ad463a5",
+    "slug": "domoai",
+    "category": "other"
+  },
+  {
+    "id": "2b78deb0-fcc0-4bc7-a1b7-339c9d7867a3",
+    "slug": "gomarble",
+    "category": "other"
+  },
+  {
+    "id": "69cdb390-8041-436a-b9ff-f56b1fc1fe4f",
+    "slug": "pitch-monster",
+    "category": "other"
+  },
+  {
+    "id": "42344d1a-4b24-401a-894a-997fa5e98c2d",
+    "slug": "chefgpt",
+    "category": "other"
+  },
+  {
+    "id": "2cb75267-b7e0-4fa3-b8a3-b6dc6c834352",
+    "slug": "wtf-does-this-company-do",
+    "category": "other"
+  },
+  {
+    "id": "2d097510-75b1-45d5-be68-e1537d7b6c5b",
+    "slug": "metagpt",
+    "category": "other"
+  },
+  {
+    "id": "2d3ffdcb-92dd-41a4-bafb-f10428d19353",
+    "slug": "clearscope",
+    "category": "other"
+  },
+  {
+    "id": "2d40290c-4781-4213-9bd2-c2e1c83da088",
+    "slug": "eve-legal",
+    "category": "other"
+  },
+  {
+    "id": "2d873add-85f8-42d5-848c-84cc4a41efcd",
+    "slug": "dubs",
+    "category": "other"
+  },
+  {
+    "id": "42b6c360-0588-49ed-bead-f210eedc531b",
+    "slug": "stammer",
+    "category": "other"
+  },
+  {
+    "id": "8f21435a-451b-4d6d-9a16-5f9e7935cc3c",
+    "slug": "semrush-content-toolkit",
+    "category": "other"
+  },
+  {
+    "id": "d7dc0da8-bcf2-4890-a192-bac8fd89220b",
+    "slug": "easygen",
+    "category": "other"
+  },
+  {
+    "id": "6b39e199-1937-479a-81c0-af1031921774",
+    "slug": "talefy",
+    "category": "other"
+  },
+  {
+    "id": "2f3eb9b1-4565-415a-a30e-c58704babc4b",
+    "slug": "marketingblock-ai",
+    "category": "other"
+  },
+  {
+    "id": "2ff20107-add3-432c-9d62-c3f140f8314f",
+    "slug": "post-boost",
+    "category": "other"
+  },
+  {
+    "id": "2f91dac5-eb89-497a-b5a5-f09fa6b09076",
+    "slug": "bible-ai",
+    "category": "other"
+  },
+  {
+    "id": "30fcab78-8731-4d1f-b09d-3b5410ad46d8",
+    "slug": "noteithub",
+    "category": "other"
+  },
+  {
+    "id": "9463e162-04cf-4e1f-9137-b9777fb5ea0b",
+    "slug": "shipixen",
+    "category": "other"
+  },
+  {
+    "id": "9c4b5fbc-cb4e-49ef-ae9d-54068866a8b4",
+    "slug": "mypeas-ai",
+    "category": "other"
+  },
+  {
+    "id": "d09fab1d-5a75-48c7-b304-ccd723abc7fe",
+    "slug": "deduction",
+    "category": "other"
+  },
+  {
+    "id": "c9e08644-3ea0-48dc-bd56-af95d6a9670f",
+    "slug": "super-ai",
+    "category": "other"
+  },
+  {
+    "id": "e6c792be-8052-4756-9efc-f06f5b1e04b6",
+    "slug": "datasnipper",
+    "category": "other"
+  },
+  {
+    "id": "f243a3c8-e732-4cdc-9808-db7d4b404d5e",
+    "slug": "flair-ai",
+    "category": "other"
+  },
+  {
+    "id": "a4ffecef-feaa-4d70-b3ca-8da4d9fc6cec",
+    "slug": "gpt-for-sheets",
+    "category": "other"
+  },
+  {
+    "id": "f14e1067-ecdb-4d1d-b88a-46571c87695f",
+    "slug": "lovo",
+    "category": "other"
+  },
+  {
+    "id": "a36396d5-3387-4b1a-9fbd-6a471dbe1a9c",
+    "slug": "postsyncer",
+    "category": "other"
+  },
+  {
+    "id": "5ca46356-7464-4fa8-91c3-8ac8bd0b2cba",
+    "slug": "ghost",
+    "category": "other"
+  },
+  {
+    "id": "d081d58f-3f61-43fe-baca-7fac9b7e1aa4",
+    "slug": "ai-prompt-library",
+    "category": "other"
+  },
+  {
+    "id": "cbd4f40e-af21-4c54-a1c1-1d73d6ec46f1",
+    "slug": "klavisai",
+    "category": "other"
+  },
+  {
+    "id": "d1258538-9a40-4e9e-8c6e-f96eefb26ead",
+    "slug": "paperbrain",
+    "category": "other"
+  },
+  {
+    "id": "6dbbfcf2-3e79-4b8e-8e89-79b8e3223ead",
+    "slug": "gifts-ai",
+    "category": "other"
+  },
+  {
+    "id": "4300ee65-ac33-4882-bbea-a7f6f78e5473",
+    "slug": "gravitywrite",
+    "category": "other"
+  },
+  {
+    "id": "4ff52e93-131c-406e-bfde-cbe400f265f8",
+    "slug": "reshot-ai",
+    "category": "other"
+  },
+  {
+    "id": "9b21a5f3-c8c2-4ab0-afdb-916f440061c4",
+    "slug": "seaart",
+    "category": "image"
+  },
+  {
+    "id": "ef938fb7-48ce-4463-a471-85ba48b0c8e1",
+    "slug": "gnomi-app",
+    "category": "writing"
+  },
+  {
+    "id": "99255e46-ad14-4c40-a668-c5d6ea624877",
+    "slug": "jasper",
+    "category": "marketing"
+  },
+  {
+    "id": "10446065-5180-4b54-a388-c9469a9cbdc5",
+    "slug": "immersity-ai",
+    "category": "image"
+  },
+  {
+    "id": "604b7eee-6e68-45a0-8c61-6ca9a38c3029",
+    "slug": "stability",
+    "category": "image"
+  },
+  {
+    "id": "b25b34d7-23dd-4f09-a020-7def9f0b7add",
+    "slug": "lucid-engine",
+    "category": "marketing"
+  },
+  {
+    "id": "50ff081f-97d6-4d70-b0d2-899160ce2055",
+    "slug": "magiclight",
+    "category": "image"
+  },
+  {
+    "id": "43b259c4-50fa-41df-86bf-bcc16b8fcab8",
+    "slug": "toolspend",
+    "category": "business"
+  },
+  {
+    "id": "b201ebae-531d-4560-8ab5-b1bacf1b5f6b",
+    "slug": "kanwas",
+    "category": "code"
+  },
+  {
+    "id": "51ec7ef9-78d1-48b3-8e49-9fb2676c5615",
+    "slug": "portfoliogpt",
+    "category": "business"
+  },
+  {
+    "id": "7137480f-2b18-41ff-8386-236fc4887f6b",
+    "slug": "smartstudi-sidebar",
+    "category": "writing"
+  },
+  {
+    "id": "525b4ac0-7aee-4a5e-bcf2-280651c8ca4d",
+    "slug": "mindgrasp",
+    "category": "code"
+  },
+  {
+    "id": "565c3f07-2f07-4c66-8d64-79597c2ef06a",
+    "slug": "wordsmith",
+    "category": "analytics"
+  },
+  {
+    "id": "0c66ccb5-ff5f-47e5-bfac-4d55ab4f53a6",
+    "slug": "waydev",
+    "category": "analytics"
+  },
+  {
+    "id": "571b5b4d-0e80-4e15-97dc-8f94f4cf0b46",
+    "slug": "penguinbot",
+    "category": "code"
+  },
+  {
+    "id": "582356fc-5173-4633-bd7b-4d518848a7df",
+    "slug": "blaze-sql",
+    "category": "image"
+  },
+  {
+    "id": "53e30169-bb91-479c-a6db-a15d50a29dd5",
+    "slug": "spotter-studio",
+    "category": "video"
+  },
+  {
+    "id": "5b577b2a-ca67-4449-aede-67fcb4439fbe",
+    "slug": "originalityai",
+    "category": "writing"
+  },
+  {
+    "id": "128c7011-54da-43cc-b22a-fafbc8e57c16",
+    "slug": "slideteam-ai-presentation-generator",
+    "category": "design"
+  },
+  {
+    "id": "191f07e3-0166-479e-9a07-32d6c1ea0bef",
+    "slug": "findle-inventory",
+    "category": "business"
+  },
+  {
+    "id": "1951ccc8-591b-4404-96b2-6608e6ab1676",
+    "slug": "lovable",
+    "category": "code"
+  },
+  {
+    "id": "56756a4e-89ef-46c9-8e5b-2881fcc3956e",
+    "slug": "credo",
+    "category": "design"
+  },
+  {
+    "id": "1c7637f3-eaaa-4236-a8f1-8d700245ce54",
+    "slug": "conkerai",
+    "category": "productivity"
+  },
+  {
+    "id": "1d74efce-3ccd-4463-8640-2ed5a9ce7e61",
+    "slug": "webbotify",
+    "category": "chatbots"
+  },
+  {
+    "id": "01068597-8203-43d7-95a9-f2ba26426387",
+    "slug": "applaime",
+    "category": "code"
+  },
+  {
+    "id": "7d452ebc-9ebc-47ea-9cd3-8af9c76c659a",
+    "slug": "onereach-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "7df4a86b-1323-487b-99f6-39397fe77d22",
+    "slug": "virtual-house-flip",
+    "category": "image"
+  },
+  {
+    "id": "752e347c-bd90-46a6-9f06-ae5f5319e4f6",
+    "slug": "unifab-video-enhancer",
+    "category": "video"
+  },
+  {
+    "id": "03c5fa52-4317-4626-bd61-525883012410",
+    "slug": "pingprompt",
+    "category": "productivity"
+  },
+  {
+    "id": "03cd7673-d704-42ec-b488-366da71044fd",
+    "slug": "humata-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "04ca1a02-3789-494b-91ff-f6778aa7453e",
+    "slug": "brightedge",
+    "category": "marketing"
+  },
+  {
+    "id": "097ba351-885b-46d5-9343-aecdeb7e82fa",
+    "slug": "topview-ai",
+    "category": "video"
+  },
+  {
+    "id": "0c05c0c7-7b44-42a6-b4ba-2b57fa0a6a37",
+    "slug": "chorus",
+    "category": "analytics"
+  },
+  {
+    "id": "10120a32-6755-4639-905b-53db6afd9f68",
+    "slug": "taxgpt",
+    "category": "business"
+  },
+  {
+    "id": "744a6eea-e167-4d0c-b620-2519e8437238",
+    "slug": "aithor",
+    "category": "writing"
+  },
+  {
+    "id": "0cd8d162-af15-4535-a377-5e832a78d4d5",
+    "slug": "onlook",
+    "category": "analytics"
+  },
+  {
+    "id": "076f61c1-496a-4d3d-ac1a-0928e9067ccb",
+    "slug": "gojiberry-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "0995e56a-ea98-439c-8e87-5e917eb3498a",
+    "slug": "excel-formula-bot",
+    "category": "chatbots"
+  },
+  {
+    "id": "63b43041-8b81-4959-91d3-d1c07aaf6df7",
+    "slug": "smart-clerk",
+    "category": "productivity"
+  },
+  {
+    "id": "09d0cba3-af98-4bbf-a048-862390bf64b8",
+    "slug": "overallgpt",
+    "category": "image"
+  },
+  {
+    "id": "105c1cff-4f8d-4982-8741-ac72704ae443",
+    "slug": "photomath",
+    "category": "other"
+  },
+  {
+    "id": "149e5b97-daf0-4b83-b479-339d2180361e",
+    "slug": "shorts-generator",
+    "category": "video"
+  },
+  {
+    "id": "1122d36f-69a5-41e6-8f2e-7c9a5e2e3c9c",
+    "slug": "together-ai",
+    "category": "code"
+  },
+  {
+    "id": "58d0b722-c9a6-49c7-bdf5-1adfd29bfd07",
+    "slug": "adobe-firefly",
+    "category": "image"
+  },
+  {
+    "id": "7c79a539-f0b0-4118-9b47-3610a68904ee",
+    "slug": "klap",
+    "category": "video"
+  },
+  {
+    "id": "13aa73cb-ebce-4fa2-b538-d91d34203082",
+    "slug": "jammable",
+    "category": "audio"
+  },
+  {
+    "id": "14ef205a-507d-4efd-bc8f-791c863e0010",
+    "slug": "offrs",
+    "category": "marketing"
+  },
+  {
+    "id": "5e5ba43d-1920-4019-9bb0-1493b80a4716",
+    "slug": "tekmatix",
+    "category": "chatbots"
+  },
+  {
+    "id": "7f0d770d-ea03-4199-9876-b152689e18e2",
+    "slug": "grammarly",
+    "category": "writing"
+  },
+  {
+    "id": "62f290a9-3b74-437c-9ba6-57fa9f103e73",
+    "slug": "appypie",
+    "category": "code"
+  },
+  {
+    "id": "8ebba1ed-36ec-4f58-8101-b4461d136f6c",
+    "slug": "google-ai-studio",
+    "category": "image"
+  },
+  {
+    "id": "5cf31874-98a0-4b02-9620-f0911332835b",
+    "slug": "terrakotta",
+    "category": "image"
+  },
+  {
+    "id": "65955a5e-9bf3-4049-b4ed-c5bbd2eb9649",
+    "slug": "figr",
+    "category": "design"
+  },
+  {
+    "id": "ab4f96b5-15f9-4398-acb2-a5c577bdd2cd",
+    "slug": "vexub",
+    "category": "video"
+  },
+  {
+    "id": "5f0e44a5-ec00-4a9b-b7e9-a0136fed143c",
+    "slug": "danelfin",
+    "category": "analytics"
+  },
+  {
+    "id": "6205131e-f7db-46cd-89d4-eab92ef8da88",
+    "slug": "usemotion",
+    "category": "productivity"
+  },
+  {
+    "id": "67574339-8364-4ab8-b5ed-70e15cc00453",
+    "slug": "momentic",
+    "category": "code"
+  },
+  {
+    "id": "ac5f958f-18ed-466f-9b5f-1e7c0e140602",
+    "slug": "brief-my-meeting",
+    "category": "productivity"
+  },
+  {
+    "id": "63769775-6925-4f52-b285-01f8b2a352bd",
+    "slug": "semrush-one",
+    "category": "marketing"
+  },
+  {
+    "id": "64f1ee04-9d51-4ea5-a551-34027d7ad0ba",
+    "slug": "microsoft-copilot",
+    "category": "analytics"
+  },
+  {
+    "id": "acf1db97-62e2-4de0-b992-d35c5591dcab",
+    "slug": "moonhub",
+    "category": "business"
+  },
+  {
+    "id": "6823c3a1-a269-4eee-b4cf-f0e16d29f86f",
+    "slug": "musicfy",
+    "category": "audio"
+  },
+  {
+    "id": "ade0e01a-1845-4ee3-b3a9-cf1271649c4e",
+    "slug": "lumiere-3d",
+    "category": "video"
+  },
+  {
+    "id": "b4043ec5-f071-4270-9d66-2a0cd3bb6bee",
+    "slug": "snapheadshots",
+    "category": "image"
+  },
+  {
+    "id": "b3e3b512-8e4f-46d7-b309-5614023dd119",
+    "slug": "mindverse",
+    "category": "chatbots"
+  },
+  {
+    "id": "b5e61e7d-771f-4768-8fc2-86a9fc517642",
+    "slug": "aiease",
+    "category": "image"
+  },
+  {
+    "id": "b62ea546-f240-45cb-9ca1-84f1f1df0853",
+    "slug": "transcriptik",
+    "category": "audio"
+  },
+  {
+    "id": "bc4bc897-c077-44b4-8e61-e21d3e208941",
+    "slug": "eleos-health",
+    "category": "chatbots"
+  },
+  {
+    "id": "bcc73df0-dd60-4677-948b-8fc561a7c263",
+    "slug": "momen",
+    "category": "code"
+  },
+  {
+    "id": "6a6d492b-0946-4791-80aa-af3ace9e9144",
+    "slug": "audioread",
+    "category": "audio"
+  },
+  {
+    "id": "bd28a653-add0-47c5-b511-41f758866dae",
+    "slug": "chatling",
+    "category": "chatbots"
+  },
+  {
+    "id": "ef63ce5c-6cd0-4aad-b777-a29a6be7f350",
+    "slug": "zapier",
+    "category": "productivity"
+  },
+  {
+    "id": "3d0d5718-4dfb-4826-89d9-5ab2f3250246",
+    "slug": "goals",
+    "category": "productivity"
+  },
+  {
+    "id": "2a333726-a309-4664-8dfe-a9b2eea40bb5",
+    "slug": "taggy",
+    "category": "image"
+  },
+  {
+    "id": "ebcc1a0e-2fa4-45ca-933d-37c6490910d1",
+    "slug": "spoke",
+    "category": "productivity"
+  },
+  {
+    "id": "eb58381b-18ae-47bc-bb04-1968a12184fc",
+    "slug": "ai-quiz-generator",
+    "category": "writing"
+  },
+  {
+    "id": "953f1b3f-2a6e-4da4-96e3-28d458c175b1",
+    "slug": "openclaw",
+    "category": "code"
+  },
+  {
+    "id": "503af0ef-799e-4595-8b07-86495d187e32",
+    "slug": "clay",
+    "category": "business"
+  },
+  {
+    "id": "f71016f5-31d7-4327-beaa-904b37647156",
+    "slug": "salestarget-ai",
+    "category": "business"
+  },
+  {
+    "id": "53a6fbb0-8bed-417b-b21a-532e5ae868ab",
+    "slug": "social-catfish-reverse-image-search",
+    "category": "research"
+  },
+  {
+    "id": "c0c3b257-bd0d-44cf-a9bc-d6216b8a5edf",
+    "slug": "amazon-translate",
+    "category": "other"
+  },
+  {
+    "id": "e428c5e4-17a3-4311-b664-ec6812609833",
+    "slug": "loora",
+    "category": "chatbots"
+  },
+  {
+    "id": "fdb009f8-2f84-4dc3-adca-40aa94cceade",
+    "slug": "patlytics",
+    "category": "analytics"
+  },
+  {
+    "id": "8b81860b-316a-4b61-a647-6f93d38ecb15",
+    "slug": "walletfinder-ai",
+    "category": "analytics"
+  },
+  {
+    "id": "dfefe03c-91fd-4642-9f48-98989fee5eb7",
+    "slug": "zencall-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "ed70396c-e140-4c0f-a0f1-0173dab90cb2",
+    "slug": "template-net",
+    "category": "writing"
+  },
+  {
+    "id": "e78f622b-0480-45a0-9b4b-5d8bcf78cc86",
+    "slug": "rodin",
+    "category": "video"
+  },
+  {
+    "id": "f0928f42-c3b5-4766-a50b-ade3cc60a445",
+    "slug": "rok-solution",
+    "category": "productivity"
+  },
+  {
+    "id": "33270011-ab48-4422-ac75-ed0346371d69",
+    "slug": "ninja-ai",
+    "category": "chatbots"
+  },
+  {
+    "id": "cce5b2dc-a9fd-48fe-967c-2b0ada453d4e",
+    "slug": "friends-and-fables",
+    "category": "code"
+  },
+  {
+    "id": "b0a530a6-cc15-4381-95a4-48ecaf3d69b7",
+    "slug": "genspark-ai",
+    "category": "research"
+  },
+  {
+    "id": "ffe87498-b2dd-4396-89e4-3a8c3f3f7a26",
+    "slug": "vectorshift",
+    "category": "code"
+  },
+  {
+    "id": "3ba2cbe1-8a35-47bb-9667-bc37b0632295",
+    "slug": "videoideas-ai",
+    "category": "video"
+  },
+  {
+    "id": "ff594da8-1768-4602-9595-af5296dcdaac",
+    "slug": "fathom",
+    "category": "video"
+  },
+  {
+    "id": "d50a4ce5-1440-422d-b8a4-522427ebb8b5",
+    "slug": "gobblecube",
+    "category": "analytics"
+  },
+  {
+    "id": "ee167d75-7bfb-43c4-b739-c4d30a7de417",
+    "slug": "gift-ideas-ai",
+    "category": "code"
+  },
+  {
+    "id": "1de88f93-1fe8-4d8e-bd9c-bb983eb71ba5",
+    "slug": "pika",
+    "category": "video"
+  },
+  {
+    "id": "3c8e7d08-cff5-4534-b8cb-923becf8af91",
+    "slug": "plane",
+    "category": "productivity"
+  },
+  {
+    "id": "bdfa91b3-0376-4732-b5b7-0fdec126c8bb",
+    "slug": "i10x",
+    "category": "image"
+  },
+  {
+    "id": "e1a238bb-6009-4f3f-890c-696fd9ab4527",
+    "slug": "looq-ai",
+    "category": "image"
+  },
+  {
+    "id": "64c7c6a2-6300-441d-aee9-21c6de2334c9",
+    "slug": "wuri",
+    "category": "video"
+  },
+  {
+    "id": "ceb19666-474d-4489-9f5c-82965ef17d10",
+    "slug": "coris",
+    "category": "analytics"
+  },
+  {
+    "id": "96f206d8-8d2c-468b-8fd6-ca7806db569e",
+    "slug": "arini",
+    "category": "chatbots"
+  },
+  {
+    "id": "f10658e4-062c-422a-bc06-8b50ac7ec805",
+    "slug": "ai-invitation-generator",
+    "category": "writing"
+  },
+  {
+    "id": "e2f4993c-8b8c-4583-8957-9b72f2ab799d",
+    "slug": "nimbalyst",
+    "category": "image"
+  },
+  {
+    "id": "d126da7c-8748-45e0-97a0-6496f75bc356",
+    "slug": "cassidy",
+    "category": "chatbots"
+  }
+]
