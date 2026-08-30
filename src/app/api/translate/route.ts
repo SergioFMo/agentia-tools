@@ -2,64 +2,71 @@ import { NextRequest, NextResponse } from 'next/server';
 import * as fs from 'fs';
 import * as path from 'path';
 
-// Reuse the key-loading logic from recommend/route.ts
-function getOpenRouterKey(): string | null {
+function getOpenRouterKey() {
+  const p = path.join(process.env.HOME || '', '.hermes', '.env');
   try {
-    const homeDir = process.env.HOME || path.join(process.env.HOMEDRIVE || 'C:', '\\Users\\', process.env.USERNAME || '');
-    const envPath = path.join(homeDir, '.hermes', '.env');
-    const envContent = fs.readFileSync(envPath, 'utf8');
-    for (const line of envContent.split('\n')) {
-      const trimmed = line.trim();
-      if (!trimmed || trimmed.startsWith('#')) continue;
-      const eqIdx = trimmed.indexOf('=');
-      if (eqIdx < 0) continue;
-      const key = trimmed.substring(0, eqIdx).trim();
-      const val = trimmed.substring(eqIdx + 1).trim().replace(/^['"]|['"]$/g, '');
-      if (key === 'OPENROUTER_API_KEY') return val;
+    const content = fs.readFileSync(p, 'utf8');
+    for (const line of content.split('\n')) {
+      if (line.startsWith('OPENROUTER_API_KEY=')) {
+        return line.split('=')[1].replace(/"/g, '').trim();
+      }
     }
-  } catch (e) {}
-  return process.env.OPENROUTER_API_KEY || null;
+  } catch {}
+  return process.env.OPENROUTER_API_KEY || '';
 }
 
-export async function POST(request: NextRequest) {
+export async function POST(req: NextRequest) {
+  const body = await req.json();
+
+  // Support single text or array of texts
+  const texts = Array.isArray(body.texts) ? body.texts
+    : body.text ? [body.text]
+    : [];
+
+  if (texts.length === 0) {
+    return NextResponse.json({ error: 'Provide text or texts[]' }, { status: 400 });
+  }
+
+  const key = getOpenRouterKey();
+  if (!key) return NextResponse.json({ error: 'No API key' }, { status: 500 });
+
+  const SYSTEM = 'You are a professional translator. Translate ONLY the provided text(s) to Spanish. Return each translation on its own line, nothing else. Be concise and natural.';
+
   try {
-    const { text } = await request.json();
-    if (!text?.trim()) {
-      return NextResponse.json({ error: 'text required' }, { status: 400 });
-    }
-
-    const key = getOpenRouterKey();
-    if (!key) {
-      return NextResponse.json({ error: 'OpenRouter key not found' }, { status: 500 });
-    }
-
-    const prompt = `Translate to Spanish. Keep it concise (max 120 chars). Return ONLY the translation, no quotes or explanation.\n\n"${text}"`;
-    const res = await fetch('https://openrouter.ai/api/v1/chat/completions', {
+    const response = await fetch('https://openrouter.ai/api/v1/chat/completions', {
       method: 'POST',
       headers: {
-        'Content-Type': 'application/json',
         'Authorization': `Bearer ${key}`,
-        'HTTP-Referer': 'https://agentia.tools',
-        'X-Title': 'Agentia Tools Translation'
+        'Content-Type': 'application/json',
+        'HTTP-Referer': 'http://localhost:3100',
+        'X-Title': 'agentia-tools-translate',
       },
       body: JSON.stringify({
         model: 'openai/gpt-4o-mini',
-        messages: [{ role: 'user', content: prompt }],
-        max_tokens: 80,
-        temperature: 0.3
-      })
+        messages: [
+          { role: 'system', content: SYSTEM },
+          { role: 'user', content: texts.join('\n') }
+        ],
+        max_tokens: 512,
+        temperature: 0.3,
+      }),
     });
 
-    if (!res.ok) {
-      return NextResponse.json({ error: `OpenRouter ${res.status}` }, { status: 502 });
+    if (!response.ok) {
+      const err = await response.text();
+      return NextResponse.json({ error: `OpenRouter ${response.status}: ${err}` }, { status: 502 });
     }
 
-    const data = await res.json();
-    let translation = data.choices?.[0]?.message?.content?.trim() || '';
-    translation = translation.replace(/^["']|["']$/g, '').trim();
-    if (translation.length > 120) translation = translation.substring(0, 119);
+    const json = await response.json();
+    const content = json.choices?.[0]?.message?.content || '';
+    const lines = content.trim().split('\n').map((l: string) => l.trim()).filter(Boolean);
 
-    return NextResponse.json({ translation });
+    // Return single or array depending on request
+    if (Array.isArray(body.texts)) {
+      return NextResponse.json({ translations: lines });
+    } else {
+      return NextResponse.json({ translation: lines[0] || null });
+    }
   } catch (e: any) {
     return NextResponse.json({ error: e.message }, { status: 500 });
   }
