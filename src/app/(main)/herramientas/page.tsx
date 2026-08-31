@@ -1,7 +1,6 @@
 import { createClient } from '@supabase/supabase-js';
 import Link from 'next/link';
 import FilterBar from './filter-bar';
-import SearchForm from './search-form';
 
 export const dynamic = 'force-dynamic';
 
@@ -85,7 +84,6 @@ export default async function HerramientasPage({
       <div className="container mx-auto px-4 py-8">
         <h1 className="text-2xl font-bold mb-4">Herramientas ({filtered.length})</h1>
 
-        <SearchForm q={q} />
         <FilterBar q={q} pricing={pricing} category={category} sort={sort} />
 
         {filtered.length === 0 ? (
