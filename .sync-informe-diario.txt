@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-08-30 10:03
+ AGENTIA TOOLS — INFORME DIARIO: 2026-08-31 10:03
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-08-30 — 10 tools
-   • BrandCrowd (brandcrowd)
-   • BrandJet (brandjet)
-   • BrandScreen (brandscreen)
-   • Browser Cloud by TestMu AI (browser-cloud)
-   • Bytemine (bytemine)
-   • Capafy (capafy)
-   • Carly AI (carly-ai)
-   • Code Genius (code-genius)
-   • Create Stunning Videos in Minutes | Colossyan (colossyan)
-   • Coool AI (coool-ai)
+📅 2026-08-31 — 10 tools
+   • Coralflavor (coralflavor)
+   • CoreLogic (corelogic)
+   • Couplelens (couplelens)
+   • CrafterQ AI (crafterq-ai)
+   • Craiyon (craiyon)
+   • DashVox (dashvox)
+   • DaVinci AI (davinci-ai)
+   • DaVinci Resolve (davinci-resolve)
+   • Dedoctive (dedoctive)
+   • Demodesk (demodesk)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1368
+Total en BD: 1378
 
 ── Pendientes de traducción ES ──
-21 tools pendientes de traducción ES
+30 tools pendientes de traducción ES

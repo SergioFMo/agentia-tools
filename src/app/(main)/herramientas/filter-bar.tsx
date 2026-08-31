@@ -1,95 +1,81 @@
-'use client';
-
-import { useRouter } from 'next/navigation';
-
-const PRICING = [
-  { value: '', label: 'Todos' },
-  { value: 'free', label: 'Gratis' },
-  { value: 'freemium', label: 'Freemium' },
-  { value: 'paid', label: 'De pago' },
-  { value: 'contact', label: 'Consultar' },
-];
-
-const CATEGORIES = [
-  { value: '', label: 'Todas' },
-  { value: 'writing', label: '✍️ Escritura' },
-  { value: 'image', label: '🎨 Imagen' },
-  { value: 'video', label: '🎬 Vídeo' },
-  { value: 'audio', label: '🎙️ Audio' },
-  { value: 'code', label: '💻 Código' },
-  { value: 'chatbots', label: '🤖 Chatbots' },
-  { value: 'productivity', label: '⚡ Productividad' },
-  { value: 'marketing', label: '📈 Marketing' },
-  { value: 'research', label: '🔬 Investigación' },
-  { value: 'design', label: '🎨 Diseño' },
-  { value: 'analytics', label: '📊 Analítica' },
-  { value: 'other', label: '📦 Otros' },
-];
-
-interface FilterBarProps {
+export default function FilterBar({
+  q,
+  pricing,
+  category,
+  sort,
+}: {
   q: string;
   pricing: string;
   category: string;
   sort: string;
-}
-
-export default function FilterBar({ q, pricing, category, sort }: FilterBarProps) {
-  const router = useRouter();
-
-  function navigate(key: string, value: string) {
-    const params = new URLSearchParams();
-    if (q) params.set('q', q);
-    if (pricing && key !== 'pricing') params.set('pricing', pricing);
-    if (category && key !== 'category') params.set('category', category);
-    if (sort && key !== 'sort') params.set('sort', sort);
-    if (value) params.set(key, value);
-    router.push(`/herramientas?${params.toString()}`);
-  }
-
+}) {
   return (
-    <div className="flex flex-wrap gap-3 mb-6">
+    <form
+      method="get"
+      action="/herramientas"
+      className="flex flex-wrap gap-3 mb-6"
+      id="filter-form"
+    >
+      {/* Search */}
+      <input
+        type="search"
+        name="q"
+        defaultValue={q}
+        placeholder="Buscar herramientas..."
+        className="flex-1 min-w-[200px] px-3 py-2 border rounded-lg bg-background text-foreground text-sm"
+      />
+
+      {/* Pricing filter */}
       <select
-        value={pricing}
-        onChange={(e) => navigate('pricing', e.target.value)}
-        className="px-3 py-2 border rounded-lg bg-background text-foreground text-sm cursor-pointer"
+        name="pricing"
+        defaultValue={pricing}
+        className="px-3 py-2 border rounded-lg bg-background text-foreground text-sm"
       >
-        {PRICING.map((p) => (
-          <option key={p.value} value={p.value}>
-            {p.label}
-          </option>
-        ))}
+        <option value="">Precio</option>
+        <option value="free">Gratis</option>
+        <option value="freemium">Freemium</option>
+        <option value="paid">De pago</option>
+        <option value="contact">Consultar</option>
       </select>
 
+      {/* Category filter */}
       <select
-        value={category}
-        onChange={(e) => navigate('category', e.target.value)}
-        className="px-3 py-2 border rounded-lg bg-background text-foreground text-sm cursor-pointer"
+        name="category"
+        defaultValue={category}
+        className="px-3 py-2 border rounded-lg bg-background text-foreground text-sm"
       >
-        {CATEGORIES.map((c) => (
-          <option key={c.value} value={c.value}>
-            {c.label}
-          </option>
-        ))}
+        <option value="">Categoría</option>
+        <option value="writing">Escritura</option>
+        <option value="code">Código</option>
+        <option value="video">Vídeo</option>
+        <option value="audio">Audio</option>
+        <option value="design">Diseño</option>
+        <option value="marketing">Marketing</option>
+        <option value="productivity">Productividad</option>
+        <option value="analytics">Analítica</option>
+        <option value="research">Investigación</option>
+        <option value="other">Otros</option>
       </select>
 
+      {/* Sort */}
       <select
-        value={sort}
-        onChange={(e) => navigate('sort', e.target.value)}
-        className="px-3 py-2 border rounded-lg bg-background text-foreground text-sm cursor-pointer"
+        name="sort"
+        defaultValue={sort}
+        className="px-3 py-2 border rounded-lg bg-background text-foreground text-sm"
       >
+        <option value="">Orden</option>
         <option value="featured">Destacadas</option>
-        <option value="rating">Mejor valoradas</option>
         <option value="name">Nombre A-Z</option>
+        <option value="rating">Mejor valoradas</option>
       </select>
 
-      {(q || pricing || category || sort !== 'featured') && (
-        <a
-          href="/herramientas"
-          className="px-3 py-2 text-sm text-red-500 hover:underline flex items-center"
-        >
-          ✕ Limpiar
-        </a>
-      )}
-    </div>
+      {/* Submit */}
+      <button
+        type="submit"
+        className="px-4 py-2 border rounded-lg bg-muted text-foreground text-sm hover:bg-accent"
+      >
+        Filtrar
+      </button>
+    </form>
   );
 }
