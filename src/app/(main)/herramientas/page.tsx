@@ -1,9 +1,11 @@
 import { createClient } from '@supabase/supabase-js';
-import { ToolsClient } from './tools-client';
+import Link from 'next/link';
+import FilterBar from './filter-bar';
+import SearchForm from './search-form';
 
 export const dynamic = 'force-dynamic';
 
-const TOOL_COLUMNS = 'id,slug,name,tagline,tagline_es,logo_url,pricing_type,avg_rating,review_count,is_featured';
+const TOOL_COLUMNS = 'id,slug,name,tagline,tagline_es,logo_url,pricing_type,avg_rating,review_count,is_featured,category';
 
 async function getTools() {
   const supabase = createClient(
@@ -33,13 +35,98 @@ async function getTools() {
   return tools;
 }
 
-export default async function HerramientasPage() {
+function sortTools(tools: any[], sortBy: string) {
+  if (sortBy === 'rating') {
+    return [...tools].sort((a, b) => (b.avg_rating ?? 0) - (a.avg_rating ?? 0));
+  }
+  if (sortBy === 'name') {
+    return [...tools].sort((a, b) => a.name.localeCompare(b.name));
+  }
+  return [...tools].sort((a, b) => {
+    if (a.is_featured && !b.is_featured) return -1;
+    if (!a.is_featured && b.is_featured) return 1;
+    return (b.avg_rating ?? 0) - (a.avg_rating ?? 0);
+  });
+}
+
+export default async function HerramientasPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ q?: string; pricing?: string; category?: string; sort?: string }>;
+}) {
   const tools = await getTools();
+  const params = await searchParams;
+  const { q = '', pricing = '', category = '', sort = 'featured' } = params;
+
+  // Filter server-side
+  let filtered = tools;
+
+  if (q.trim()) {
+    const lower = q.toLowerCase();
+    filtered = filtered.filter(
+      (t) =>
+        t.name.toLowerCase().includes(lower) ||
+        (t.tagline_es || t.tagline).toLowerCase().includes(lower)
+    );
+  }
+
+  if (pricing) {
+    filtered = filtered.filter((t) => t.pricing_type === pricing);
+  }
+
+  if (category) {
+    filtered = filtered.filter((t) => t.category === category);
+  }
+
+  filtered = sortTools(filtered, sort);
 
   return (
     <div className="min-h-screen bg-background">
       <div className="container mx-auto px-4 py-8">
-        <ToolsClient initialTools={tools} />
+        <h1 className="text-2xl font-bold mb-4">Herramientas ({filtered.length})</h1>
+
+        <SearchForm q={q} />
+        <FilterBar q={q} pricing={pricing} category={category} sort={sort} />
+
+        {filtered.length === 0 ? (
+          <p className="text-muted-foreground">No se encontraron herramientas.</p>
+        ) : (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            {filtered.map((tool) => (
+              <Link
+                key={tool.id}
+                href={`/herramienta/${tool.slug}`}
+                className="border rounded-lg p-4 hover:shadow-md hover:border-accent/50 transition flex items-center gap-3"
+              >
+                {tool.logo_url ? (
+                  <img
+                    src={tool.logo_url}
+                    alt={tool.name}
+                    className="w-10 h-10 object-contain flex-shrink-0"
+                  />
+                ) : (
+                  <div className="w-10 h-10 bg-muted rounded flex items-center justify-center text-xs">
+                    {tool.name.substring(0, 2).toUpperCase()}
+                  </div>
+                )}
+                <div className="flex-1 min-w-0">
+                  <div className="flex items-center gap-2">
+                    <span className="font-semibold text-sm truncate">{tool.name}</span>
+                    {tool.is_featured && (
+                      <span className="text-xs bg-yellow-100 text-yellow-800 px-1.5 py-0.5 rounded">
+                        ★
+                      </span>
+                    )}
+                  </div>
+                  <p className="text-xs text-muted-foreground truncate">
+                    {tool.tagline_es || tool.tagline}
+                  </p>
+                  <p className="text-xs text-muted-foreground capitalize">{tool.pricing_type}</p>
+                </div>
+              </Link>
+            ))}
+          </div>
+        )}
       </div>
     </div>
   );
