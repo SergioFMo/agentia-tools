@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useMemo } from 'react';
+import { useState } from 'react';
 
 interface Tool {
   id: string;
@@ -13,6 +13,7 @@ interface Tool {
   avg_rating?: number;
   review_count?: number;
   is_featured?: boolean;
+  category?: string;
 }
 
 interface Props {
@@ -27,41 +28,65 @@ const PRICING = [
   { value: 'contact', label: 'Consultar' },
 ];
 
-export function ToolsClient({ initialTools }: Props) {
+const CATEGORIES = [
+  { value: '', label: 'Todas' },
+  { value: 'writing', label: '✍️ Escritura' },
+  { value: 'image', label: '🎨 Imagen' },
+  { value: 'video', label: '🎬 Vídeo' },
+  { value: 'audio', label: '🎙️ Audio' },
+  { value: 'code', label: '💻 Código' },
+  { value: 'chatbots', label: '🤖 Chatbots' },
+  { value: 'productivity', label: '⚡ Productividad' },
+  { value: 'marketing', label: '📈 Marketing' },
+  { value: 'research', label: '🔬 Investigación' },
+  { value: 'design', label: '🎨 Diseño' },
+  { value: 'analytics', label: '📊 Analítica' },
+  { value: 'other', label: '📦 Otros' },
+];
+
+function sortTools(tools: Tool[], sortBy: string): Tool[] {
+  const arr = [...tools];
+  if (sortBy === 'rating') {
+    return arr.sort((a, b) => (b.avg_rating ?? 0) - (a.avg_rating ?? 0));
+  }
+  if (sortBy === 'name') {
+    return arr.sort((a, b) => a.name.localeCompare(b.name));
+  }
+  // featured: featured first, then by rating
+  return arr.sort((a, b) => {
+    if (a.is_featured && !b.is_featured) return -1;
+    if (!a.is_featured && b.is_featured) return 1;
+    return (b.avg_rating ?? 0) - (a.avg_rating ?? 0);
+  });
+}
+
+export default function HerramientasClient({ initialTools }: Props) {
   const [query, setQuery] = useState('');
   const [pricing, setPricing] = useState('');
-  const [sortBy, setSortBy] = useState<'rating' | 'name' | 'featured'>('featured');
+  const [category, setCategory] = useState('');
+  const [sortBy, setSortBy] = useState('featured');
 
-  const filtered = useMemo(() => {
-    let result = initialTools;
+  // Simple filter - no useMemo
+  let filtered = initialTools;
 
-    if (query.trim()) {
-      const q = query.toLowerCase();
-      result = result.filter(
-        (t) =>
-          t.name.toLowerCase().includes(q) ||
-          (t.tagline_es || t.tagline).toLowerCase().includes(q)
-      );
-    }
+  if (query.trim()) {
+    const q = query.toLowerCase();
+    filtered = filtered.filter(
+      (t) =>
+        t.name.toLowerCase().includes(q) ||
+        (t.tagline_es || t.tagline).toLowerCase().includes(q)
+    );
+  }
 
-    if (pricing) {
-      result = result.filter((t) => t.pricing_type === pricing);
-    }
+  if (pricing) {
+    filtered = filtered.filter((t) => t.pricing_type === pricing);
+  }
 
-    if (sortBy === 'rating') {
-      result = [...result].sort((a, b) => (b.avg_rating ?? 0) - (a.avg_rating ?? 0));
-    } else if (sortBy === 'name') {
-      result = [...result].sort((a, b) => a.name.localeCompare(b.name));
-    } else {
-      result = [...result].sort((a, b) => {
-        if (a.is_featured && !b.is_featured) return -1;
-        if (!a.is_featured && b.is_featured) return 1;
-        return (b.avg_rating ?? 0) - (a.avg_rating ?? 0);
-      });
-    }
+  if (category) {
+    filtered = filtered.filter((t) => t.category === category);
+  }
 
-    return result;
-  }, [query, pricing, sortBy, initialTools]);
+  filtered = sortTools(filtered, sortBy);
 
   return (
     <div>
@@ -79,6 +104,18 @@ export function ToolsClient({ initialTools }: Props) {
 
       <div className="flex flex-wrap gap-3 mb-6">
         <select
+          value={category}
+          onChange={(e) => setCategory(e.target.value)}
+          className="px-3 py-2 border rounded-lg bg-background text-foreground text-sm"
+        >
+          {CATEGORIES.map((c) => (
+            <option key={c.value} value={c.value}>
+              {c.label}
+            </option>
+          ))}
+        </select>
+
+        <select
           value={pricing}
           onChange={(e) => setPricing(e.target.value)}
           className="px-3 py-2 border rounded-lg bg-background text-foreground text-sm"
@@ -92,7 +129,7 @@ export function ToolsClient({ initialTools }: Props) {
 
         <select
           value={sortBy}
-          onChange={(e) => setSortBy(e.target.value as 'rating' | 'name' | 'featured')}
+          onChange={(e) => setSortBy(e.target.value)}
           className="px-3 py-2 border rounded-lg bg-background text-foreground text-sm"
         >
           <option value="featured">Destacadas</option>
