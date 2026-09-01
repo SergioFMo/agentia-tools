@@ -5,7 +5,7 @@ import { Sparkles } from 'lucide-react';
 import { useLanguage } from '@/lib/i18n';
 
 export function Footer() {
-  const { t, locale } = useLanguage();
+  const { t } = useLanguage();
   const currentYear = new Date().getFullYear();
 
   return (
@@ -52,13 +52,12 @@ export function Footer() {
             <ul className="space-y-2 text-sm text-gray-400">
               <li><a href="mailto:hola@agentia.tools" className="hover:text-accent transition-colors">hola@agentia.tools</a></li>
               <li><Link href="/sobre-nosotros" className="hover:text-accent transition-colors">{t.footer.aboutUs}</Link></li>
-              <li><Link href="/blog" className="hover:text-accent transition-colors">{t.footer.blog}</Link></li>
             </ul>
           </div>
         </div>
 
         <div className="mt-12 pt-8 border-t border-gray-700 text-center text-sm text-gray-400">
-          <p>© {currentYear} Agentia Tools. {locale === 'es' ? 'Todos los derechos reservados.' : 'All rights reserved.'}</p>
+          <p>© {currentYear} Agentia Tools. {t.footer.copyright}</p>
         </div>
       </div>
     </footer>
