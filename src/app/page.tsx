@@ -155,7 +155,7 @@ export default function HomePage() {
               </div>
               <h3 className="font-semibold text-lg mb-2">{t.home.aiAnalyzes}</h3>
               <p className="text-gray-400">
-                {t.home.describeNeedDesc}
+                {t.home.aiAnalyzesDesc}
               </p>
             </div>
             <div className="text-center">

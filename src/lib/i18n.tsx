@@ -120,7 +120,7 @@ const translations = {
       terms: 'Términos',
       cookies: 'Cookies',
       aboutUs: 'Sobre nosotros',
-      blog: 'Blog',
+      copyright: 'Todos los derechos reservados.',
     },
     common: {
       free: 'Gratis',
@@ -241,7 +241,7 @@ const translations = {
       terms: 'Terms',
       cookies: 'Cookies',
       aboutUs: 'About us',
-      blog: 'Blog',
+      copyright: 'All rights reserved.',
     },
     common: {
       free: 'Free',
