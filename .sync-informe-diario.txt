@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-08-31 10:03
+ AGENTIA TOOLS — INFORME DIARIO: 2026-09-01 10:04
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-08-31 — 10 tools
-   • Coralflavor (coralflavor)
-   • CoreLogic (corelogic)
-   • Couplelens (couplelens)
-   • CrafterQ AI (crafterq-ai)
-   • Craiyon (craiyon)
-   • DashVox (dashvox)
-   • DaVinci AI (davinci-ai)
-   • DaVinci Resolve (davinci-resolve)
-   • Dedoctive (dedoctive)
-   • Demodesk (demodesk)
+📅 2026-09-01 — 10 tools
+   • DevRev (devrev)
+   • dsgnr AI (dsgnr-ai)
+   • ELECTE (electe)
+   • Estimatic AI by Contractor+ | AI Estimating Software For Trade Contractors (estimatic-ai)
+   • Facefame (facefame)
+   • Final Touch (final-touch)
+   • Flint (flint)
+   • Flowstep (flowstep)
+   • FortripAI (fortripai)
+   • GovDash (govdash)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1378
+Total en BD: 1388
 
 ── Pendientes de traducción ES ──
-30 tools pendientes de traducción ES
+37 tools pendientes de traducción ES
