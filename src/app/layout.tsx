@@ -29,19 +29,21 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Agentia Tools" }],
   openGraph: {
-    type: "website",
-    locale: "es_ES",
-    url: "https://agentia.tools",
-    siteName: "Agentia Tools",
-    title: "Agentia Tools - Directorio Inteligente de Herramientas de IA",
+    type: 'website',
+    locale: 'es_ES',
+    url: 'https://agentia.tools',
+    siteName: 'Agentia Tools',
+    title: 'Agentia Tools - Directorio Inteligente de Herramientas de IA',
     description:
-      "Descubre las mejores herramientas de inteligencia artificial para tu negocio.",
+      'Descubre las mejores herramientas de inteligencia artificial para tu negocio.',
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Agentia Tools' }],
   },
   twitter: {
-    card: "summary_large_image",
-    title: "Agentia Tools - Directorio Inteligente de Herramientas de IA",
+    card: 'summary_large_image',
+    title: 'Agentia Tools - Directorio Inteligente de Herramientas de IA',
     description:
-      "Descubre las mejores herramientas de inteligencia artificial para tu negocio.",
+      'Descubre las mejores herramientas de inteligencia artificial para tu negocio.',
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Agentia Tools - Directorio de Herramientas de IA' }],
   },
   robots: {
     index: true,

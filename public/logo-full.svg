@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 40" fill="none">
+  <!-- Logo mark: sparkle star -->
+  <g transform="translate(0, 2)">
+    <circle cx="20" cy="18" r="16" fill="#7C3AED" opacity="0.12"/>
+    <circle cx="20" cy="18" r="11" fill="none" stroke="#7C3AED" stroke-width="0.8" opacity="0.3"/>
+    <path d="M20 6 L22.5 15.5 L32 15.5 L24 21 L27 30.5 L20 25 L13 30.5 L16 21 L8 15.5 L17.5 15.5 Z"
+          fill="#7C3AED"/>
+    <circle cx="20" cy="18" r="3" fill="#A855F7" opacity="0.6"/>
+  </g>
+  <!-- Text: Agentia -->
+  <text x="46" y="27" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#7C3AED">Agentia</text>
+  <!-- Text: Tools (lighter) -->
+  <text x="108" y="27" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#A855F7">Tools</text>
+</svg>
