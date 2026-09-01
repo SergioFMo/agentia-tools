@@ -36,22 +36,22 @@ export const metadata: Metadata = {
     title: 'Agentia Tools - Directorio Inteligente de Herramientas de IA',
     description:
       'Descubre las mejores herramientas de inteligencia artificial para tu negocio.',
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Agentia Tools' }],
+    images: [{ url: '/og-image-real.png', width: 1200, height: 630, alt: 'Agentia Tools' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Agentia Tools - Directorio Inteligente de Herramientas de IA',
     description:
       'Descubre las mejores herramientas de inteligencia artificial para tu negocio.',
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Agentia Tools - Directorio de Herramientas de IA' }],
+    images: [{ url: '/og-image-real.png', width: 1200, height: 630, alt: 'Agentia Tools - Directorio de Herramientas de IA' }],
   },
   robots: {
     index: true,
     follow: true,
   },
   icons: {
-    icon: '/favicon.svg',
-    shortcut: '/favicon.svg',
+    icon: '/favicon.png',
+    shortcut: '/favicon.png',
   },
 };
 

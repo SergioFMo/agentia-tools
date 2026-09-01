@@ -24,7 +24,7 @@ export function Header() {
         <div className="flex h-16 items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
-            <Image src="/logo.svg" alt="Agentia Tools" width={28} height={28} className="rounded-lg" />
+            <Image src="/logo-lg.png" alt="Agentia Tools" width={36} height={36} className="rounded-lg" />
             <span className="text-xl font-bold text-primary">Agentia Tools</span>
           </Link>
 
