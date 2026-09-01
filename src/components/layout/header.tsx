@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Sparkles, Menu, X } from 'lucide-react';
@@ -23,9 +24,7 @@ export function Header() {
         <div className="flex h-16 items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
-            <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary">
-              <Sparkles className="h-5 w-5 text-white" />
-            </div>
+            <Image src="/logo.svg" alt="Agentia Tools" width={28} height={28} className="rounded-lg" />
             <span className="text-xl font-bold text-primary">Agentia Tools</span>
           </Link>
 

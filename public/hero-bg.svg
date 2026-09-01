@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0a2e"/>
+      <stop offset="60%" style="stop-color:#16213e"/>
+      <stop offset="100%" style="stop-color:#0f0f23"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="25%" cy="50%" r="60%">
+      <stop offset="0%" style="stop-color:#7C3AED;stop-opacity:0.5"/>
+      <stop offset="100%" style="stop-color:#7C3AED;stop-opacity:0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="75%" cy="50%" r="55%">
+      <stop offset="0%" style="stop-color:#A855F7;stop-opacity:0.35"/>
+      <stop offset="100%" style="stop-color:#A855F7;stop-opacity:0"/>
+    </radialGradient>
+    <filter id="f"><feGaussianBlur stdDeviation="6"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="500" fill="url(#bg)"/>
+  <ellipse cx="300" cy="250" rx="500" ry="350" fill="url(#g1)"/>
+  <ellipse cx="900" cy="250" rx="450" ry="300" fill="url(#g2)"/>
+  <g fill="#A855F7" opacity="0.5">
+    <circle cx="100" cy="80" r="2"/><circle cx="250" cy="60" r="1.5"/>
+    <circle cx="450" cy="100" r="1"/><circle cx="700" cy="70" r="2"/>
+    <circle cx="900" cy="90" r="1.5"/><circle cx="1100" cy="60" r="1"/>
+    <circle cx="180" cy="420" r="1.5"/><circle cx="600" cy="450" r="1"/>
+    <circle cx="1000" cy="430" r="2"/><circle cx="350" cy="380" r="1"/>
+  </g>
+  <g filter="url(#f)" fill="#7C3AED" opacity="0.7">
+    <path d="M150 150 L155 165 L170 165 L158 175 L163 190 L150 180 L137 190 L142 175 L130 165 L145 165 Z"/>
+    <path d="M1000 130 L1003 140 L1013 140 L1005 147 L1008 157 L1000 150 L992 157 L995 147 L987 140 L997 140 Z" opacity="0.5"/>
+    <path d="M1080 380 L1082 388 L1090 388 L1084 394 L1086 402 L1080 396 L1074 402 L1076 394 L1070 388 L1078 388 Z" opacity="0.4"/>
+  </g>
+</svg>

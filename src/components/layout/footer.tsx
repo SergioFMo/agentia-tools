@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { Sparkles } from 'lucide-react';
 import { useLanguage } from '@/lib/i18n';
 
@@ -15,9 +16,7 @@ export function Footer() {
           {/* Brand */}
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-2">
-              <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-accent">
-                <Sparkles className="h-5 w-5 text-dark" />
-              </div>
+              <Image src="/logo.svg" alt="Agentia Tools" width={28} height={28} className="rounded-lg" />
               <span className="text-xl font-bold">Agentia Tools</span>
             </Link>
             <p className="text-sm text-gray-400">

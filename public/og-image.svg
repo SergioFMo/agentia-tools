@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0a2e"/>
+      <stop offset="50%" style="stop-color:#16213e"/>
+      <stop offset="100%" style="stop-color:#0f0f23"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="30%" cy="40%" r="50%">
+      <stop offset="0%" style="stop-color:#7C3AED;stop-opacity:0.4"/>
+      <stop offset="100%" style="stop-color:#7C3AED;stop-opacity:0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="70%" cy="60%" r="40%">
+      <stop offset="0%" style="stop-color:#A855F7;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#A855F7;stop-opacity:0"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- Glow orbs -->
+  <ellipse cx="360" cy="252" rx="400" ry="300" fill="url(#glow1)"/>
+  <ellipse cx="840" cy="378" rx="350" ry="280" fill="url(#glow2)"/>
+
+  <!-- Grid lines (subtle) -->
+  <g stroke="#7C3AED" stroke-width="0.5" opacity="0.08">
+    <line x1="0" y1="157" x2="1200" y2="157"/>
+    <line x1="0" y1="315" x2="1200" y2="315"/>
+    <line x1="0" y1="473" x2="1200" y2="473"/>
+    <line x1="300" y1="0" x2="300" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/>
+    <line x1="900" y1="0" x2="900" y2="630"/>
+  </g>
+
+  <!-- Floating particles / stars -->
+  <g fill="#A855F7" opacity="0.6">
+    <circle cx="150" cy="100" r="2" opacity="0.8"/>
+    <circle cx="320" cy="80" r="1.5" opacity="0.6"/>
+    <circle cx="500" cy="120" r="1" opacity="0.9"/>
+    <circle cx="680" cy="60" r="2" opacity="0.5"/>
+    <circle cx="850" cy="90" r="1.5" opacity="0.7"/>
+    <circle cx="1000" cy="70" r="1" opacity="0.8"/>
+    <circle cx="1100" cy="130" r="2" opacity="0.6"/>
+    <circle cx="200" cy="520" r="1.5" opacity="0.7"/>
+    <circle cx="450" cy="550" r="1" opacity="0.9"/>
+    <circle cx="750" cy="500" r="2" opacity="0.5"/>
+    <circle cx="950" cy="540" r="1.5" opacity="0.8"/>
+    <circle cx="1080" cy="480" r="1" opacity="0.6"/>
+    <circle cx="80" cy="300" r="1" opacity="0.7"/>
+    <circle cx="1120" cy="350" r="1.5" opacity="0.5"/>
+    <circle cx="250" cy="200" r="1" opacity="0.8"/>
+    <circle cx="900" cy="200" r="2" opacity="0.4"/>
+  </g>
+
+  <!-- Sparkle stars (decorative) -->
+  <g filter="url(#glow)" fill="#7C3AED">
+    <!-- Star 1 -->
+    <path d="M200 200 L205 215 L220 215 L208 225 L213 240 L200 230 L187 240 L192 225 L180 215 L195 215 Z" opacity="0.7"/>
+    <!-- Star 2 -->
+    <path d="M980 160 L983 170 L993 170 L985 177 L988 187 L980 180 L972 187 L975 177 L967 170 L977 170 Z" opacity="0.5"/>
+    <!-- Star 3 -->
+    <path d="M1050 450 L1053 460 L1063 460 L1055 467 L1058 477 L1050 470 L1042 477 L1045 467 L1037 460 L1047 460 Z" opacity="0.6"/>
+    <!-- Star 4 -->
+    <path d="M120 400 L122 408 L130 408 L124 414 L126 422 L120 416 L114 422 L116 414 L110 408 L118 408 Z" opacity="0.4"/>
+  </g>
+
+  <!-- Tool cards floating -->
+  <!-- Card 1 - ChatGPT -->
+  <g filter="url(#softGlow)">
+    <rect x="80" y="220" width="140" height="90" rx="12" fill="#1e1e2e" stroke="#7C3AED" stroke-width="1.5" opacity="0.95"/>
+    <rect x="95" y="235" width="36" height="36" rx="8" fill="#10A37F" opacity="0.9"/>
+    <text x="113.5" y="257" text-anchor="middle" font-size="18" font-weight="bold" fill="white" font-family="Arial">C</text>
+    <text x="95" y="286" font-size="11" fill="white" font-family="Arial" font-weight="600">ChatGPT</text>
+    <text x="95" y="300" font-size="9" fill="#a0a0c0" font-family="Arial">Asistente de IA</text>
+    <rect x="95" y="306" width="50" height="16" rx="4" fill="#7C3AED" opacity="0.3"/>
+    <text x="100" y="317" font-size="8" fill="#A855F7" font-family="Arial">Freemium</text>
+  </g>
+
+  <!-- Card 2 - Midjourney -->
+  <g filter="url(#softGlow)">
+    <rect x="520" y="120" width="140" height="90" rx="12" fill="#1e1e2e" stroke="#A855F7" stroke-width="1.5" opacity="0.95"/>
+    <rect x="535" y="135" width="36" height="36" rx="8" fill="#5865F2" opacity="0.9"/>
+    <text x="553" y="157" text-anchor="middle" font-size="18" font-weight="bold" fill="white" font-family="Arial">M</text>
+    <text x="535" y="186" font-size="11" fill="white" font-family="Arial" font-weight="600">Midjourney</text>
+    <text x="535" y="200" font-size="9" fill="#a0a0c0" font-family="Arial">Imágenes con IA</text>
+    <rect x="535" y="206" width="40" height="16" rx="4" fill="#A855F7" opacity="0.3"/>
+    <text x="540" y="217" font-size="8" fill="#A855F7" font-family="Arial">De pago</text>
+  </g>
+
+  <!-- Card 3 - Claude -->
+  <g filter="url(#softGlow)">
+    <rect x="960" y="240" width="140" height="90" rx="12" fill="#1e1e2e" stroke="#7C3AED" stroke-width="1.5" opacity="0.95"/>
+    <rect x="975" y="255" width="36" height="36" rx="8" fill="#CC785C" opacity="0.9"/>
+    <text x="993" y="277" text-anchor="middle" font-size="18" font-weight="bold" fill="white" font-family="Arial">C</text>
+    <text x="975" y="306" font-size="11" fill="white" font-family="Arial" font-weight="600">Claude</text>
+    <text x="975" y="320" font-size="9" fill="#a0a0c0" font-family="Arial">IA avanzada</text>
+    <rect x="975" y="326" width="50" height="16" rx="4" fill="#7C3AED" opacity="0.3"/>
+    <text x="980" y="337" font-size="8" fill="#A855F7" font-family="Arial">Freemium</text>
+  </g>
+
+  <!-- Card 4 - Leonardo -->
+  <g filter="url(#softGlow)">
+    <rect x="380" y="380" width="140" height="90" rx="12" fill="#1e1e2e" stroke="#A855F7" stroke-width="1.5" opacity="0.95"/>
+    <rect x="395" y="395" width="36" height="36" rx="8" fill="#00D4AA" opacity="0.9"/>
+    <text x="413" y="417" text-anchor="middle" font-size="18" font-weight="bold" fill="white" font-family="Arial">L</text>
+    <text x="395" y="446" font-size="11" fill="white" font-family="Arial" font-weight="600">Leonardo AI</text>
+    <text x="395" y="460" font-size="9" fill="#a0a0c0" font-family="Arial">Generación de vídeo</text>
+    <rect x="395" y="466" width="50" height="16" rx="4" fill="#A855F7" opacity="0.3"/>
+    <text x="400" y="477" font-size="8" fill="#A855F7" font-family="Arial">Freemium</text>
+  </g>
+
+  <!-- Card 5 - ElevenLabs -->
+  <g filter="url(#softGlow)">
+    <rect x="720" y="420" width="140" height="90" rx="12" fill="#1e1e2e" stroke="#7C3AED" stroke-width="1.5" opacity="0.95"/>
+    <rect x="735" y="435" width="36" height="36" rx="8" fill="#FF6B35" opacity="0.9"/>
+    <text x="753" y="457" text-anchor="middle" font-size="18" font-weight="bold" fill="white" font-family="Arial">E</text>
+    <text x="735" y="486" font-size="11" fill="white" font-family="Arial" font-weight="600">ElevenLabs</text>
+    <text x="735" y="500" font-size="9" fill="#a0a0c0" font-family="Arial">Voz y audio IA</text>
+    <rect x="735" y="506" width="50" height="16" rx="4" fill="#7C3AED" opacity="0.3"/>
+    <text x="740" y="517" font-size="8" fill="#A855F7" font-family="Arial">Freemium</text>
+  </g>
+
+  <!-- Central logo mark -->
+  <g transform="translate(540,265)">
+    <circle cx="60" cy="60" r="55" fill="#1e0a3c" stroke="#7C3AED" stroke-width="2" opacity="0.9"/>
+    <circle cx="60" cy="60" r="45" fill="none" stroke="#A855F7" stroke-width="1" opacity="0.3"/>
+    <!-- Sparkle rays -->
+    <g stroke="#7C3AED" stroke-width="1.5" stroke-linecap="round" opacity="0.5">
+      <line x1="60" y1="10" x2="60" y2="20"/>
+      <line x1="60" y1="100" x2="60" y2="110"/>
+      <line x1="10" y1="60" x2="20" y2="60"/>
+      <line x1="100" y1="60" x2="110" y2="60"/>
+    </g>
+    <!-- Sparkle star -->
+    <path d="M60 28 L65 52 L88 52 L69 67 L76 90 L60 75 L44 90 L51 67 L32 52 L55 52 Z"
+          fill="#7C3AED" opacity="0.95"/>
+    <!-- Inner circle -->
+    <circle cx="60" cy="60" r="10" fill="#A855F7" opacity="0.3"/>
+    <circle cx="60" cy="60" r="5" fill="#A855F7" opacity="0.5"/>
+  </g>
+
+  <!-- Connecting lines (subtle) -->
+  <g stroke="#7C3AED" stroke-width="0.8" opacity="0.2" stroke-dasharray="4 4">
+    <line x1="220" y1="265" x2="480" y2="325"/>
+    <line x1="660" y1="325" x2="820" y2="285"/>
+    <line x1="480" y1="425" x2="540" y2="325"/>
+    <line x1="720" y1="465" x2="780" y2="375"/>
+    <line x1="1100" y1="285" x2="1000" y2="285"/>
+  </g>
+
+  <!-- Bottom text area -->
+  <text x="600" y="580" text-anchor="middle" font-size="22" font-weight="bold" fill="white" font-family="Arial" letter-spacing="2">AGENTIA TOOLS</text>
+  <text x="600" y="605" text-anchor="middle" font-size="12" fill="#A855F7" font-family="Arial" letter-spacing="1">DIRECTORIO INTELIGENTE DE HERRAMIENTAS DE IA</text>
+</svg>
