@@ -16,7 +16,7 @@ export function Footer() {
           {/* Brand */}
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-2">
-              <Image src="/logo.svg" alt="Agentia Tools" width={28} height={28} className="rounded-lg" />
+              <Image src="/logo-lg.png" alt="Agentia Tools" width={36} height={36} className="rounded-lg" />
               <span className="text-xl font-bold">Agentia Tools</span>
             </Link>
             <p className="text-sm text-gray-400">
