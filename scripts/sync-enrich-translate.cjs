@@ -61,16 +61,21 @@ async function minimax(messages, temperature = 0.3) {
 
 // ── Herramientas de Supabase ────────────────────────────────────────
 async function fetchRetry(url, opts = {}, tries = 3) {
+  let lastStatus = 0, lastBody = '';
   for (let i = 0; i < tries; i++) {
     try {
       const r = await fetch(url, opts);
       if (r.ok || r.status === 404) return r;
+      lastStatus = r.status;
+      lastBody = await r.text().catch(() => '');
+      console.warn(`    ⚠ fetchRetry intento ${i + 1}/${tries}: HTTP ${lastStatus} ${lastBody.slice(0, 300)}`);
       await new Promise(r2 => setTimeout(r2, 2000 * (i + 1)));
     } catch (e) {
       if (i === tries - 1) throw e;
       await new Promise(r2 => setTimeout(r2, 2000 * (i + 1)));
     }
   }
+  return null;
 }
 
 async function querySupabase(sql) {
@@ -315,11 +320,17 @@ async function updateTool(id, updates) {
       if (dryRun) {
         console.log('  ⏭ DRY-RUN — saltando update');
       } else {
-        // 4. Construir updates
+        // 4. Construir updates (sanear varchar: tagline_es max 500 chars — evita HTTP 22001)
+        const clampVarchar = (s, max) => {
+          if (!s || s.length <= max) return s;
+          const cut = s.slice(0, max);
+          const lastSpace = cut.lastIndexOf(' ');
+          return (lastSpace > max * 0.6 ? cut.slice(0, lastSpace) : cut).trim();
+        };
         const updates = {
           description: newDescription,
           best_for: bestFor || null,
-          tagline_es: es.tagline_es || null,
+          tagline_es: es.tagline_es ? clampVarchar(es.tagline_es, 500) : null,
           description_es: es.description_es || null,
           features_es: es.features_es || [],
           pros_es: es.pros_es || [],

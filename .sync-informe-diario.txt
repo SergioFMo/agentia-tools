@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-09-01 10:04
+ AGENTIA TOOLS — INFORME DIARIO: 2026-09-02 10:12
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-09-01 — 10 tools
-   • DevRev (devrev)
-   • dsgnr AI (dsgnr-ai)
-   • ELECTE (electe)
-   • Estimatic AI by Contractor+ | AI Estimating Software For Trade Contractors (estimatic-ai)
-   • Facefame (facefame)
-   • Final Touch (final-touch)
-   • Flint (flint)
-   • Flowstep (flowstep)
-   • FortripAI (fortripai)
-   • GovDash (govdash)
+📅 2026-09-02 — 10 tools
+   • GPT Engineer (gpt-engineer)
+   • GPT4Telegrambot (gpt4telegrambot)
+   • Sora Text to Video Alternative | AI Video Generator - HitPaw Edimakor (hitpaw-edimakor)
+   • HitPaw FotorPea (hitpaw-fotorpea)
+   • Hiver (hiver)
+   • HubSpot AEO (hubspot-aeo)
+   • HubSpot AEO Sensor (hubspot-aeo-sensor)
+   • Hydra (hydra)
+   • IamVERA (iamvera)
+   • Instories (instories)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1388
+Total en BD: 1398
 
 ── Pendientes de traducción ES ──
-37 tools pendientes de traducción ES
+14 tools pendientes de traducción ES
