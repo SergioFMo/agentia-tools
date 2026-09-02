@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { Star, ExternalLink, Zap } from 'lucide-react';
+import { ThumbsUp, ExternalLink, Zap } from 'lucide-react';
 import { useLanguage } from '@/lib/i18n';
 import type { Tool } from '@/lib/types';
 
@@ -93,11 +93,10 @@ export function ToolCard({ tool, variant = 'default' }: ToolCardProps) {
 
           {/* Footer */}
           <div className="flex items-center justify-between pt-3 border-t border-border mt-auto">
-            {tool.avg_rating && tool.avg_rating > 0 ? (
-              <div className="flex items-center gap-1 text-sm">
-                <Star className="h-4 w-4 fill-accent text-accent" />
-                <span className="font-medium">{tool.avg_rating.toFixed(1)}</span>
-                <span className="text-muted-foreground">({tool.review_count})</span>
+            {tool.upvotes && tool.upvotes > 0 ? (
+              <div className="flex items-center gap-1 text-sm text-muted-foreground">
+                <ThumbsUp className="h-3.5 w-3.5" />
+                <span className="font-medium">{tool.upvotes}</span>
               </div>
             ) : (
               <div />

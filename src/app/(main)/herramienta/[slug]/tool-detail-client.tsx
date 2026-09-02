@@ -6,6 +6,7 @@ import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Star, ExternalLink, Zap, CheckCircle, XCircle, ArrowLeft, MessageSquare } from 'lucide-react';
+import VoteButtons from '@/components/vote-buttons';
 import { useLanguage } from '@/lib/i18n';
 import { useTranslatedTool } from '@/lib/use-translated-tool';
 import type { Tool } from '@/lib/types';
@@ -80,11 +81,7 @@ export default function ToolDetailClient({ tool }: { tool: Tool; initialLocale?:
               <p className="text-xl text-gray-300 mb-4">{translated.tagline}</p>
 
               <div className="flex items-center gap-4 mb-6">
-                <div className="flex items-center gap-1">
-                  <Star className="h-5 w-5 text-yellow-400 fill-yellow-400" />
-                  <span className="font-semibold">{tool.avg_rating?.toFixed(1) || 'N/A'}</span>
-                  <span className="text-gray-400">({tool.review_count || 0} {reviewsLabel})</span>
-                </div>
+                <VoteButtons slug={tool.slug ?? ''} initialCount={tool.upvotes ?? 0} />
                 {tool.api_available && (
                   <div className="flex items-center gap-1 text-green-400">
                     <Zap className="h-4 w-4" />

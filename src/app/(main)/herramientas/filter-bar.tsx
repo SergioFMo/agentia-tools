@@ -23,7 +23,7 @@ export default function FilterBar({
     allCategories: isEs ? 'Todas' : 'All',
     featured: isEs ? 'Destacadas' : 'Featured',
     nameAZ: isEs ? 'Nombre A-Z' : 'Name A-Z',
-    bestRated: isEs ? 'Mejor valoradas' : 'Best rated',
+    bestRated: isEs ? 'Más votadas' : 'Most voted',
     free: isEs ? 'Gratis' : 'Free',
     paid: isEs ? 'De pago' : 'Paid',
     contact: isEs ? 'Consultar' : 'Contact',
