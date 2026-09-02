@@ -28,7 +28,9 @@ export default function VoteButtons({ slug, initialCount }: VoteButtonsProps) {
         body: JSON.stringify({ slug }),
       });
       if (res.ok) {
-        setCount(c => c + 1);
+        const data = await res.json();
+        // Use the server's exact value — avoids race-condition double counting
+        setCount(data.upvotes);
         setVoted(true);
       } else if (res.status === 409) {
         // Already voted (cookie prevented duplicate) — treat as voted
@@ -59,7 +61,7 @@ export default function VoteButtons({ slug, initialCount }: VoteButtonsProps) {
       <ThumbsUp
         className={`h-4 w-4 transition-colors ${voted ? 'fill-purple-400 text-purple-400' : ''}`}
       />
-      <span>{voted ? count + 1 : count}</span>
+      <span>{count}</span>
       {voted && (
         <span className="ml-0.5 text-xs opacity-80">
           ✓
