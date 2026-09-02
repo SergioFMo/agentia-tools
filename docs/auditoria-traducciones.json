@@ -1,0 +1,7835 @@
+[
+  {
+    "slug": "10web",
+    "name": "10Web",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "2-b-ai",
+    "name": "2-b.ai",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "accio-sourcing",
+    "name": "Accio",
+    "field": "pros_es",
+    "status": "PARCIAL(3/4)",
+    "detail": ""
+  },
+  {
+    "slug": "accio-sourcing",
+    "name": "Accio",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "accio-sourcing",
+    "name": "Accio",
+    "field": "use_cases_es",
+    "status": "PARCIAL(2/5)",
+    "detail": ""
+  },
+  {
+    "slug": "accountabilabuddy",
+    "name": "Accountabilabuddy",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "accountabilabuddy",
+    "name": "Accountabilabuddy",
+    "field": "cons_es",
+    "status": "PARCIAL(1/3)",
+    "detail": ""
+  },
+  {
+    "slug": "adal",
+    "name": "AdaL",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "adaptive-insights",
+    "name": "Adaptive Insights",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "adobe-firefly",
+    "name": "Adobe Firefly",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "adobe-firefly",
+    "name": "Adobe Firefly",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "adobe-firefly",
+    "name": "Adobe Firefly",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "adobe-photoshop",
+    "name": "Adobe Photoshop",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "adobe-podcast",
+    "name": "Adobe Podcast",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "adobe-podcast",
+    "name": "Adobe Podcast",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "adobe-premiere-pro",
+    "name": "Adobe Premiere Pro",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "aftersession",
+    "name": "AfterSession",
+    "field": "pros_es",
+    "status": "INCOMPLETO(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "aftersession",
+    "name": "AfterSession",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "agentgpt",
+    "name": "AgentGPT",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "agentgpt",
+    "name": "AgentGPT",
+    "field": "pros_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "ai-credit-repair",
+    "name": "AI Credit Repair",
+    "field": "features_es",
+    "status": "INCOMPLETO(5/10)",
+    "detail": ""
+  },
+  {
+    "slug": "ai-email-writer",
+    "name": "AI Email Writer",
+    "field": "pros_es",
+    "status": "INCOMPLETO(5/6)",
+    "detail": ""
+  },
+  {
+    "slug": "ai-flashcard-maker",
+    "name": "AI Flashcard Maker by Coursebox",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "ai-flashcard-maker",
+    "name": "AI Flashcard Maker by Coursebox",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "ai-home-design",
+    "name": "AI Home Design",
+    "field": "features_es",
+    "status": "FORMATO_STRINGIFY",
+    "detail": ""
+  },
+  {
+    "slug": "ai-hub",
+    "name": "AI HUB by Picsart",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/11)",
+    "detail": ""
+  },
+  {
+    "slug": "ai-invitation-generator",
+    "name": "AI Invitation Generator",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "ai-invitation-generator",
+    "name": "AI Invitation Generator",
+    "field": "pros_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "ai-invitation-generator",
+    "name": "AI Invitation Generator",
+    "field": "cons_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "ai-msl",
+    "name": "AI MSL",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "ai-photo-filter",
+    "name": "AI Photo Filter",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "ai-prompt-library",
+    "name": "AI Prompt Library",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "ai-quiz-generator",
+    "name": "AI Quiz Generator by Coursebox",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "ai-quiz-generator",
+    "name": "AI Quiz Generator by Coursebox",
+    "field": "pros_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "ai-quiz-generator",
+    "name": "AI Quiz Generator by Coursebox",
+    "field": "cons_es",
+    "status": "PARCIAL(2/3)",
+    "detail": ""
+  },
+  {
+    "slug": "ai-quiz-generator",
+    "name": "AI Quiz Generator by Coursebox",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "ai-social-media-post-generator-or-semrush",
+    "name": "AI Social Media Post Generator",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "ai-social-media-post-generator-or-semrush",
+    "name": "AI Social Media Post Generator",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "ai-song-maker",
+    "name": "AI Song Maker",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "ai-song-maker",
+    "name": "AI Song Maker",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "ai-song-maker",
+    "name": "AI Song Maker",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "ai-text-humanizer",
+    "name": "AI Text Humanizer",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "ai-video-course-generator",
+    "name": "AI Video Course Generator by Coursebox",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "aiapply",
+    "name": "AIApply",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "aiease",
+    "name": "AIEASE",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "aijobs-ai",
+    "name": "AIJobs.ai",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "aiml-api",
+    "name": "AI/ML API",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "aiphotoeditor",
+    "name": "Photo Editor AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "air",
+    "name": "Air",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "air",
+    "name": "Air",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "airbook",
+    "name": "Airbook",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "airbook",
+    "name": "Airbook",
+    "field": "cons_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "airbook",
+    "name": "Airbook",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "airbrush-ai-headshots",
+    "name": "AirBrush AI Headshots",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "akkio",
+    "name": "Akkio",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "akool",
+    "name": "Akool",
+    "field": "tagline_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "akool",
+    "name": "Akool",
+    "field": "features_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "akool",
+    "name": "Akool",
+    "field": "pros_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "akool",
+    "name": "Akool",
+    "field": "cons_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "alphaai-capital",
+    "name": "alphaAI Capital",
+    "field": "features_es",
+    "status": "INCOMPLETO(5/10)",
+    "detail": ""
+  },
+  {
+    "slug": "amazon-sage-maker",
+    "name": "Amazon Sage Maker",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "amazon-translate",
+    "name": "Amazon Translate",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "amazon-translate",
+    "name": "Amazon Translate",
+    "field": "cons_es",
+    "status": "PARCIAL(2/3)",
+    "detail": ""
+  },
+  {
+    "slug": "amazon-translate",
+    "name": "Amazon Translate",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "ambience",
+    "name": "Ambience",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "anakinai",
+    "name": "Anakin.ai",
+    "field": "features_es",
+    "status": "INCOMPLETO(9/10)",
+    "detail": ""
+  },
+  {
+    "slug": "angry-email-translator",
+    "name": "Angry Email Translator",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "animoto",
+    "name": "Animoto",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "animoto",
+    "name": "Animoto",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "animoto",
+    "name": "Animoto",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "ankon-ai",
+    "name": "Ankon AI",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "anon",
+    "name": "Anon",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "anything-api",
+    "name": "Anything API",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "anything-api",
+    "name": "Anything API",
+    "field": "pros_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "anything-api",
+    "name": "Anything API",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "anything-api",
+    "name": "Anything API",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "anyword",
+    "name": "Anyword Review: AI Content Demo and Copywriting Tutorial",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "apollo",
+    "name": "Apollo",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "apollo",
+    "name": "Apollo",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "applaime",
+    "name": "Applaime",
+    "field": "features_es",
+    "status": "INCOMPLETO(5/10)",
+    "detail": ""
+  },
+  {
+    "slug": "applaime",
+    "name": "Applaime",
+    "field": "cons_es",
+    "status": "PARCIAL(1/2)",
+    "detail": ""
+  },
+  {
+    "slug": "appypie",
+    "name": "Appypie",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "architectgpt",
+    "name": "ArchitectGPT",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "arcwise-ai",
+    "name": "Arcwise",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "ari",
+    "name": "Ari by Ariso",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "arini",
+    "name": "Arini",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "arkdesign",
+    "name": "ArkDesign",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "aros",
+    "name": "AROS",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "artigen-pro-ai",
+    "name": "Artigen Pro AI",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "artlist",
+    "name": "Artlist",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "arya-ai",
+    "name": "Arya.ai",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "asi-one",
+    "name": "ASI:One",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "ask-layla",
+    "name": "Ask Layla",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "assemblio",
+    "name": "Assemblio",
+    "field": "features_es",
+    "status": "PARCIAL(5/8)",
+    "detail": ""
+  },
+  {
+    "slug": "assemblio",
+    "name": "Assemblio",
+    "field": "pros_es",
+    "status": "PARCIAL(3/4)",
+    "detail": ""
+  },
+  {
+    "slug": "assemblio",
+    "name": "Assemblio",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "assembly",
+    "name": "Assembly",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "assembly",
+    "name": "Assembly",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "assemblyai",
+    "name": "AssemblyAI",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "asseti",
+    "name": "Asseti",
+    "field": "features_es",
+    "status": "INCOMPLETO(5/10)",
+    "detail": ""
+  },
+  {
+    "slug": "atlas",
+    "name": "Atlas",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "atlas",
+    "name": "Atlas",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "atlas",
+    "name": "Atlas",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "atomic-bot",
+    "name": "Atomic Bot",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "audioread",
+    "name": "Audioread",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "audioread",
+    "name": "Audioread",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "audioread",
+    "name": "Audioread",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "autocut",
+    "name": "AutoCut",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "autodraw",
+    "name": "Autodraw",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "automateed",
+    "name": "Automateed",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "autosana",
+    "name": "Autosana",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "avatar-ai",
+    "name": "Avatar AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "azara",
+    "name": "Azara",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "b12io",
+    "name": "B12",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "backlink-management",
+    "name": "Backlink Management",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "bagoodex",
+    "name": "Bagoodex",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "befreed",
+    "name": "BeFreed",
+    "field": "features_es",
+    "status": "INCOMPLETO(10/15)",
+    "detail": ""
+  },
+  {
+    "slug": "bible-ai",
+    "name": "Bible AI",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "bible-chat",
+    "name": "Bible Chat",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "bigideasdb",
+    "name": "BigIdeasDB",
+    "field": "features_es",
+    "status": "INCOMPLETO(6/15)",
+    "detail": ""
+  },
+  {
+    "slug": "bika-ai",
+    "name": "Bika.ai",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "bika-ai",
+    "name": "Bika.ai",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "bika-ai",
+    "name": "Bika.ai",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "bizcard",
+    "name": "BizCard",
+    "field": "features_es",
+    "status": "INCOMPLETO(6/10)",
+    "detail": ""
+  },
+  {
+    "slug": "blackbox-ai",
+    "name": "BLACKBOX.AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "blackbox-ai",
+    "name": "BLACKBOX.AI",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "blaze-sql",
+    "name": "Blaze SQL",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "blaze-sql",
+    "name": "Blaze SQL",
+    "field": "use_cases_es",
+    "status": "PARCIAL(1/5)",
+    "detail": ""
+  },
+  {
+    "slug": "blend-ai",
+    "name": "Blend AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "blizzy-ai",
+    "name": "Blizzy AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "bluedot",
+    "name": "Bluedot",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "book-ai-writer",
+    "name": "Book AI Writer",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "book-summaries",
+    "name": "Book Summaries",
+    "field": "features_es",
+    "status": "INCOMPLETO(5/10)",
+    "detail": ""
+  },
+  {
+    "slug": "boomy",
+    "name": "Boomy",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "brandjet",
+    "name": "BrandJet",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "brandwatch",
+    "name": "Brandwatch",
+    "field": "features_es",
+    "status": "FORMATO_STRINGIFY",
+    "detail": ""
+  },
+  {
+    "slug": "brief-my-meeting",
+    "name": "Brief My Meeting",
+    "field": "pros_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "brief-my-meeting",
+    "name": "Brief My Meeting",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "brightedge",
+    "name": "BrightEdge",
+    "field": "features_es",
+    "status": "INCOMPLETO(5/10)",
+    "detail": ""
+  },
+  {
+    "slug": "brightedge",
+    "name": "BrightEdge",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "browse-ai",
+    "name": "Browse AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/11)",
+    "detail": ""
+  },
+  {
+    "slug": "browser-cloud",
+    "name": "Browser Cloud by TestMu AI",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "buffer",
+    "name": "Buffer",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/11)",
+    "detail": ""
+  },
+  {
+    "slug": "build-ai",
+    "name": "Build AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "build0",
+    "name": "build0",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "bytemine",
+    "name": "Bytemine",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "cades",
+    "name": "Cades",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "caffeine",
+    "name": "Caffeine",
+    "field": "use_cases_es",
+    "status": "PARCIAL(2/5)",
+    "detail": ""
+  },
+  {
+    "slug": "cake-resume-checker",
+    "name": "Cake Resume Checker",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "cala",
+    "name": "Cala",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "cala",
+    "name": "Cala",
+    "field": "pros_es",
+    "status": "PARCIAL(2/4)",
+    "detail": ""
+  },
+  {
+    "slug": "cala",
+    "name": "Cala",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "call-annie",
+    "name": "Call Annie",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "canva",
+    "name": "Canva",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "capacity",
+    "name": "Capacity",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "capafy",
+    "name": "Capafy",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "capcut",
+    "name": "CapCut",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "capcut",
+    "name": "CapCut",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "capcut",
+    "name": "CapCut",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "carly-ai",
+    "name": "Carly AI",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "cassidy",
+    "name": "Cassidy",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "cassidy",
+    "name": "Cassidy",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "cassidy",
+    "name": "Cassidy",
+    "field": "use_cases_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "catdoes",
+    "name": "CatDoes",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "cgdream",
+    "name": "CGDream",
+    "field": "pros_es",
+    "status": "PARCIAL(1/5)",
+    "detail": ""
+  },
+  {
+    "slug": "character-ai",
+    "name": "character.ai",
+    "field": "use_cases_es",
+    "status": "PARCIAL(2/5)",
+    "detail": ""
+  },
+  {
+    "slug": "chartpixel",
+    "name": "ChartPixel",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "chatbeat",
+    "name": "chatbeat",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "chatcomparison-ai",
+    "name": "ChatComparison.ai",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "chatling",
+    "name": "Chatling",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "chatling",
+    "name": "Chatling",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "chaton",
+    "name": "ChatOn",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/11)",
+    "detail": ""
+  },
+  {
+    "slug": "cheat-layer",
+    "name": "Cheat Layer",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "chefgpt",
+    "name": "ChefGPT",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "chefgpt",
+    "name": "ChefGPT",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "chorus",
+    "name": "Chorus",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "chromox",
+    "name": "Chromox",
+    "field": "use_cases_es",
+    "status": "PARCIAL(1/5)",
+    "detail": ""
+  },
+  {
+    "slug": "civitai",
+    "name": "Civitai",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "civitai",
+    "name": "Civitai",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "clay",
+    "name": "Clay",
+    "field": "use_cases_es",
+    "status": "PARCIAL(2/5)",
+    "detail": ""
+  },
+  {
+    "slug": "clearscope",
+    "name": "Clearscope",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "clearscope",
+    "name": "Clearscope",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "clearscope",
+    "name": "Clearscope",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "clera",
+    "name": "Clera",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "clipchamp",
+    "name": "Clipchamp",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "cockatoo",
+    "name": "Cockatoo",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "cody",
+    "name": "Cody",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "cogna",
+    "name": "Cogna",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "coldconvert",
+    "name": "ColdConvert",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "color-palette-flow",
+    "name": "Color Palette Flow",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "colossyan",
+    "name": "Create Stunning Videos in Minutes | Colossyan",
+    "field": "features_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "colossyan",
+    "name": "Create Stunning Videos in Minutes | Colossyan",
+    "field": "pros_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "colossyan",
+    "name": "Create Stunning Videos in Minutes | Colossyan",
+    "field": "cons_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "conch-video",
+    "name": "Conch Video",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "conkerai",
+    "name": "Conker",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "conkerai",
+    "name": "Conker",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "consensus",
+    "name": "Consensus",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "copilot",
+    "name": "GitHub Copilot",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "copilot2trip",
+    "name": "Copilot2trip",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "copyai",
+    "name": "Copy.ai",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "corelogic",
+    "name": "CoreLogic",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "coris",
+    "name": "Coris",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "coris",
+    "name": "Coris",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "coris",
+    "name": "Coris",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/6)",
+    "detail": ""
+  },
+  {
+    "slug": "coursebox",
+    "name": "Coursebox",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "coursera",
+    "name": "Coursera",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "crafterq-ai",
+    "name": "CrafterQ AI",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "craiyon",
+    "name": "Craiyon",
+    "field": "features_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "craiyon",
+    "name": "Craiyon",
+    "field": "pros_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "craiyon",
+    "name": "Craiyon",
+    "field": "cons_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "creatify",
+    "name": "Creatify",
+    "field": "target_audience_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "creatify-ai-product-video-generator",
+    "name": "Creatify AI Product Video Generator",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "creativai",
+    "name": "CreativAI",
+    "field": "pros_es",
+    "status": "PARCIAL(3/4)",
+    "detail": ""
+  },
+  {
+    "slug": "creativai",
+    "name": "CreativAI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "credo",
+    "name": "Credo",
+    "field": "features_es",
+    "status": "PARCIAL(9/10)",
+    "detail": ""
+  },
+  {
+    "slug": "cureskin",
+    "name": "CureSkin",
+    "field": "features_es",
+    "status": "INCOMPLETO(6/10)",
+    "detail": ""
+  },
+  {
+    "slug": "dall-e-3",
+    "name": "DALL·E 3",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "daloopa",
+    "name": "Daloopa",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "danelfin",
+    "name": "Danelfin",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "danelfin",
+    "name": "Danelfin",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "datasnipper",
+    "name": "DataSnipper",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "datasnipper",
+    "name": "DataSnipper",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "davinci-ai",
+    "name": "DaVinci AI",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "deamoy",
+    "name": "Deamoy",
+    "field": "features_es",
+    "status": "PARCIAL(9/10)",
+    "detail": ""
+  },
+  {
+    "slug": "dedoctive",
+    "name": "Dedoctive",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "deduction",
+    "name": "Deduction",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "deduction",
+    "name": "Deduction",
+    "field": "pros_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "deduction",
+    "name": "Deduction",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "deep-realms",
+    "name": "Deep Realms",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "deepchecks",
+    "name": "DeepChecks",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "deepmotion",
+    "name": "DeepMotion",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "deepseek",
+    "name": "DeepSeek",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "deli",
+    "name": "Deli",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "descript",
+    "name": "Descript",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "detectgpt",
+    "name": "DetectGPT",
+    "field": "pros_es",
+    "status": "PARCIAL(1/5)",
+    "detail": ""
+  },
+  {
+    "slug": "devrev",
+    "name": "DevRev",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "dex",
+    "name": "Dex",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "dexa-ai",
+    "name": "Dexa AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "dexa-ai",
+    "name": "Dexa AI",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "dexa-ai",
+    "name": "Dexa AI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "dexa-ai",
+    "name": "Dexa AI",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "document-crunch",
+    "name": "Document Crunch",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "domoai",
+    "name": "DomoAI",
+    "field": "use_cases_es",
+    "status": "PARCIAL(2/5)",
+    "detail": ""
+  },
+  {
+    "slug": "dr-fone",
+    "name": "Dr. Fone",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "dr-muscle",
+    "name": "Dr. Muscle",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "drafthorse-ai",
+    "name": "Drafthorse AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "dream-interpreter",
+    "name": "Dream Interpreter",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "dreamlux",
+    "name": "Dreamlux",
+    "field": "use_cases_es",
+    "status": "PARCIAL(5/6)",
+    "detail": ""
+  },
+  {
+    "slug": "dsgnr-ai",
+    "name": "dsgnr AI",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "dubs",
+    "name": "Dubs",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "dubs",
+    "name": "Dubs",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "durable-ai",
+    "name": "Durable AI",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "dzine-ai",
+    "name": "Dzine AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/11)",
+    "detail": ""
+  },
+  {
+    "slug": "e2b",
+    "name": "E2B",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "e2b",
+    "name": "E2B",
+    "field": "pros_es",
+    "status": "PARCIAL(3/4)",
+    "detail": ""
+  },
+  {
+    "slug": "easygen",
+    "name": "EasyGen",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "easygen",
+    "name": "EasyGen",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "ebsynth",
+    "name": "EbSynth",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "echofox",
+    "name": "EchoFox",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "echowin",
+    "name": "echowin",
+    "field": "features_es",
+    "status": "PARCIAL(5/8)",
+    "detail": ""
+  },
+  {
+    "slug": "eesel-ai",
+    "name": "eesel AI",
+    "field": "features_es",
+    "status": "PARCIAL(4/8)",
+    "detail": ""
+  },
+  {
+    "slug": "eightfold",
+    "name": "Eightfold",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "elai-io",
+    "name": "Elai.io",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "electe",
+    "name": "ELECTE",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "eleos-health",
+    "name": "Eleos Health",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "ella",
+    "name": "Ella by Novella",
+    "field": "features_es",
+    "status": "INCOMPLETO(5/11)",
+    "detail": ""
+  },
+  {
+    "slug": "endel",
+    "name": "Endel",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "esai",
+    "name": "ES.AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "eskilled-ai-course-creator",
+    "name": "eSkilled AI Course Creator",
+    "field": "features_es",
+    "status": "INCOMPLETO(6/10)",
+    "detail": ""
+  },
+  {
+    "slug": "eskritor",
+    "name": "Eskritor",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "evalyze",
+    "name": "Evalyze",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "eve-legal",
+    "name": "Eve Legal",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "evenup-law",
+    "name": "EvenUp Law",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "excel-formula-bot",
+    "name": "Excel Formula Bot",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "explee",
+    "name": "Explee",
+    "field": "features_es",
+    "status": "INCOMPLETO(5/11)",
+    "detail": ""
+  },
+  {
+    "slug": "facefame",
+    "name": "Facefame",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "faceswap",
+    "name": "FaceSwap",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "faceswap",
+    "name": "FaceSwap",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "faceswap",
+    "name": "FaceSwap",
+    "field": "use_cases_es",
+    "status": "PARCIAL(2/5)",
+    "detail": ""
+  },
+  {
+    "slug": "faceswap-ai",
+    "name": "FaceSwap AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "faceswap-ai",
+    "name": "FaceSwap AI",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "faceswap-ai",
+    "name": "FaceSwap AI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "faceswap-ai",
+    "name": "FaceSwap AI",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "factory",
+    "name": "Factory",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "fakeyou",
+    "name": "FakeYou",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "fastai",
+    "name": "Fast.ai",
+    "field": "features_es",
+    "status": "INCOMPLETO(6/10)",
+    "detail": ""
+  },
+  {
+    "slug": "fathom",
+    "name": "Fathom",
+    "field": "features_es",
+    "status": "PARCIAL(5/8)",
+    "detail": ""
+  },
+  {
+    "slug": "fathom",
+    "name": "Fathom",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "fathom",
+    "name": "Fathom",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "figr",
+    "name": "Figr",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "figr",
+    "name": "Figr",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "filo",
+    "name": "Filo",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "final-touch",
+    "name": "Final Touch",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "findable",
+    "name": "findable",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "finden",
+    "name": "Finden",
+    "field": "use_cases_es",
+    "status": "PARCIAL(2/5)",
+    "detail": ""
+  },
+  {
+    "slug": "findle-inventory",
+    "name": "Findle Inventory",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "findle-inventory",
+    "name": "Findle Inventory",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "finster-ai",
+    "name": "Finster AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "finster-ai",
+    "name": "Finster AI",
+    "field": "use_cases_es",
+    "status": "PARCIAL(2/5)",
+    "detail": ""
+  },
+  {
+    "slug": "fitbod",
+    "name": "Fitbod",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "fitbod",
+    "name": "Fitbod",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "fitbod",
+    "name": "Fitbod",
+    "field": "cons_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "flair-ai",
+    "name": "Flair AI",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "flair-ai",
+    "name": "Flair AI",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "flair-ai",
+    "name": "Flair AI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "flakes",
+    "name": "Flakes",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "flash",
+    "name": "Flash",
+    "field": "features_es",
+    "status": "PARCIAL(5/8)",
+    "detail": ""
+  },
+  {
+    "slug": "flickify",
+    "name": "Flickify",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "flint",
+    "name": "Flint",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "floqer",
+    "name": "Floqer",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "floqer",
+    "name": "Floqer",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "flowstep",
+    "name": "Flowstep",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "fluig-ai",
+    "name": "Fluig AI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "free-ai-therapist",
+    "name": "Free AI Therapist",
+    "field": "cons_es",
+    "status": "PARCIAL(2/3)",
+    "detail": ""
+  },
+  {
+    "slug": "freebeat",
+    "name": "Freebeat",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "freed",
+    "name": "Freed",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "freed",
+    "name": "Freed",
+    "field": "cons_es",
+    "status": "PARCIAL(1/3)",
+    "detail": ""
+  },
+  {
+    "slug": "friends-and-fables",
+    "name": "Friends & Fables",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "friends-and-fables",
+    "name": "Friends & Fables",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "friends-and-fables",
+    "name": "Friends & Fables",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "fusionos-ai",
+    "name": "FusionAds.ai",
+    "field": "use_cases_es",
+    "status": "PARCIAL(1/5)",
+    "detail": ""
+  },
+  {
+    "slug": "geminigen-ai",
+    "name": "GeminiGen AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "geminigen-ai",
+    "name": "GeminiGen AI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "gencraft",
+    "name": "Gencraft",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "genmo-ai",
+    "name": "Genmo AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "geoevident",
+    "name": "GeoEvident",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "ghost",
+    "name": "Ghost",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "ghost",
+    "name": "Ghost",
+    "field": "use_cases_es",
+    "status": "PARCIAL(2/5)",
+    "detail": ""
+  },
+  {
+    "slug": "gift-ideas-ai",
+    "name": "Gift Ideas AI",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "gift-ideas-ai",
+    "name": "Gift Ideas AI",
+    "field": "cons_es",
+    "status": "PARCIAL(2/3)",
+    "detail": ""
+  },
+  {
+    "slug": "gifthuntr",
+    "name": "GiftHuntr",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "gifts-ai",
+    "name": "GIFTS AI",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "gifts-ai",
+    "name": "GIFTS AI",
+    "field": "cons_es",
+    "status": "PARCIAL(2/3)",
+    "detail": ""
+  },
+  {
+    "slug": "giglish",
+    "name": "Giglish",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/15)",
+    "detail": ""
+  },
+  {
+    "slug": "giglish",
+    "name": "Giglish",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "giglish",
+    "name": "Giglish",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "giselle",
+    "name": "Giselle",
+    "field": "use_cases_es",
+    "status": "PARCIAL(2/5)",
+    "detail": ""
+  },
+  {
+    "slug": "gitfluence",
+    "name": "GitFluence",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "gitfluence",
+    "name": "GitFluence",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "gitfluence",
+    "name": "GitFluence",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "gling",
+    "name": "Gling",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "gnomi-app",
+    "name": "Gnomi App",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "gnomi-app",
+    "name": "Gnomi App",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "goals",
+    "name": "Goals",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "gobblecube",
+    "name": "GobbleCube",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "gobblecube",
+    "name": "GobbleCube",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "gobblecube",
+    "name": "GobbleCube",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "gobii",
+    "name": "Gobii",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "goenhance-ai",
+    "name": "GoEnhance AI",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "gojiberry-ai",
+    "name": "Gojiberry AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "gojiberry-ai",
+    "name": "Gojiberry AI",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "gomarble",
+    "name": "GoMarble",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "google-ai-studio",
+    "name": "Google AI Studio",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "google-cloud-vision-ai",
+    "name": "Google Cloud Vision AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "google-earth-studio",
+    "name": "Google Earth Studio",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "google-gemini",
+    "name": "Google Gemini",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "google-imagen-3",
+    "name": "Google Imagen 3",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "gpt-engineer",
+    "name": "GPT Engineer",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "gpt-for-sheets",
+    "name": "GPT for Sheets and Docs",
+    "field": "features_es",
+    "status": "INCOMPLETO(9/10)",
+    "detail": ""
+  },
+  {
+    "slug": "gpt-for-sheets",
+    "name": "GPT for Sheets and Docs",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "gptbots",
+    "name": "GPTBots",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "gptexcel",
+    "name": "GPTExcel",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "gptforwork",
+    "name": "GPTforWork",
+    "field": "features_es",
+    "status": "INCOMPLETO(6/11)",
+    "detail": ""
+  },
+  {
+    "slug": "gptgo",
+    "name": "GPTGO",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "gptzero",
+    "name": "GPTZero",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "grammarly",
+    "name": "Grammarly",
+    "field": "pros_es",
+    "status": "PARCIAL(2/4)",
+    "detail": ""
+  },
+  {
+    "slug": "graphy",
+    "name": "Graphy",
+    "field": "features_es",
+    "status": "INCOMPLETO(6/11)",
+    "detail": ""
+  },
+  {
+    "slug": "grok",
+    "name": "Grok",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "guardrail-technologies",
+    "name": "Guardrail Technologies",
+    "field": "features_es",
+    "status": "INCOMPLETO(7/11)",
+    "detail": ""
+  },
+  {
+    "slug": "happycapy",
+    "name": "happycapy",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "happycapy",
+    "name": "happycapy",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "happyrobot",
+    "name": "HAPPYROBOT",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "harmonai",
+    "name": "HarmonAI",
+    "field": "features_es",
+    "status": "PARCIAL(5/8)",
+    "detail": ""
+  },
+  {
+    "slug": "hatz-ai",
+    "name": "Hatz AI",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "headshot-generator-io",
+    "name": "HeadshotGenerator.io",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "headshot-generator-io",
+    "name": "HeadshotGenerator.io",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "headshot-generator-io",
+    "name": "HeadshotGenerator.io",
+    "field": "use_cases_es",
+    "status": "PARCIAL(2/5)",
+    "detail": ""
+  },
+  {
+    "slug": "healthee",
+    "name": "Healthee",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "helium-10",
+    "name": "Helium 10",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "hey-internet",
+    "name": "Hey Internet",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "heygen",
+    "name": "HeyGen",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "hiddenlayer",
+    "name": "HiddenLayer",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "hiddenlayer",
+    "name": "HiddenLayer",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "hiddenlayer",
+    "name": "HiddenLayer",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "hippocratic-ai",
+    "name": "Hippocratic AI",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "hippocratic-ai",
+    "name": "Hippocratic AI",
+    "field": "cons_es",
+    "status": "PARCIAL(2/3)",
+    "detail": ""
+  },
+  {
+    "slug": "hirevue",
+    "name": "Hirevue",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "hitpaw-edimakor",
+    "name": "Sora Text to Video Alternative | AI Video Generator - HitPaw Edimakor",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "hiver",
+    "name": "Hiver",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "hootsuite",
+    "name": "Hootsuite",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "hootsuite",
+    "name": "Hootsuite",
+    "field": "pros_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "hootsuite",
+    "name": "Hootsuite",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "hostcomm-ai-agent",
+    "name": "Hostcomm AI Agent",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "hostinger-reach",
+    "name": "Hostinger Reach",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "housecanary",
+    "name": "HouseCanary",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "hubspot-aeo",
+    "name": "HubSpot AEO",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "hubspot-aeo-sensor",
+    "name": "HubSpot AEO Sensor",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "humaniser",
+    "name": "Humaniser",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "humaniser",
+    "name": "Humaniser",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "humanize-ai-pro",
+    "name": "Humanize AI Pro",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "humanize-ai-pro",
+    "name": "Humanize AI Pro",
+    "field": "pros_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "humanize-ai-pro",
+    "name": "Humanize AI Pro",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "humata-ai",
+    "name": "Humata AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "humata-ai",
+    "name": "Humata AI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "humata-ai",
+    "name": "Humata AI",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "hydra",
+    "name": "Hydra",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "hyperbound",
+    "name": "Hyperbound",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "hypergro",
+    "name": "Hypergro",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "hypotenuse-ai",
+    "name": "Hypotenuse",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "i10x",
+    "name": "i10X",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "iamvera",
+    "name": "IamVERA",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "ideogram",
+    "name": "Ideogram",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "ifoto",
+    "name": "iFoto",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "image-candy",
+    "name": "Image Candy",
+    "field": "pros_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "immersity-ai",
+    "name": "Immersity AI",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "ingestai",
+    "name": "IngestAI",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "inkfluence-ai",
+    "name": "Inkfluence AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "inkfluence-ai",
+    "name": "Inkfluence AI",
+    "field": "pros_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "inkfluence-ai",
+    "name": "Inkfluence AI",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "inner-ai",
+    "name": "Inner AI",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "inner-ai",
+    "name": "Inner AI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "inner-ai",
+    "name": "Inner AI",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "insight7",
+    "name": "Insight7",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "insightbase",
+    "name": "InsightBase",
+    "field": "features_es",
+    "status": "INCOMPLETO(10/11)",
+    "detail": ""
+  },
+  {
+    "slug": "insta-headshots",
+    "name": "Insta Headshots",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/11)",
+    "detail": ""
+  },
+  {
+    "slug": "insta-headshots",
+    "name": "Insta Headshots",
+    "field": "pros_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "insta-headshots",
+    "name": "Insta Headshots",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "insta-headshots",
+    "name": "Insta Headshots",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "instantanswers",
+    "name": "Instant Answers",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "instories",
+    "name": "Instories",
+    "field": "best_for_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "integrity",
+    "name": "Integrity",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "integrity",
+    "name": "Integrity",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "intenseye",
+    "name": "Intenseye",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "intrascope",
+    "name": "Intrascope",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "invideo",
+    "name": "invideo AI",
+    "field": "pros_es",
+    "status": "PARCIAL(2/4)",
+    "detail": ""
+  },
+  {
+    "slug": "invideo",
+    "name": "invideo AI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "invideo",
+    "name": "invideo AI",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "inworld",
+    "name": "Inworld",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "inworld",
+    "name": "Inworld",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "ivo",
+    "name": "Ivo",
+    "field": "features_es",
+    "status": "INCOMPLETO(5/10)",
+    "detail": ""
+  },
+  {
+    "slug": "jace",
+    "name": "Jace",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "jammable",
+    "name": "Jammable",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "jasper",
+    "name": "Jasper",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "jasper",
+    "name": "Jasper",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "jasper-art",
+    "name": "Jasper Art",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "jeffrey-celavie",
+    "name": "Jeffrey Celavie",
+    "field": "features_es",
+    "status": "INCOMPLETO(5/10)",
+    "detail": ""
+  },
+  {
+    "slug": "jestor",
+    "name": "Jestor",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "jestor",
+    "name": "Jestor",
+    "field": "pros_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "jestor",
+    "name": "Jestor",
+    "field": "cons_es",
+    "status": "PARCIAL(2/3)",
+    "detail": ""
+  },
+  {
+    "slug": "jetwriter-ai",
+    "name": "Jetwriter AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(5/10)",
+    "detail": ""
+  },
+  {
+    "slug": "jigso",
+    "name": "Jigso",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "jigso",
+    "name": "Jigso",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "jigso",
+    "name": "Jigso",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "jinna-ai",
+    "name": "Jinna.ai",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "jitera",
+    "name": "Jitera",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "jungleai",
+    "name": "JungleAI",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "juno-research",
+    "name": "Juno Research",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "justcopy-ai",
+    "name": "JustCopy.ai",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "kaiberai",
+    "name": "Kaiber",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "kanwas",
+    "name": "Kanwas",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "kanwas",
+    "name": "Kanwas",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "katalis-ai",
+    "name": "Katalis AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "kea",
+    "name": "Kea",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "kiloclaw",
+    "name": "KiloClaw",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "kindredmind",
+    "name": "KindredMind",
+    "field": "features_es",
+    "status": "PARCIAL(5/8)",
+    "detail": ""
+  },
+  {
+    "slug": "kinovi",
+    "name": "Kinovi",
+    "field": "pros_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "kira-systems",
+    "name": "Kira Systems",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "kits-ai",
+    "name": "Kits AI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "kits-ai",
+    "name": "Kits AI",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "klap",
+    "name": "Klap",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "klap",
+    "name": "Klap",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "klavisai",
+    "name": "KlavisAI",
+    "field": "features_es",
+    "status": "PARCIAL(5/8)",
+    "detail": ""
+  },
+  {
+    "slug": "klavisai",
+    "name": "KlavisAI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "krev-ai",
+    "name": "Krev AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "krisp",
+    "name": "Krisp",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "krispcall",
+    "name": "KrispCall",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "krispcall",
+    "name": "KrispCall",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "kubiya",
+    "name": "Kubiya",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "kwakwa",
+    "name": "KwaKwa",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "lakera",
+    "name": "Lakera",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "lakera",
+    "name": "Lakera",
+    "field": "pros_es",
+    "status": "PARCIAL(2/4)",
+    "detail": ""
+  },
+  {
+    "slug": "lakera",
+    "name": "Lakera",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "lakera",
+    "name": "Lakera",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "lambda",
+    "name": "Lambda",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "langdock",
+    "name": "Langdock",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "legalon",
+    "name": "LegalOn",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "leni",
+    "name": "Leni",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "lessie-ai",
+    "name": "Lessie AI",
+    "field": "pros_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "letterbook",
+    "name": "Letterbook",
+    "field": "features_es",
+    "status": "INCOMPLETO(9/11)",
+    "detail": ""
+  },
+  {
+    "slug": "lex-machina",
+    "name": "Lex Machina",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "lex-machina",
+    "name": "Lex Machina",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "leya-ai",
+    "name": "Leya AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "leya-ai",
+    "name": "Leya AI",
+    "field": "pros_es",
+    "status": "PARCIAL(2/4)",
+    "detail": ""
+  },
+  {
+    "slug": "leya-ai",
+    "name": "Leya AI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "leya-ai",
+    "name": "Leya AI",
+    "field": "use_cases_es",
+    "status": "PARCIAL(1/5)",
+    "detail": ""
+  },
+  {
+    "slug": "liberate",
+    "name": "Liberate",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "lido",
+    "name": "Lido",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "lily-ai",
+    "name": "Lily AI",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "linerai",
+    "name": "Liner.ai",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "linerai",
+    "name": "Liner.ai",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "linerai",
+    "name": "Liner.ai",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "livedocs",
+    "name": "LiveDocs",
+    "field": "cons_es",
+    "status": "INCOMPLETO(2/3)",
+    "detail": ""
+  },
+  {
+    "slug": "llmstack",
+    "name": "LLMStack",
+    "field": "features_es",
+    "status": "INCOMPLETO(10/15)",
+    "detail": ""
+  },
+  {
+    "slug": "logofast",
+    "name": "LogoFast",
+    "field": "target_audience_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "logofast",
+    "name": "LogoFast",
+    "field": "features_es",
+    "status": "INCOMPLETO(9/10)",
+    "detail": ""
+  },
+  {
+    "slug": "loom",
+    "name": "Loom",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "looq-ai",
+    "name": "Looq AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "looq-ai",
+    "name": "Looq AI",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "looq-ai",
+    "name": "Looq AI",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "loora",
+    "name": "Loora",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "loora",
+    "name": "Loora",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "lorka-ai",
+    "name": "Lorka AI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "lorka-ai",
+    "name": "Lorka AI",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "lovable",
+    "name": "Lovable",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "lovo",
+    "name": "LOVO",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "lovo",
+    "name": "LOVO",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "lovo",
+    "name": "LOVO",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "lovo",
+    "name": "LOVO",
+    "field": "use_cases_es",
+    "status": "PARCIAL(2/5)",
+    "detail": ""
+  },
+  {
+    "slug": "lumana",
+    "name": "Lumana",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "lumi",
+    "name": "Lumi",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "lumiere-3d",
+    "name": "Lumiere 3D",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "lutra-ai",
+    "name": "Lutra AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "lyzr",
+    "name": "Lyzr Agent Studio",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "magic-hour-ai",
+    "name": "Magic Hour AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "magic-school-ai",
+    "name": "Magic School AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "magic-studio",
+    "name": "Magic Studio",
+    "field": "features_es",
+    "status": "FORMATO_STRINGIFY",
+    "detail": ""
+  },
+  {
+    "slug": "magic-type-ai",
+    "name": "Magic Type AI",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "magic-type-ai",
+    "name": "Magic Type AI",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "magiclight",
+    "name": "MagicLight",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "magicphotos",
+    "name": "MagicPhotos",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "magnific-ai",
+    "name": "Magnific AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "magnific-ai-image-generator",
+    "name": "Magnific AI Image Generator",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "mailmodo",
+    "name": "mailmodo",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "make",
+    "name": "Make",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "manus",
+    "name": "Manus",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "marketingblock-ai",
+    "name": "MarketingBlocks",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "markopolo",
+    "name": "Markopolo",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "markopolo",
+    "name": "Markopolo",
+    "field": "use_cases_es",
+    "status": "PARCIAL(2/5)",
+    "detail": ""
+  },
+  {
+    "slug": "marsai",
+    "name": "MarsX",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "marscode",
+    "name": "MarsCode",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "maxai",
+    "name": "MaxAI.me",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "mcp-showcase",
+    "name": "MCP Showcase",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "mem0",
+    "name": "Mem0",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "memegen-ai",
+    "name": "MemeGen AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "mental-models-ai",
+    "name": "Mental Models AI",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "meshy",
+    "name": "Meshy",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "metagpt",
+    "name": "MetaGPT",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "metagpt",
+    "name": "MetaGPT",
+    "field": "cons_es",
+    "status": "PARCIAL(2/3)",
+    "detail": ""
+  },
+  {
+    "slug": "metagpt",
+    "name": "MetaGPT",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "micro1",
+    "name": "micro1",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "microsoft-bing",
+    "name": "Microsoft Bing",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "microsoft-copilot",
+    "name": "Microsoft Copilot",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "microsoft-copilot",
+    "name": "Microsoft Copilot",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "microsoft-translator",
+    "name": "Microsoft Translator",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "microsoft-translator",
+    "name": "Microsoft Translator",
+    "field": "pros_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "microsoft-translator",
+    "name": "Microsoft Translator",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "microsoft-translator",
+    "name": "Microsoft Translator",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "midjourney",
+    "name": "Midjourney",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "mimica",
+    "name": "Mimica",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "mimica",
+    "name": "Mimica",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "mimicpc",
+    "name": "MimicPC",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "mindflow",
+    "name": "Mindflow",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "mindflow",
+    "name": "Mindflow",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "mindgrasp",
+    "name": "Mindgrasp AI",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "mindgrasp",
+    "name": "Mindgrasp AI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "mindgrasp",
+    "name": "Mindgrasp AI",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "mindra",
+    "name": "Mindra",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "mindsera",
+    "name": "Mindsera",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "mindverse",
+    "name": "Mindverse",
+    "field": "pros_es",
+    "status": "PARCIAL(2/4)",
+    "detail": ""
+  },
+  {
+    "slug": "mindverse",
+    "name": "Mindverse",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "mirai",
+    "name": "Mirai",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "miri",
+    "name": "MIRI",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "miro",
+    "name": "Miro",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "mirror",
+    "name": "Mirror",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "mixaudio",
+    "name": "MixAudio",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "mixaudio",
+    "name": "MixAudio",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "mixoio",
+    "name": "Mixo",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "mixus",
+    "name": "Mixus",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "mixus",
+    "name": "Mixus",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "mixus",
+    "name": "Mixus",
+    "field": "use_cases_es",
+    "status": "PARCIAL(2/5)",
+    "detail": ""
+  },
+  {
+    "slug": "moda",
+    "name": "Moda",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "moderne",
+    "name": "Moderne",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "molypix-ai",
+    "name": "MolyPix.AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "molypix-ai",
+    "name": "MolyPix.AI",
+    "field": "use_cases_es",
+    "status": "PARCIAL(2/5)",
+    "detail": ""
+  },
+  {
+    "slug": "momen",
+    "name": "Momen",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "momen",
+    "name": "Momen",
+    "field": "cons_es",
+    "status": "PARCIAL(2/3)",
+    "detail": ""
+  },
+  {
+    "slug": "momen",
+    "name": "Momen",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "momentic",
+    "name": "Momentic",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "momentic",
+    "name": "Momentic",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "monica",
+    "name": "Monica",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "moonbeam",
+    "name": "Moonbeam",
+    "field": "pros_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "moonhub",
+    "name": "Moonhub",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "moonhub",
+    "name": "Moonhub",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "moonshot-ai",
+    "name": "Moonshot AI",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "moonshot-ai",
+    "name": "Moonshot AI",
+    "field": "cons_es",
+    "status": "PARCIAL(1/3)",
+    "detail": ""
+  },
+  {
+    "slug": "moosend",
+    "name": "Moosend",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "motiff",
+    "name": "Motiff",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "mulerun",
+    "name": "MuleRun",
+    "field": "features_es",
+    "status": "INCOMPLETO(5/10)",
+    "detail": ""
+  },
+  {
+    "slug": "mumble-note",
+    "name": "Mumble Note",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "mumble-note",
+    "name": "Mumble Note",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "mumble-note",
+    "name": "Mumble Note",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "murmurcast",
+    "name": "MurmurCast",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/11)",
+    "detail": ""
+  },
+  {
+    "slug": "musicfy",
+    "name": "Musicfy",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "musicfy",
+    "name": "Musicfy",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "muze-ai",
+    "name": "Muze AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "mymap-ai",
+    "name": "MyMap AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/11)",
+    "detail": ""
+  },
+  {
+    "slug": "mymap-ai",
+    "name": "MyMap AI",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "mymemo-ai",
+    "name": "MyMemo AI",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "mymemo-ai",
+    "name": "MyMemo AI",
+    "field": "use_cases_es",
+    "status": "PARCIAL(2/5)",
+    "detail": ""
+  },
+  {
+    "slug": "namecheap-logo-maker",
+    "name": "Namecheap Logo Maker",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "namelix",
+    "name": "Namelix",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "nametastic",
+    "name": "Nametastic",
+    "field": "cons_es",
+    "status": "INCOMPLETO(2/3)",
+    "detail": ""
+  },
+  {
+    "slug": "namy-ai",
+    "name": "Namy.ai",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "nanaimage",
+    "name": "NanaImage",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "nanaimage",
+    "name": "NanaImage",
+    "field": "cons_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "nanonets",
+    "name": "Nanonets",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "natix-network",
+    "name": "Natix Network",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "natix-network",
+    "name": "Natix Network",
+    "field": "pros_es",
+    "status": "PARCIAL(2/4)",
+    "detail": ""
+  },
+  {
+    "slug": "natix-network",
+    "name": "Natix Network",
+    "field": "cons_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "natix-network",
+    "name": "Natix Network",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "navina",
+    "name": "Navina",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "network-ai",
+    "name": "NetworkAI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "neurons-ai",
+    "name": "Neurons AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "nightcafe-studio",
+    "name": "NightCafe Studio",
+    "field": "features_es",
+    "status": "INCOMPLETO(6/10)",
+    "detail": ""
+  },
+  {
+    "slug": "nimbalyst",
+    "name": "Nimbalyst",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "nimbalyst",
+    "name": "Nimbalyst",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "nimbalyst",
+    "name": "Nimbalyst",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "ninja-ai",
+    "name": "Ninja AI",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "niomake",
+    "name": "Niomake",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "niomake",
+    "name": "Niomake",
+    "field": "pros_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "niomake",
+    "name": "Niomake",
+    "field": "cons_es",
+    "status": "PARCIAL(1/2)",
+    "detail": ""
+  },
+  {
+    "slug": "niomake",
+    "name": "Niomake",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "noah",
+    "name": "Noah",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "nominal",
+    "name": "Nominal",
+    "field": "cons_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "noodle-seed",
+    "name": "Noodle Seed",
+    "field": "pros_es",
+    "status": "PARCIAL(1/5)",
+    "detail": ""
+  },
+  {
+    "slug": "noteithub",
+    "name": "Noteithub",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "notta",
+    "name": "Notta",
+    "field": "features_es",
+    "status": "INCOMPLETO(9/10)",
+    "detail": ""
+  },
+  {
+    "slug": "numeric",
+    "name": "Numeric",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "odysseygpt",
+    "name": "OdysseyGPT",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "odysseygpt",
+    "name": "OdysseyGPT",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "odysseygpt",
+    "name": "OdysseyGPT",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "offrs",
+    "name": "Offrs",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "offrs",
+    "name": "Offrs",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "one-ai",
+    "name": "One AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "one-ai",
+    "name": "One AI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "one-photo-raw",
+    "name": "ON1 Photo RAW",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "one-photo-raw",
+    "name": "ON1 Photo RAW",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "onereach-ai",
+    "name": "OneReach.ai",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "onlook",
+    "name": "Onlook",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "onlook",
+    "name": "Onlook",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "openart",
+    "name": "OpenArt",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/6)",
+    "detail": ""
+  },
+  {
+    "slug": "openclaw",
+    "name": "OpenClaw",
+    "field": "pros_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "openclaw",
+    "name": "OpenClaw",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "openclaw",
+    "name": "OpenClaw",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "openowl",
+    "name": "OpenOwl",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "openowl",
+    "name": "OpenOwl",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "originalityai",
+    "name": "Originality.AI",
+    "field": "features_es",
+    "status": "PARCIAL(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "originalityai",
+    "name": "Originality.AI",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "originalityai",
+    "name": "Originality.AI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "otio-ai",
+    "name": "Otio AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "otter-ai",
+    "name": "Otter.ai",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "otter-ai",
+    "name": "Otter.ai",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "outread",
+    "name": "Outread",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "overallgpt",
+    "name": "OverallGPT",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "overallgpt",
+    "name": "OverallGPT",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "overchat-ai",
+    "name": "Overchat AI",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "overjet",
+    "name": "Overjet",
+    "field": "features_es",
+    "status": "INCOMPLETO(7/10)",
+    "detail": ""
+  },
+  {
+    "slug": "ovren",
+    "name": "Ovren",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "painnt",
+    "name": "Painnt",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "paintitai",
+    "name": "Paintit",
+    "field": "pros_es",
+    "status": "PARCIAL(1/5)",
+    "detail": ""
+  },
+  {
+    "slug": "paintitai",
+    "name": "Paintit",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "pantera-deals",
+    "name": "Pantera Deals",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "paperbrain",
+    "name": "PaperBrain",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "paperbrain",
+    "name": "PaperBrain",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "parabola",
+    "name": "Parabola",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "paradox",
+    "name": "Paradox",
+    "field": "features_es",
+    "status": "INCOMPLETO(9/10)",
+    "detail": ""
+  },
+  {
+    "slug": "paraflow",
+    "name": "Paraflow",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "paraphraser-io",
+    "name": "Paraphraser.io",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "parliant-ai",
+    "name": "Parliant.AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "parliant-ai",
+    "name": "Parliant.AI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "parspec",
+    "name": "Parspec",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "pathfinder",
+    "name": "Pathfinder",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "pathfinder",
+    "name": "Pathfinder",
+    "field": "pros_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "pathfinder",
+    "name": "Pathfinder",
+    "field": "cons_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "patlytics",
+    "name": "Patlytics",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "patlytics",
+    "name": "Patlytics",
+    "field": "use_cases_es",
+    "status": "PARCIAL(2/5)",
+    "detail": ""
+  },
+  {
+    "slug": "patterned-ai",
+    "name": "Patterned AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "paxton-ai",
+    "name": "Paxton AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "pdf-flex",
+    "name": "PDF Flex",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "pdnob-image-translator",
+    "name": "PDNob Image Translator",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "pdnob-image-translator",
+    "name": "PDNob Image Translator",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "penguinbot",
+    "name": "PenguinBot",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "penguinbot",
+    "name": "PenguinBot",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "penguinbot",
+    "name": "PenguinBot",
+    "field": "use_cases_es",
+    "status": "PARCIAL(2/5)",
+    "detail": ""
+  },
+  {
+    "slug": "perfectessaywriterai",
+    "name": "PerfectEssayWriter",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "perfectessaywriterai",
+    "name": "PerfectEssayWriter",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "perfectgift",
+    "name": "PerfectGift",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "perso-ai",
+    "name": "Perso AI",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "perso-ai",
+    "name": "Perso AI",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "personalai",
+    "name": "Personal AI",
+    "field": "features_es",
+    "status": "FORMATO_STRINGIFY",
+    "detail": ""
+  },
+  {
+    "slug": "photo-ai-",
+    "name": "Photo AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "photomath",
+    "name": "Photomath",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "photomath",
+    "name": "Photomath",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "photomath",
+    "name": "Photomath",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "phototagai",
+    "name": "PhotoTag.ai",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "picma-studio",
+    "name": "PicMa Studio",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "picsart",
+    "name": "Picsart",
+    "field": "features_es",
+    "status": "INCOMPLETO(6/11)",
+    "detail": ""
+  },
+  {
+    "slug": "pie",
+    "name": "Pie",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "pika",
+    "name": "Pika",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "pine-ai",
+    "name": "Pine AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "pingprompt",
+    "name": "PingPrompt",
+    "field": "features_es",
+    "status": "INCOMPLETO(5/10)",
+    "detail": ""
+  },
+  {
+    "slug": "pingprompt",
+    "name": "PingPrompt",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "pingprompt",
+    "name": "PingPrompt",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "pitch-monster",
+    "name": "Pitch Monster",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "pitchbob-io",
+    "name": "PitchBob.io",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "pixelmotion",
+    "name": "PixelMotion",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "pixelmotion",
+    "name": "PixelMotion",
+    "field": "pros_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "pixelmotion",
+    "name": "PixelMotion",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "pixelmotion",
+    "name": "PixelMotion",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "pixero",
+    "name": "Pixero",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "pixite",
+    "name": "Pixite",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "pixite",
+    "name": "Pixite",
+    "field": "pros_es",
+    "status": "PARCIAL(2/4)",
+    "detail": ""
+  },
+  {
+    "slug": "pixlr",
+    "name": "Pixlr: AI-Powered Editor",
+    "field": "features_es",
+    "status": "PARCIAL(9/10)",
+    "detail": ""
+  },
+  {
+    "slug": "pizi",
+    "name": "Pizi",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "plane",
+    "name": "Plane",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "playcode",
+    "name": "Playcode",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "playground-ai",
+    "name": "Playground AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "playground-ai",
+    "name": "Playground AI",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "playground-ai",
+    "name": "Playground AI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "playground-ai",
+    "name": "Playground AI",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "playht",
+    "name": "PlayHT",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "plot-factory",
+    "name": "Plot Factory",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/11)",
+    "detail": ""
+  },
+  {
+    "slug": "plot-factory",
+    "name": "Plot Factory",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "pollinations",
+    "name": "Pollinations",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "ponzu",
+    "name": "Ponzu",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "poptask",
+    "name": "PopTask",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "portfoliogpt",
+    "name": "PortfolioGPT",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "post-boost",
+    "name": "Post-Boost",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "postly",
+    "name": "Postly",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "postsam",
+    "name": "PostSam",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "postsam",
+    "name": "PostSam",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "postsyncer",
+    "name": "PostSyncer",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "postsyncer",
+    "name": "PostSyncer",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "powder",
+    "name": "Powder",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "powerdirector",
+    "name": "PowerDirector",
+    "field": "use_cases_es",
+    "status": "PARCIAL(2/5)",
+    "detail": ""
+  },
+  {
+    "slug": "practalk",
+    "name": "PracTalk",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "praktika-ai",
+    "name": "Praktika",
+    "field": "pros_es",
+    "status": "PARCIAL(1/5)",
+    "detail": ""
+  },
+  {
+    "slug": "preswald",
+    "name": "Preswald",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "preswald",
+    "name": "Preswald",
+    "field": "use_cases_es",
+    "status": "PARCIAL(2/5)",
+    "detail": ""
+  },
+  {
+    "slug": "prisma",
+    "name": "Prisma",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "productai",
+    "name": "ProductAI",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "productbot",
+    "name": "ProductBot",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "project-mirage",
+    "name": "Project Mirage",
+    "field": "features_es",
+    "status": "INCOMPLETO(9/11)",
+    "detail": ""
+  },
+  {
+    "slug": "prompt-security",
+    "name": "Prompt Security",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "promptbase",
+    "name": "PromptBase",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "promptcompose",
+    "name": "PromptCompose",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "promptdriveai",
+    "name": "PromptDrive.ai",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "promptomania",
+    "name": "Promptomania",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "prophet-security",
+    "name": "Prophet Security",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "proposal-genie",
+    "name": "Proposal Genie",
+    "field": "target_audience_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "protectai",
+    "name": "ProtectAI",
+    "field": "features_es",
+    "status": "PARCIAL(5/8)",
+    "detail": ""
+  },
+  {
+    "slug": "publicai",
+    "name": "PublicAI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "qashboard",
+    "name": "QashBoard",
+    "field": "features_es",
+    "status": "INCOMPLETO(5/10)",
+    "detail": ""
+  },
+  {
+    "slug": "qashboard",
+    "name": "QashBoard",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "qualgent",
+    "name": "QualGent",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "questas",
+    "name": "Questas",
+    "field": "features_es",
+    "status": "FORMATO_STRINGIFY",
+    "detail": ""
+  },
+  {
+    "slug": "quickmagic",
+    "name": "QuickMagic",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "quickmagic",
+    "name": "QuickMagic",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "quickmagic",
+    "name": "QuickMagic",
+    "field": "use_cases_es",
+    "status": "PARCIAL(2/5)",
+    "detail": ""
+  },
+  {
+    "slug": "quilter",
+    "name": "Quilter",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "quilter",
+    "name": "Quilter",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "quizgecko",
+    "name": "Quizgecko",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "quizgecko",
+    "name": "Quizgecko",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "qusoai",
+    "name": "quso.ai",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "qusoai",
+    "name": "quso.ai",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "rebeccai",
+    "name": "RebeccAI",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "recall",
+    "name": "Recall",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "recapext",
+    "name": "Recapext",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "recapext",
+    "name": "Recapext",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "reccloud",
+    "name": "RecCloud",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "reclaim",
+    "name": "Reclaim",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "regie",
+    "name": "Regie",
+    "field": "features_es",
+    "status": "PARCIAL(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "rehearsenow",
+    "name": "RehearseNow",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "rehearsenow",
+    "name": "RehearseNow",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "rehearsenow",
+    "name": "RehearseNow",
+    "field": "cons_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "rehearsenow",
+    "name": "RehearseNow",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "reimagine-home",
+    "name": "REimagine Home",
+    "field": "features_es",
+    "status": "INCOMPLETO(5/10)",
+    "detail": ""
+  },
+  {
+    "slug": "relativity",
+    "name": "Relativity",
+    "field": "features_es",
+    "status": "FORMATO_STRINGIFY",
+    "detail": ""
+  },
+  {
+    "slug": "renamer-ai",
+    "name": "Renamer.ai",
+    "field": "features_es",
+    "status": "INCOMPLETO(9/10)",
+    "detail": ""
+  },
+  {
+    "slug": "replicate",
+    "name": "Replicate",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "replicate",
+    "name": "Replicate",
+    "field": "pros_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "replicate",
+    "name": "Replicate",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "replika",
+    "name": "Replika",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/12)",
+    "detail": ""
+  },
+  {
+    "slug": "replit",
+    "name": "Replit",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "repoclip",
+    "name": "RepoClip",
+    "field": "features_es",
+    "status": "FORMATO_STRINGIFY",
+    "detail": ""
+  },
+  {
+    "slug": "repoclip",
+    "name": "RepoClip",
+    "field": "cons_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "repoclip",
+    "name": "RepoClip",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "reshot-ai",
+    "name": "Reshot AI",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "reshot-ai",
+    "name": "Reshot AI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "reshot-ai",
+    "name": "Reshot AI",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "resumecoach",
+    "name": "ResumeCoach",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "resumecoach",
+    "name": "ResumeCoach",
+    "field": "pros_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "resumetrick",
+    "name": "ResumeTrick",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "resumetrick",
+    "name": "ResumeTrick",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "resumetrick",
+    "name": "ResumeTrick",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "resumetrick",
+    "name": "ResumeTrick",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "rewarxstudio",
+    "name": "RewarxStudio",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "riffusion",
+    "name": "Riffusion",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/15)",
+    "detail": ""
+  },
+  {
+    "slug": "robopost-ai",
+    "name": "Robopost AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(5/10)",
+    "detail": ""
+  },
+  {
+    "slug": "rodin",
+    "name": "Rodin",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "rodin",
+    "name": "Rodin",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "rok-solution",
+    "name": "ROK Solution",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "rok-solution",
+    "name": "ROK Solution",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "rok-solution",
+    "name": "ROK Solution",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "roomgpt",
+    "name": "RoomGPT",
+    "field": "features_es",
+    "status": "INCOMPLETO(7/10)",
+    "detail": ""
+  },
+  {
+    "slug": "rose-ai",
+    "name": "Rose AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "rows-ai",
+    "name": "Rows AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "runware",
+    "name": "Runware",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "runway",
+    "name": "Runway",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "rytr",
+    "name": "Rytr",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "rytr",
+    "name": "Rytr",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "salescred-pro",
+    "name": "SalesCred PRO",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "salescred-pro",
+    "name": "SalesCred PRO",
+    "field": "pros_es",
+    "status": "PARCIAL(2/4)",
+    "detail": ""
+  },
+  {
+    "slug": "salescred-pro",
+    "name": "SalesCred PRO",
+    "field": "use_cases_es",
+    "status": "PARCIAL(1/5)",
+    "detail": ""
+  },
+  {
+    "slug": "salesforce-ai",
+    "name": "Salesforce AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "salestarget-ai",
+    "name": "SalesTarget.ai",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "salestarget-ai",
+    "name": "SalesTarget.ai",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "salestarget-ai",
+    "name": "SalesTarget.ai",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "salestarget-ai",
+    "name": "SalesTarget.ai",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "sapien",
+    "name": "Sapien",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "scite",
+    "name": "Scite",
+    "field": "features_es",
+    "status": "INCOMPLETO(7/10)",
+    "detail": ""
+  },
+  {
+    "slug": "scottie",
+    "name": "Scottie",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "scribble-diffusion",
+    "name": "Scribble Diffusion",
+    "field": "features_es",
+    "status": "INCOMPLETO(7/10)",
+    "detail": ""
+  },
+  {
+    "slug": "seaart",
+    "name": "SeaArt AI",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "seaart",
+    "name": "SeaArt AI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "seaart",
+    "name": "SeaArt AI",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "sellerpic",
+    "name": "SellerPic",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "semrush-advertising-toolkit",
+    "name": "Semrush Advertising Toolkit",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "semrush-advertising-toolkit",
+    "name": "Semrush Advertising Toolkit",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "semrush-advertising-toolkit",
+    "name": "Semrush Advertising Toolkit",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "semrush-ai-visibility-toolkit",
+    "name": "Semrush AI Visibility Toolkit",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "semrush-content-toolkit",
+    "name": "Semrush Content Toolkit",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "semrush-content-toolkit",
+    "name": "Semrush Content Toolkit",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "semrush-content-toolkit",
+    "name": "Semrush Content Toolkit",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "semrush-one",
+    "name": "Semrush One",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "semrush-one",
+    "name": "Semrush One",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "seo-gpt",
+    "name": "SEO GPT",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "seowritex",
+    "name": "SEOWriteX",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "sferal",
+    "name": "Sferal",
+    "field": "pros_es",
+    "status": "PARCIAL(1/5)",
+    "detail": ""
+  },
+  {
+    "slug": "shakespeare",
+    "name": "Shakespeare",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "shakespeare",
+    "name": "Shakespeare",
+    "field": "cons_es",
+    "status": "PARCIAL(1/3)",
+    "detail": ""
+  },
+  {
+    "slug": "shakespeare",
+    "name": "Shakespeare",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "sheetai-app",
+    "name": "SheetAI.app",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "sheetai-app",
+    "name": "SheetAI.app",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "sheetai-app",
+    "name": "SheetAI.app",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "shipixen",
+    "name": "Shipixen",
+    "field": "features_es",
+    "status": "FORMATO_STRINGIFY",
+    "detail": ""
+  },
+  {
+    "slug": "shipixen",
+    "name": "Shipixen",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "shipixen",
+    "name": "Shipixen",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "shopify",
+    "name": "Shopify",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "shopify",
+    "name": "Shopify",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "shortmake",
+    "name": "ShortMake",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "shorts-generator",
+    "name": "Shorts Generator",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "shortwave",
+    "name": "Shortwave",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "shortwave",
+    "name": "Shortwave",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "shuffll",
+    "name": "Shuffll",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "shuffll",
+    "name": "Shuffll",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/7)",
+    "detail": ""
+  },
+  {
+    "slug": "sibyl-ai",
+    "name": "Sibyl AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "sibyl-ai",
+    "name": "Sibyl AI",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "sierra",
+    "name": "Sierra",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "sierra",
+    "name": "Sierra",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "sigma-ai-browser",
+    "name": "Sigma AI Browser",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "sigma-ai-browser",
+    "name": "Sigma AI Browser",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/4)",
+    "detail": ""
+  },
+  {
+    "slug": "simcam",
+    "name": "SimCam",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "similar-video",
+    "name": "Similar video",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "simplified",
+    "name": "Simplified",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "simplified",
+    "name": "Simplified",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "siteexplainer",
+    "name": "SiteExplainer",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "siteline",
+    "name": "Siteline",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "slazzer",
+    "name": "Slazzer",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "slideteam-ai-presentation-generator",
+    "name": "SlideTeam AI Presentation Generator",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "sloyd",
+    "name": "Sloyd",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "smart-clerk",
+    "name": "Smart Clerk",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "smart-targeting",
+    "name": "Smart Targeting",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "smartsheet",
+    "name": "Smartsheet",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "smartstudi-sidebar",
+    "name": "SmartStudi Sidebar",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "smartstudi-sidebar",
+    "name": "SmartStudi Sidebar",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "smodin",
+    "name": "Smodin",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/11)",
+    "detail": ""
+  },
+  {
+    "slug": "snapheadshots",
+    "name": "SnapHeadshots",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "snapheadshots",
+    "name": "SnapHeadshots",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "snapheadshots",
+    "name": "SnapHeadshots",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "social-catfish-reverse-image-search",
+    "name": "Social Catfish Reverse Image Search",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "socialbee",
+    "name": "SocialBee",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "socialbee",
+    "name": "SocialBee",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "socratic-by-google",
+    "name": "Socratic by Google",
+    "field": "pros_es",
+    "status": "PARCIAL(3/4)",
+    "detail": ""
+  },
+  {
+    "slug": "socratic-by-google",
+    "name": "Socratic by Google",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "sofabrain",
+    "name": "SofaBrain",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "softr",
+    "name": "Softr",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "solda-ai",
+    "name": "Solda AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(10/11)",
+    "detail": ""
+  },
+  {
+    "slug": "solid",
+    "name": "Solid",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "solvely",
+    "name": "Solvely",
+    "field": "features_es",
+    "status": "INCOMPLETO(5/10)",
+    "detail": ""
+  },
+  {
+    "slug": "soniox-speech-to-text",
+    "name": "Soniox Speech-to-Text",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "soroco",
+    "name": "Soroco",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "speaktor",
+    "name": "Speaktor",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "speechify",
+    "name": "Speechify Studio - AI Voice Generator",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "spellbook",
+    "name": "Spellbook",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/12)",
+    "detail": ""
+  },
+  {
+    "slug": "spikes-studio",
+    "name": "Spikes Studio",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "spiritme",
+    "name": "Spiritme",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/15)",
+    "detail": ""
+  },
+  {
+    "slug": "spiritme",
+    "name": "Spiritme",
+    "field": "pros_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "spiritme",
+    "name": "Spiritme",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "spoke",
+    "name": "Spoke.ai",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "spotter-studio",
+    "name": "Spotter Studio",
+    "field": "cons_es",
+    "status": "PARCIAL(1/3)",
+    "detail": ""
+  },
+  {
+    "slug": "spotter-studio",
+    "name": "Spotter Studio",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "squirrly-seo",
+    "name": "Squirrly SEO",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "squirrly-seo",
+    "name": "Squirrly SEO",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "stability",
+    "name": "Stability",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "stable-diffusion",
+    "name": "Stable Diffusion",
+    "field": "features_es",
+    "status": "INCOMPLETO(6/10)",
+    "detail": ""
+  },
+  {
+    "slug": "stammer",
+    "name": "Stammer",
+    "field": "cons_es",
+    "status": "PARCIAL(1/3)",
+    "detail": ""
+  },
+  {
+    "slug": "stammer",
+    "name": "Stammer",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "stealthmole",
+    "name": "StealthMole",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "stimuler",
+    "name": "Stimuler",
+    "field": "features_es",
+    "status": "INCOMPLETO(12/15)",
+    "detail": ""
+  },
+  {
+    "slug": "stormy",
+    "name": "Stormy",
+    "field": "features_es",
+    "status": "FORMATO_STRINGIFY",
+    "detail": ""
+  },
+  {
+    "slug": "straico",
+    "name": "Straico",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "stratupai",
+    "name": "Stratup.ai",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "streamalive",
+    "name": "StreamAlive",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "sully-ai",
+    "name": "Sully AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "summify",
+    "name": "Summify",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "suno",
+    "name": "Suno",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "super-ai",
+    "name": "super.AI",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "super-ai",
+    "name": "super.AI",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "super-ai",
+    "name": "super.AI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "superapp",
+    "name": "Superapp",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "superflows",
+    "name": "Superflows",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "superhuman",
+    "name": "Superhuman",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "superintelligent",
+    "name": "Superintelligent",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "superx",
+    "name": "SuperX",
+    "field": "pros_es",
+    "status": "PARCIAL(1/5)",
+    "detail": ""
+  },
+  {
+    "slug": "superx",
+    "name": "SuperX",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "superx",
+    "name": "SuperX",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "surething",
+    "name": "SureThing",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/12)",
+    "detail": ""
+  },
+  {
+    "slug": "syllaby",
+    "name": "Syllaby",
+    "field": "features_es",
+    "status": "FORMATO_STRINGIFY",
+    "detail": ""
+  },
+  {
+    "slug": "synthesia",
+    "name": "Synthesia",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "synthesia",
+    "name": "Synthesia",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "synthesia",
+    "name": "Synthesia",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "synthesia",
+    "name": "Synthesia",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "synthesys-x",
+    "name": "Synthesys",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "systran",
+    "name": "SYSTRAN",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "tabnine",
+    "name": "Tabnine",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "taggy",
+    "name": "Taggy",
+    "field": "cons_es",
+    "status": "PARCIAL(1/3)",
+    "detail": ""
+  },
+  {
+    "slug": "taggy",
+    "name": "Taggy",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "talefy",
+    "name": "Talefy",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "talk-to-dai",
+    "name": "talk to dai",
+    "field": "features_es",
+    "status": "PARCIAL(3/8)",
+    "detail": ""
+  },
+  {
+    "slug": "talkpal",
+    "name": "TalkPal",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "talkpal",
+    "name": "TalkPal",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "talkpal",
+    "name": "TalkPal",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "tambo-ai",
+    "name": "tambo-ai",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "tangia",
+    "name": "Tangia",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "tarotap",
+    "name": "Tarotap",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "taxgpt",
+    "name": "TaxGPT",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "teachable-machine",
+    "name": "Teachable Machine",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "teal-resume-builder",
+    "name": "Teal Resume Builder",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "tely-ai",
+    "name": "Tely AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "template-net",
+    "name": "Template.net",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "template-net",
+    "name": "Template.net",
+    "field": "pros_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "template-net",
+    "name": "Template.net",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "terrakotta",
+    "name": "Terrakotta",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "text2sql",
+    "name": "Text2SQL",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "the-brief",
+    "name": "The Brief",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "theb-ai",
+    "name": "TheB.AI",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "theb-ai",
+    "name": "TheB.AI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "theb-ai",
+    "name": "TheB.AI",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "thoughtly",
+    "name": "Thoughtly",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "thoughtly",
+    "name": "Thoughtly",
+    "field": "pros_es",
+    "status": "PARCIAL(2/4)",
+    "detail": ""
+  },
+  {
+    "slug": "thumbnailai",
+    "name": "ThumbnailAI",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "timelaps",
+    "name": "Timelaps",
+    "field": "features_es",
+    "status": "INCOMPLETO(10/11)",
+    "detail": ""
+  },
+  {
+    "slug": "timelaps",
+    "name": "Timelaps",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "timeos",
+    "name": "timeOS",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "timeos",
+    "name": "timeOS",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "tldv",
+    "name": "tl;dv",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "together-ai",
+    "name": "Together AI",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "together-ai",
+    "name": "Together AI",
+    "field": "use_cases_es",
+    "status": "PARCIAL(2/5)",
+    "detail": ""
+  },
+  {
+    "slug": "tollbit",
+    "name": "TollBit",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "top-vs-best",
+    "name": "Top VS Best",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "topaz-labs",
+    "name": "Topaz Labs",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "topview-ai",
+    "name": "Topview AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "topview-ai",
+    "name": "Topview AI",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "trace",
+    "name": "Trace",
+    "field": "target_audience_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "trade-ideas",
+    "name": "Trade Ideas",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "trading-literacy",
+    "name": "Trading Literacy",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "transcriptik",
+    "name": "Transcriptik",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "transcriptlol",
+    "name": "Transcript.LOL",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "transcriptlol",
+    "name": "Transcript.LOL",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "transcriptlol",
+    "name": "Transcript.LOL",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "travel-plan-ai",
+    "name": "Travel Plan AI",
+    "field": "features_es",
+    "status": "FORMATO_STRINGIFY",
+    "detail": ""
+  },
+  {
+    "slug": "traycer",
+    "name": "Traycer",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "trello",
+    "name": "Trello",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "trigify",
+    "name": "Trigify",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "trint",
+    "name": "Trint",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "trint",
+    "name": "Trint",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "tripo-ai",
+    "name": "Tripo AI",
+    "field": "use_cases_es",
+    "status": "PARCIAL(1/5)",
+    "detail": ""
+  },
+  {
+    "slug": "trupeer",
+    "name": "Trupeer",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "tubemagic",
+    "name": "TubeMagic",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "turboscribe",
+    "name": "TurboScribe",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/11)",
+    "detail": ""
+  },
+  {
+    "slug": "turncage",
+    "name": "TurnCage",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "turnitin",
+    "name": "Turnitin",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "tutorai",
+    "name": "TutorAI",
+    "field": "features_es",
+    "status": "FORMATO_STRINGIFY",
+    "detail": ""
+  },
+  {
+    "slug": "typeface",
+    "name": "Typeface",
+    "field": "features_es",
+    "status": "INCOMPLETO(9/10)",
+    "detail": ""
+  },
+  {
+    "slug": "typeface",
+    "name": "Typeface",
+    "field": "pros_es",
+    "status": "PARCIAL(2/4)",
+    "detail": ""
+  },
+  {
+    "slug": "typeface",
+    "name": "Typeface",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "typeface",
+    "name": "Typeface",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "undetectable-chatgpt-chrome-extension",
+    "name": "Undetectable ChatGPT Chrome Extension",
+    "field": "features_es",
+    "status": "PARCIAL(9/10)",
+    "detail": ""
+  },
+  {
+    "slug": "unifab-video-enhancer",
+    "name": "UniFab Video Enhancer",
+    "field": "pros_es",
+    "status": "PARCIAL(3/4)",
+    "detail": ""
+  },
+  {
+    "slug": "unifab-video-enhancer",
+    "name": "UniFab Video Enhancer",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "unifab-video-enhancer",
+    "name": "UniFab Video Enhancer",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "unreal-speech",
+    "name": "Unreal Speech",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "unriddle",
+    "name": "Unriddle",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "unriddle",
+    "name": "Unriddle",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "upsynth",
+    "name": "UpSynth",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "upwin",
+    "name": "UpWin",
+    "field": "features_es",
+    "status": "FORMATO_STRINGIFY",
+    "detail": ""
+  },
+  {
+    "slug": "usemotion",
+    "name": "Motion",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "usemotion",
+    "name": "Motion",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "usemotion",
+    "name": "Motion",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/6)",
+    "detail": ""
+  },
+  {
+    "slug": "vacay",
+    "name": "Vacay",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "validator-ai",
+    "name": "Validator AI",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "vance-video-ai",
+    "name": "Vance Video AI",
+    "field": "cons_es",
+    "status": "PARCIAL(1/2)",
+    "detail": ""
+  },
+  {
+    "slug": "vapi",
+    "name": "Vapi",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "vectorize",
+    "name": "Vectorize",
+    "field": "features_es",
+    "status": "FORMATO_STRINGIFY",
+    "detail": ""
+  },
+  {
+    "slug": "vectorshift",
+    "name": "VectorShift",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "vectorshift",
+    "name": "VectorShift",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "vectorshift",
+    "name": "VectorShift",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "velona",
+    "name": "Velona",
+    "field": "features_es",
+    "status": "PARCIAL(5/8)",
+    "detail": ""
+  },
+  {
+    "slug": "vertech-academy",
+    "name": "Vertech Academy",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "vetted",
+    "name": "Vetted",
+    "field": "features_es",
+    "status": "FORMATO_STRINGIFY",
+    "detail": ""
+  },
+  {
+    "slug": "vibeo",
+    "name": "Vibeo",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "vid-ai",
+    "name": "Vid.AI",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "vidau",
+    "name": "VidAU",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "video-candy",
+    "name": "Video Candy",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "video-candy",
+    "name": "Video Candy",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "video-candy",
+    "name": "Video Candy",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "videogen",
+    "name": "VideoGen",
+    "field": "target_audience_es",
+    "status": "PENDIENTE",
+    "detail": ""
+  },
+  {
+    "slug": "videogen",
+    "name": "VideoGen",
+    "field": "features_es",
+    "status": "INCOMPLETO(9/10)",
+    "detail": ""
+  },
+  {
+    "slug": "videoideas-ai",
+    "name": "VideoIdeas.ai",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "vidflux-ai",
+    "name": "vidflux.ai",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "vidflux-ai",
+    "name": "vidflux.ai",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "vidiq",
+    "name": "vidIQ",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "vidmage",
+    "name": "VidMage",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "vidmage",
+    "name": "VidMage",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "vidnoz",
+    "name": "Vidnoz",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "vidu-ai",
+    "name": "Vidu AI",
+    "field": "features_es",
+    "status": "PARCIAL(9/10)",
+    "detail": ""
+  },
+  {
+    "slug": "viggle",
+    "name": "Viggle AI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "viktor",
+    "name": "Viktor",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "vimeo-ai",
+    "name": "Vimeo AI",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "vimerse-studio",
+    "name": "Vimerse Studio",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "vimi",
+    "name": "Vimi",
+    "field": "features_es",
+    "status": "INCOMPLETO(5/10)",
+    "detail": ""
+  },
+  {
+    "slug": "vimi",
+    "name": "Vimi",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "vimi",
+    "name": "Vimi",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "viralmoment",
+    "name": "ViralMoment",
+    "field": "cons_es",
+    "status": "PARCIAL(1/3)",
+    "detail": ""
+  },
+  {
+    "slug": "virtual-house-flip",
+    "name": "Virtual House Flip",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "virtual-house-flip",
+    "name": "Virtual House Flip",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "virtual-house-flip",
+    "name": "Virtual House Flip",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "virtual-staging-ai",
+    "name": "Virtual Staging AI",
+    "field": "use_cases_es",
+    "status": "PARCIAL(3/5)",
+    "detail": ""
+  },
+  {
+    "slug": "visenze",
+    "name": "ViSenze",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "visual-translate",
+    "name": "Visual Translate",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "vivagoai",
+    "name": "vivago.ai",
+    "field": "features_es",
+    "status": "INCOMPLETO(6/12)",
+    "detail": ""
+  },
+  {
+    "slug": "viyou-ai",
+    "name": "Viyou AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(6/11)",
+    "detail": ""
+  },
+  {
+    "slug": "vmake",
+    "name": "Vmake",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "voctiv",
+    "name": "Voctiv",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "voctiv",
+    "name": "Voctiv",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "voctiv",
+    "name": "Voctiv",
+    "field": "use_cases_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "voiceappear",
+    "name": "VoiceAppear",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "voiceappear",
+    "name": "VoiceAppear",
+    "field": "cons_es",
+    "status": "PARCIAL(1/3)",
+    "detail": ""
+  },
+  {
+    "slug": "voiceappear",
+    "name": "VoiceAppear",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "vyro-ai",
+    "name": "Vyro AI",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "walletfinder-ai",
+    "name": "WalletFinder.ai",
+    "field": "pros_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "walletfinder-ai",
+    "name": "WalletFinder.ai",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "wan",
+    "name": "Wan",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "waydev",
+    "name": "Waydev",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/11)",
+    "detail": ""
+  },
+  {
+    "slug": "waydev",
+    "name": "Waydev",
+    "field": "pros_es",
+    "status": "PARCIAL(1/5)",
+    "detail": ""
+  },
+  {
+    "slug": "we-made-a-story",
+    "name": "We Made A Story",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "webbotify",
+    "name": "Webbotify",
+    "field": "use_cases_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "wegic",
+    "name": "Wegic",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "whacka",
+    "name": "Whacka",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "where-to",
+    "name": "Where To",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "whoop",
+    "name": "Whoop",
+    "field": "features_es",
+    "status": "PARCIAL(9/10)",
+    "detail": ""
+  },
+  {
+    "slug": "windsurf",
+    "name": "Windsurf",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "wisdomise",
+    "name": "Wisdomise",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "wix-logo-maker",
+    "name": "Wix Logo Maker",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "wix-logo-maker",
+    "name": "Wix Logo Maker",
+    "field": "pros_es",
+    "status": "PARCIAL(2/4)",
+    "detail": ""
+  },
+  {
+    "slug": "woebot-health",
+    "name": "Woebot Health",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "woebot-health",
+    "name": "Woebot Health",
+    "field": "pros_es",
+    "status": "PARCIAL(2/4)",
+    "detail": ""
+  },
+  {
+    "slug": "wonder-studio",
+    "name": "Wonder Studio",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "wondershare-virbo",
+    "name": "Wondershare Virbo",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "wordai",
+    "name": "WordAI",
+    "field": "features_es",
+    "status": "INCOMPLETO(6/11)",
+    "detail": ""
+  },
+  {
+    "slug": "wordsmith",
+    "name": "Wordsmith",
+    "field": "features_es",
+    "status": "PARCIAL(9/10)",
+    "detail": ""
+  },
+  {
+    "slug": "woxo-idea-to-videos",
+    "name": "WOXO - Idea to Videos",
+    "field": "pros_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "woxo-idea-to-videos",
+    "name": "WOXO - Idea to Videos",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "wpturbo",
+    "name": "WPTurbo",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "writehuman",
+    "name": "WriteHuman",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "writesonic",
+    "name": "Writesonic",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "writesonic",
+    "name": "Writesonic",
+    "field": "pros_es",
+    "status": "PARCIAL(1/4)",
+    "detail": ""
+  },
+  {
+    "slug": "writesonic",
+    "name": "Writesonic",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "wtf-does-this-company-do",
+    "name": "WTF Does This Company Do?",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "wuri",
+    "name": "Wuri",
+    "field": "use_cases_es",
+    "status": "PARCIAL(4/5)",
+    "detail": ""
+  },
+  {
+    "slug": "xano",
+    "name": "Xano",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "xeditai",
+    "name": "xeditai",
+    "field": "features_es",
+    "status": "INCOMPLETO(7/10)",
+    "detail": ""
+  },
+  {
+    "slug": "you",
+    "name": "You",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "youmind",
+    "name": "YouMind",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "your-next-store",
+    "name": "Your Next Store",
+    "field": "features_es",
+    "status": "INCOMPLETO(8/10)",
+    "detail": ""
+  },
+  {
+    "slug": "youtube-summarizer",
+    "name": "YouTube Summarizer",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "zapier",
+    "name": "Zapier",
+    "field": "features_es",
+    "status": "PARCIAL(7/8)",
+    "detail": ""
+  },
+  {
+    "slug": "zapier",
+    "name": "Zapier",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "zapt",
+    "name": "Zapt",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "zenai",
+    "name": "ZenAI",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "zencall-ai",
+    "name": "ZenCall.ai",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  },
+  {
+    "slug": "zencall-ai",
+    "name": "ZenCall.ai",
+    "field": "cons_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "zencall-ai",
+    "name": "ZenCall.ai",
+    "field": "use_cases_es",
+    "status": "COPIA_EN",
+    "detail": ""
+  },
+  {
+    "slug": "zenity",
+    "name": "Zenity",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "zepic",
+    "name": "Zepic",
+    "field": "use_cases_es",
+    "status": "PARCIAL(1/5)",
+    "detail": ""
+  },
+  {
+    "slug": "zing-coach",
+    "name": "Zing Coach",
+    "field": "features_es",
+    "status": "PARECE_EN",
+    "detail": ""
+  },
+  {
+    "slug": "zoho-sheet",
+    "name": "Zoho Sheet",
+    "field": "features_es",
+    "status": "INCOMPLETO(4/10)",
+    "detail": ""
+  },
+  {
+    "slug": "zylon",
+    "name": "Zylon",
+    "field": "features_es",
+    "status": "PARCIAL(6/8)",
+    "detail": ""
+  }
+]
