@@ -38,7 +38,7 @@ export async function POST(req: NextRequest) {
       headers: {
         'Authorization': `Bearer ${key}`,
         'Content-Type': 'application/json',
-        'HTTP-Referer': 'http://localhost:3100',
+        'HTTP-Referer': process.env.NEXT_PUBLIC_APP_URL ?? 'https://agentia.tools',
         'X-Title': 'agentia-tools-translate',
       },
       body: JSON.stringify({
