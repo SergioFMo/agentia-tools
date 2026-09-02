@@ -5,6 +5,7 @@ import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { LanguageProvider } from "@/lib/i18n";
+import CookieBanner from "@/components/cookie-banner";
 
 const inter = Inter({
   variable: "--font-sans",
@@ -68,6 +69,7 @@ export default function RootLayout({
             <Header />
             <main className="flex-1">{children}</main>
             <Footer />
+            <CookieBanner />
           </LanguageProvider>
         </TooltipProvider>
       </body>
