@@ -1,0 +1,796 @@
+# Auditoría de traducciones ES — 2026-09-02
+
+Total tools analizadas: **1398**
+
+Problemas totales: **1119** repartidos en **774** tools.
+
+## Resumen por campo
+
+| Campo | OK | PENDIENTE | COPIA_EN | PARECE_EN | PARCIAL | INCOMPLETO | STRINGIFY |
+|-------|----|-----------|----------|-----------|---------|------------|-----------|
+| tagline_es | 1387 | 0 | 1 | 0 | 0 | 0 | 0 |
+| description_es | 1398 | 0 | 0 | 0 | 0 | 0 | 0 |
+| long_description_es | 1325 | 0 | 0 | 0 | 0 | 0 | 0 |
+| best_for_es | 21 | 34 | 0 | 0 | 0 | 0 | 0 |
+| target_audience_es | 1320 | 5 | 0 | 0 | 0 | 0 | 0 |
+| features_es | 857 | 3 | 0 | 199 | 144 | 169 | 15 |
+| pros_es | 1216 | 3 | 92 | 19 | 60 | 2 | 0 |
+| cons_es | 1238 | 3 | 119 | 9 | 21 | 2 | 0 |
+| use_cases_es | 991 | 0 | 76 | 37 | 106 | 0 | 0 |
+
+## Listado completo de tools con problemas
+
+- **10Web** (`10web`): features_es: PARECE_EN
+- **2-b.ai** (`2-b-ai`): features_es: PARECE_EN
+- **Accio** (`accio-sourcing`): pros_es: PARCIAL(3/4) · cons_es: COPIA_EN · use_cases_es: PARCIAL(2/5)
+- **Accountabilabuddy** (`accountabilabuddy`): features_es: INCOMPLETO(4/10) · cons_es: PARCIAL(1/3)
+- **AdaL** (`adal`): best_for_es: PENDIENTE
+- **Adaptive Insights** (`adaptive-insights`): features_es: PARCIAL(7/8)
+- **Adobe Firefly** (`adobe-firefly`): features_es: PARECE_EN · pros_es: COPIA_EN · cons_es: COPIA_EN
+- **Adobe Photoshop** (`adobe-photoshop`): features_es: PARCIAL(7/8)
+- **Adobe Podcast** (`adobe-podcast`): cons_es: COPIA_EN · use_cases_es: PARCIAL(4/5)
+- **Adobe Premiere Pro** (`adobe-premiere-pro`): features_es: PARECE_EN
+- **AfterSession** (`aftersession`): pros_es: INCOMPLETO(4/5) · use_cases_es: PARCIAL(4/5)
+- **AgentGPT** (`agentgpt`): features_es: PARECE_EN · pros_es: PARECE_EN
+- **AI Credit Repair** (`ai-credit-repair`): features_es: INCOMPLETO(5/10)
+- **AI Email Writer** (`ai-email-writer`): pros_es: INCOMPLETO(5/6)
+- **AI Flashcard Maker by Coursebox** (`ai-flashcard-maker`): pros_es: PARCIAL(1/4) · use_cases_es: PARCIAL(4/5)
+- **AI Home Design** (`ai-home-design`): features_es: FORMATO_STRINGIFY
+- **AI HUB by Picsart** (`ai-hub`): features_es: INCOMPLETO(4/11)
+- **AI Invitation Generator** (`ai-invitation-generator`): features_es: PARECE_EN · pros_es: PARECE_EN · cons_es: PARECE_EN
+- **AI MSL** (`ai-msl`): best_for_es: PENDIENTE
+- **AI Photo Filter** (`ai-photo-filter`): features_es: PARCIAL(7/8)
+- **AI Prompt Library** (`ai-prompt-library`): features_es: INCOMPLETO(4/10)
+- **AI Quiz Generator by Coursebox** (`ai-quiz-generator`): features_es: PARECE_EN · pros_es: PARECE_EN · cons_es: PARCIAL(2/3) · use_cases_es: PARECE_EN
+- **AI Social Media Post Generator** (`ai-social-media-post-generator-or-semrush`): features_es: PARCIAL(7/8) · use_cases_es: PARCIAL(3/5)
+- **AI Song Maker** (`ai-song-maker`): features_es: INCOMPLETO(4/10) · pros_es: COPIA_EN · cons_es: COPIA_EN
+- **AI Text Humanizer** (`ai-text-humanizer`): features_es: INCOMPLETO(4/10)
+- **AI Video Course Generator by Coursebox** (`ai-video-course-generator`): features_es: PARCIAL(6/8)
+- **AIApply** (`aiapply`): features_es: PARECE_EN
+- **AIEASE** (`aiease`): use_cases_es: COPIA_EN
+- **AIJobs.ai** (`aijobs-ai`): features_es: PARCIAL(7/8)
+- **AI/ML API** (`aiml-api`): features_es: PARCIAL(7/8)
+- **Photo Editor AI** (`aiphotoeditor`): features_es: PARECE_EN
+- **Air** (`air`): cons_es: COPIA_EN · use_cases_es: PARCIAL(4/5)
+- **Airbook** (`airbook`): pros_es: COPIA_EN · cons_es: PARECE_EN · use_cases_es: COPIA_EN
+- **AirBrush AI Headshots** (`airbrush-ai-headshots`): features_es: INCOMPLETO(8/10)
+- **Akkio** (`akkio`): features_es: PARECE_EN
+- **Akool** (`akool`): tagline_es: COPIA_EN · features_es: PENDIENTE · pros_es: PENDIENTE · cons_es: PENDIENTE
+- **alphaAI Capital** (`alphaai-capital`): features_es: INCOMPLETO(5/10)
+- **Amazon Sage Maker** (`amazon-sage-maker`): features_es: PARCIAL(6/8)
+- **Amazon Translate** (`amazon-translate`): pros_es: COPIA_EN · cons_es: PARCIAL(2/3) · use_cases_es: PARCIAL(3/5)
+- **Ambience** (`ambience`): pros_es: COPIA_EN
+- **Anakin.ai** (`anakinai`): features_es: INCOMPLETO(9/10)
+- **Angry Email Translator** (`angry-email-translator`): features_es: INCOMPLETO(4/10)
+- **Animoto** (`animoto`): pros_es: COPIA_EN · cons_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Ankon AI** (`ankon-ai`): best_for_es: PENDIENTE
+- **Anon** (`anon`): features_es: PARCIAL(7/8)
+- **Anything API** (`anything-api`): features_es: PARECE_EN · pros_es: PARECE_EN · cons_es: COPIA_EN · use_cases_es: PARECE_EN
+- **Anyword Review: AI Content Demo and Copywriting Tutorial** (`anyword`): best_for_es: PENDIENTE
+- **Apollo** (`apollo`): features_es: PARCIAL(6/8) · use_cases_es: COPIA_EN
+- **Applaime** (`applaime`): features_es: INCOMPLETO(5/10) · cons_es: PARCIAL(1/2)
+- **Appypie** (`appypie`): use_cases_es: PARCIAL(3/5)
+- **ArchitectGPT** (`architectgpt`): features_es: INCOMPLETO(8/10)
+- **Arcwise** (`arcwise-ai`): features_es: PARCIAL(7/8)
+- **Ari by Ariso** (`ari`): best_for_es: PENDIENTE
+- **Arini** (`arini`): pros_es: COPIA_EN
+- **ArkDesign** (`arkdesign`): features_es: PARCIAL(7/8)
+- **AROS** (`aros`): best_for_es: PENDIENTE
+- **Artigen Pro AI** (`artigen-pro-ai`): best_for_es: PENDIENTE
+- **Artlist** (`artlist`): features_es: PARECE_EN
+- **Arya.ai** (`arya-ai`): features_es: INCOMPLETO(4/10)
+- **ASI:One** (`asi-one`): best_for_es: PENDIENTE
+- **Ask Layla** (`ask-layla`): features_es: PARECE_EN
+- **Assemblio** (`assemblio`): features_es: PARCIAL(5/8) · pros_es: PARCIAL(3/4) · use_cases_es: COPIA_EN
+- **Assembly** (`assembly`): features_es: INCOMPLETO(8/10) · use_cases_es: PARCIAL(3/5)
+- **AssemblyAI** (`assemblyai`): use_cases_es: PARECE_EN
+- **Asseti** (`asseti`): features_es: INCOMPLETO(5/10)
+- **Atlas** (`atlas`): pros_es: COPIA_EN · cons_es: COPIA_EN · use_cases_es: PARCIAL(4/5)
+- **Atomic Bot** (`atomic-bot`): features_es: PARECE_EN
+- **Audioread** (`audioread`): pros_es: COPIA_EN · cons_es: COPIA_EN · use_cases_es: PARECE_EN
+- **AutoCut** (`autocut`): cons_es: COPIA_EN
+- **Autodraw** (`autodraw`): best_for_es: PENDIENTE
+- **Automateed** (`automateed`): features_es: PARECE_EN
+- **Autosana** (`autosana`): features_es: PARECE_EN
+- **Avatar AI** (`avatar-ai`): features_es: INCOMPLETO(4/10)
+- **Azara** (`azara`): features_es: PARCIAL(6/8)
+- **B12** (`b12io`): features_es: PARCIAL(7/8)
+- **Backlink Management** (`backlink-management`): features_es: PARCIAL(6/8)
+- **Bagoodex** (`bagoodex`): features_es: PARECE_EN
+- **BeFreed** (`befreed`): features_es: INCOMPLETO(10/15)
+- **Bible AI** (`bible-ai`): use_cases_es: COPIA_EN
+- **Bible Chat** (`bible-chat`): pros_es: COPIA_EN
+- **BigIdeasDB** (`bigideasdb`): features_es: INCOMPLETO(6/15)
+- **Bika.ai** (`bika-ai`): features_es: INCOMPLETO(8/10) · pros_es: PARCIAL(1/4) · cons_es: COPIA_EN
+- **BizCard** (`bizcard`): features_es: INCOMPLETO(6/10)
+- **BLACKBOX.AI** (`blackbox-ai`): features_es: PARECE_EN · pros_es: PARCIAL(1/4)
+- **Blaze SQL** (`blaze-sql`): features_es: PARECE_EN · use_cases_es: PARCIAL(1/5)
+- **Blend AI** (`blend-ai`): features_es: PARECE_EN
+- **Blizzy AI** (`blizzy-ai`): features_es: INCOMPLETO(8/10)
+- **Bluedot** (`bluedot`): features_es: PARECE_EN
+- **Book AI Writer** (`book-ai-writer`): best_for_es: PENDIENTE
+- **Book Summaries** (`book-summaries`): features_es: INCOMPLETO(5/10)
+- **Boomy** (`boomy`): use_cases_es: PARCIAL(4/5)
+- **BrandJet** (`brandjet`): best_for_es: PENDIENTE
+- **Brandwatch** (`brandwatch`): features_es: FORMATO_STRINGIFY
+- **Brief My Meeting** (`brief-my-meeting`): pros_es: PARCIAL(4/5) · use_cases_es: PARECE_EN
+- **BrightEdge** (`brightedge`): features_es: INCOMPLETO(5/10) · cons_es: COPIA_EN
+- **Browse AI** (`browse-ai`): features_es: INCOMPLETO(4/11)
+- **Browser Cloud by TestMu AI** (`browser-cloud`): best_for_es: PENDIENTE
+- **Buffer** (`buffer`): features_es: INCOMPLETO(4/11)
+- **Build AI** (`build-ai`): features_es: PARECE_EN
+- **build0** (`build0`): features_es: PARECE_EN
+- **Bytemine** (`bytemine`): best_for_es: PENDIENTE
+- **Cades** (`cades`): features_es: PARECE_EN
+- **Caffeine** (`caffeine`): use_cases_es: PARCIAL(2/5)
+- **Cake Resume Checker** (`cake-resume-checker`): features_es: PARECE_EN
+- **Cala** (`cala`): features_es: PARECE_EN · pros_es: PARCIAL(2/4) · use_cases_es: COPIA_EN
+- **Call Annie** (`call-annie`): features_es: PARECE_EN
+- **Canva** (`canva`): features_es: PARECE_EN
+- **Capacity** (`capacity`): features_es: PARECE_EN
+- **Capafy** (`capafy`): best_for_es: PENDIENTE
+- **CapCut** (`capcut`): features_es: PARECE_EN · pros_es: COPIA_EN · use_cases_es: PARCIAL(3/5)
+- **Carly AI** (`carly-ai`): best_for_es: PENDIENTE
+- **Cassidy** (`cassidy`): features_es: PARECE_EN · cons_es: COPIA_EN · use_cases_es: PARCIAL(1/4)
+- **CatDoes** (`catdoes`): features_es: PARECE_EN
+- **CGDream** (`cgdream`): pros_es: PARCIAL(1/5)
+- **character.ai** (`character-ai`): use_cases_es: PARCIAL(2/5)
+- **ChartPixel** (`chartpixel`): use_cases_es: PARCIAL(3/5)
+- **chatbeat** (`chatbeat`): features_es: PARECE_EN
+- **ChatComparison.ai** (`chatcomparison-ai`): features_es: PARECE_EN
+- **Chatling** (`chatling`): pros_es: COPIA_EN · use_cases_es: PARCIAL(3/5)
+- **ChatOn** (`chaton`): features_es: INCOMPLETO(4/11)
+- **Cheat Layer** (`cheat-layer`): features_es: PARECE_EN
+- **ChefGPT** (`chefgpt`): cons_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Chorus** (`chorus`): features_es: INCOMPLETO(4/10)
+- **Chromox** (`chromox`): use_cases_es: PARCIAL(1/5)
+- **Civitai** (`civitai`): cons_es: COPIA_EN · use_cases_es: PARECE_EN
+- **Clay** (`clay`): use_cases_es: PARCIAL(2/5)
+- **Clearscope** (`clearscope`): pros_es: COPIA_EN · cons_es: COPIA_EN · use_cases_es: PARECE_EN
+- **Clera** (`clera`): features_es: PARECE_EN
+- **Clipchamp** (`clipchamp`): features_es: PARECE_EN
+- **Cockatoo** (`cockatoo`): use_cases_es: PARECE_EN
+- **Cody** (`cody`): features_es: PARECE_EN
+- **Cogna** (`cogna`): features_es: INCOMPLETO(4/10)
+- **ColdConvert** (`coldconvert`): features_es: PARCIAL(7/8)
+- **Color Palette Flow** (`color-palette-flow`): use_cases_es: PARECE_EN
+- **Create Stunning Videos in Minutes | Colossyan** (`colossyan`): features_es: PENDIENTE · pros_es: PENDIENTE · cons_es: PENDIENTE
+- **Conch Video** (`conch-video`): features_es: PARCIAL(7/8)
+- **Conker** (`conkerai`): pros_es: COPIA_EN · use_cases_es: PARCIAL(3/5)
+- **Consensus** (`consensus`): features_es: PARECE_EN
+- **GitHub Copilot** (`copilot`): features_es: PARCIAL(7/8)
+- **Copilot2trip** (`copilot2trip`): use_cases_es: COPIA_EN
+- **Copy.ai** (`copyai`): features_es: PARCIAL(7/8)
+- **CoreLogic** (`corelogic`): best_for_es: PENDIENTE
+- **Coris** (`coris`): features_es: PARECE_EN · cons_es: COPIA_EN · use_cases_es: PARCIAL(3/6)
+- **Coursebox** (`coursebox`): features_es: PARECE_EN
+- **Coursera** (`coursera`): features_es: PARCIAL(7/8)
+- **CrafterQ AI** (`crafterq-ai`): best_for_es: PENDIENTE
+- **Craiyon** (`craiyon`): features_es: PENDIENTE · pros_es: PENDIENTE · cons_es: PENDIENTE
+- **Creatify** (`creatify`): target_audience_es: PENDIENTE
+- **Creatify AI Product Video Generator** (`creatify-ai-product-video-generator`): features_es: PARCIAL(7/8)
+- **CreativAI** (`creativai`): pros_es: PARCIAL(3/4) · cons_es: COPIA_EN
+- **Credo** (`credo`): features_es: PARCIAL(9/10)
+- **CureSkin** (`cureskin`): features_es: INCOMPLETO(6/10)
+- **DALL·E 3** (`dall-e-3`): pros_es: PARCIAL(1/4)
+- **Daloopa** (`daloopa`): features_es: INCOMPLETO(4/10)
+- **Danelfin** (`danelfin`): pros_es: COPIA_EN · use_cases_es: PARCIAL(4/5)
+- **DataSnipper** (`datasnipper`): features_es: PARECE_EN · use_cases_es: COPIA_EN
+- **DaVinci AI** (`davinci-ai`): best_for_es: PENDIENTE
+- **Deamoy** (`deamoy`): features_es: PARCIAL(9/10)
+- **Dedoctive** (`dedoctive`): best_for_es: PENDIENTE
+- **Deduction** (`deduction`): features_es: PARCIAL(7/8) · pros_es: PARCIAL(4/5) · use_cases_es: COPIA_EN
+- **Deep Realms** (`deep-realms`): features_es: PARECE_EN
+- **DeepChecks** (`deepchecks`): features_es: PARECE_EN
+- **DeepMotion** (`deepmotion`): use_cases_es: PARCIAL(4/5)
+- **DeepSeek** (`deepseek`): features_es: INCOMPLETO(8/10)
+- **Deli** (`deli`): features_es: INCOMPLETO(4/10)
+- **Descript** (`descript`): features_es: PARCIAL(7/8)
+- **DetectGPT** (`detectgpt`): pros_es: PARCIAL(1/5)
+- **DevRev** (`devrev`): best_for_es: PENDIENTE
+- **Dex** (`dex`): features_es: INCOMPLETO(4/10)
+- **Dexa AI** (`dexa-ai`): features_es: PARECE_EN · pros_es: COPIA_EN · cons_es: COPIA_EN · use_cases_es: PARECE_EN
+- **Document Crunch** (`document-crunch`): features_es: PARCIAL(7/8)
+- **DomoAI** (`domoai`): use_cases_es: PARCIAL(2/5)
+- **Dr. Fone** (`dr-fone`): use_cases_es: PARCIAL(4/5)
+- **Dr. Muscle** (`dr-muscle`): features_es: PARECE_EN
+- **Drafthorse AI** (`drafthorse-ai`): features_es: INCOMPLETO(4/10)
+- **Dream Interpreter** (`dream-interpreter`): features_es: INCOMPLETO(4/10)
+- **Dreamlux** (`dreamlux`): use_cases_es: PARCIAL(5/6)
+- **dsgnr AI** (`dsgnr-ai`): best_for_es: PENDIENTE
+- **Dubs** (`dubs`): pros_es: COPIA_EN · cons_es: COPIA_EN
+- **Durable AI** (`durable-ai`): use_cases_es: COPIA_EN
+- **Dzine AI** (`dzine-ai`): features_es: INCOMPLETO(8/11)
+- **E2B** (`e2b`): features_es: PARCIAL(6/8) · pros_es: PARCIAL(3/4)
+- **EasyGen** (`easygen`): features_es: PARECE_EN · pros_es: COPIA_EN
+- **EbSynth** (`ebsynth`): features_es: INCOMPLETO(4/10)
+- **EchoFox** (`echofox`): features_es: PARECE_EN
+- **echowin** (`echowin`): features_es: PARCIAL(5/8)
+- **eesel AI** (`eesel-ai`): features_es: PARCIAL(4/8)
+- **Eightfold** (`eightfold`): features_es: INCOMPLETO(4/10)
+- **Elai.io** (`elai-io`): features_es: PARECE_EN
+- **ELECTE** (`electe`): best_for_es: PENDIENTE
+- **Eleos Health** (`eleos-health`): cons_es: COPIA_EN
+- **Ella by Novella** (`ella`): features_es: INCOMPLETO(5/11)
+- **Endel** (`endel`): features_es: PARECE_EN
+- **ES.AI** (`esai`): features_es: INCOMPLETO(4/10)
+- **eSkilled AI Course Creator** (`eskilled-ai-course-creator`): features_es: INCOMPLETO(6/10)
+- **Eskritor** (`eskritor`): features_es: PARECE_EN
+- **Evalyze** (`evalyze`): features_es: INCOMPLETO(4/10)
+- **Eve Legal** (`eve-legal`): use_cases_es: PARCIAL(4/5)
+- **EvenUp Law** (`evenup-law`): pros_es: COPIA_EN
+- **Excel Formula Bot** (`excel-formula-bot`): features_es: INCOMPLETO(4/10)
+- **Explee** (`explee`): features_es: INCOMPLETO(5/11)
+- **Facefame** (`facefame`): best_for_es: PENDIENTE
+- **FaceSwap** (`faceswap`): features_es: INCOMPLETO(4/10) · pros_es: COPIA_EN · use_cases_es: PARCIAL(2/5)
+- **FaceSwap AI** (`faceswap-ai`): features_es: PARECE_EN · pros_es: COPIA_EN · cons_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Factory** (`factory`): features_es: INCOMPLETO(4/10)
+- **FakeYou** (`fakeyou`): features_es: PARCIAL(7/8)
+- **Fast.ai** (`fastai`): features_es: INCOMPLETO(6/10)
+- **Fathom** (`fathom`): features_es: PARCIAL(5/8) · cons_es: COPIA_EN · use_cases_es: PARCIAL(3/5)
+- **Figr** (`figr`): pros_es: COPIA_EN · cons_es: COPIA_EN
+- **Filo** (`filo`): features_es: PARECE_EN
+- **Final Touch** (`final-touch`): best_for_es: PENDIENTE
+- **findable** (`findable`): features_es: PARCIAL(7/8)
+- **Finden** (`finden`): use_cases_es: PARCIAL(2/5)
+- **Findle Inventory** (`findle-inventory`): cons_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Finster AI** (`finster-ai`): features_es: PARECE_EN · use_cases_es: PARCIAL(2/5)
+- **Fitbod** (`fitbod`): features_es: INCOMPLETO(4/10) · pros_es: COPIA_EN · cons_es: PARECE_EN
+- **Flair AI** (`flair-ai`): features_es: PARCIAL(6/8) · pros_es: COPIA_EN · cons_es: COPIA_EN
+- **Flakes** (`flakes`): features_es: PARECE_EN
+- **Flash** (`flash`): features_es: PARCIAL(5/8)
+- **Flickify** (`flickify`): features_es: PARECE_EN
+- **Flint** (`flint`): best_for_es: PENDIENTE
+- **Floqer** (`floqer`): features_es: PARECE_EN · use_cases_es: PARECE_EN
+- **Flowstep** (`flowstep`): best_for_es: PENDIENTE
+- **Fluig AI** (`fluig-ai`): cons_es: COPIA_EN
+- **Free AI Therapist** (`free-ai-therapist`): cons_es: PARCIAL(2/3)
+- **Freebeat** (`freebeat`): features_es: PARECE_EN
+- **Freed** (`freed`): pros_es: COPIA_EN · cons_es: PARCIAL(1/3)
+- **Friends & Fables** (`friends-and-fables`): features_es: PARCIAL(6/8) · pros_es: COPIA_EN · cons_es: COPIA_EN
+- **FusionAds.ai** (`fusionos-ai`): use_cases_es: PARCIAL(1/5)
+- **GeminiGen AI** (`geminigen-ai`): features_es: PARECE_EN · cons_es: COPIA_EN
+- **Gencraft** (`gencraft`): features_es: INCOMPLETO(4/10)
+- **Genmo AI** (`genmo-ai`): features_es: PARECE_EN
+- **GeoEvident** (`geoevident`): features_es: INCOMPLETO(4/10)
+- **Ghost** (`ghost`): cons_es: COPIA_EN · use_cases_es: PARCIAL(2/5)
+- **Gift Ideas AI** (`gift-ideas-ai`): features_es: PARCIAL(7/8) · cons_es: PARCIAL(2/3)
+- **GiftHuntr** (`gifthuntr`): features_es: PARECE_EN
+- **GIFTS AI** (`gifts-ai`): pros_es: COPIA_EN · cons_es: PARCIAL(2/3)
+- **Giglish** (`giglish`): features_es: INCOMPLETO(4/15) · cons_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Giselle** (`giselle`): use_cases_es: PARCIAL(2/5)
+- **GitFluence** (`gitfluence`): features_es: PARECE_EN · pros_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Gling** (`gling`): features_es: PARCIAL(7/8)
+- **Gnomi App** (`gnomi-app`): features_es: PARECE_EN · cons_es: COPIA_EN
+- **Goals** (`goals`): use_cases_es: PARECE_EN
+- **GobbleCube** (`gobblecube`): features_es: PARCIAL(7/8) · pros_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Gobii** (`gobii`): features_es: PARECE_EN
+- **GoEnhance AI** (`goenhance-ai`): features_es: PARCIAL(7/8)
+- **Gojiberry AI** (`gojiberry-ai`): features_es: INCOMPLETO(4/10) · use_cases_es: PARECE_EN
+- **GoMarble** (`gomarble`): use_cases_es: PARCIAL(3/5)
+- **Google AI Studio** (`google-ai-studio`): use_cases_es: PARCIAL(3/5)
+- **Google Cloud Vision AI** (`google-cloud-vision-ai`): features_es: PARECE_EN
+- **Google Earth Studio** (`google-earth-studio`): features_es: PARECE_EN
+- **Google Gemini** (`google-gemini`): features_es: INCOMPLETO(4/10)
+- **Google Imagen 3** (`google-imagen-3`): features_es: PARECE_EN
+- **GPT Engineer** (`gpt-engineer`): best_for_es: PENDIENTE
+- **GPT for Sheets and Docs** (`gpt-for-sheets`): features_es: INCOMPLETO(9/10) · pros_es: PARCIAL(1/4)
+- **GPTBots** (`gptbots`): pros_es: PARCIAL(1/4)
+- **GPTExcel** (`gptexcel`): cons_es: COPIA_EN
+- **GPTforWork** (`gptforwork`): features_es: INCOMPLETO(6/11)
+- **GPTGO** (`gptgo`): features_es: PARECE_EN
+- **GPTZero** (`gptzero`): features_es: INCOMPLETO(8/10)
+- **Grammarly** (`grammarly`): pros_es: PARCIAL(2/4)
+- **Graphy** (`graphy`): features_es: INCOMPLETO(6/11)
+- **Grok** (`grok`): use_cases_es: PARCIAL(4/5)
+- **Guardrail Technologies** (`guardrail-technologies`): features_es: INCOMPLETO(7/11)
+- **happycapy** (`happycapy`): pros_es: PARCIAL(1/4) · use_cases_es: PARCIAL(4/5)
+- **HAPPYROBOT** (`happyrobot`): cons_es: COPIA_EN
+- **HarmonAI** (`harmonai`): features_es: PARCIAL(5/8)
+- **Hatz AI** (`hatz-ai`): features_es: PARCIAL(6/8)
+- **HeadshotGenerator.io** (`headshot-generator-io`): pros_es: COPIA_EN · cons_es: COPIA_EN · use_cases_es: PARCIAL(2/5)
+- **Healthee** (`healthee`): use_cases_es: COPIA_EN
+- **Helium 10** (`helium-10`): features_es: PARECE_EN
+- **Hey Internet** (`hey-internet`): features_es: PARCIAL(7/8)
+- **HeyGen** (`heygen`): features_es: PARECE_EN
+- **HiddenLayer** (`hiddenlayer`): features_es: PARCIAL(7/8) · cons_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Hippocratic AI** (`hippocratic-ai`): pros_es: COPIA_EN · cons_es: PARCIAL(2/3)
+- **Hirevue** (`hirevue`): features_es: PARECE_EN
+- **Sora Text to Video Alternative | AI Video Generator - HitPaw Edimakor** (`hitpaw-edimakor`): best_for_es: PENDIENTE
+- **Hiver** (`hiver`): best_for_es: PENDIENTE
+- **Hootsuite** (`hootsuite`): features_es: PARECE_EN · pros_es: PARECE_EN · use_cases_es: PARCIAL(4/5)
+- **Hostcomm AI Agent** (`hostcomm-ai-agent`): features_es: INCOMPLETO(4/10)
+- **Hostinger Reach** (`hostinger-reach`): features_es: INCOMPLETO(4/10)
+- **HouseCanary** (`housecanary`): features_es: PARECE_EN
+- **HubSpot AEO** (`hubspot-aeo`): best_for_es: PENDIENTE
+- **HubSpot AEO Sensor** (`hubspot-aeo-sensor`): best_for_es: PENDIENTE
+- **Humaniser** (`humaniser`): cons_es: COPIA_EN · use_cases_es: PARCIAL(4/5)
+- **Humanize AI Pro** (`humanize-ai-pro`): features_es: PARECE_EN · pros_es: PARCIAL(4/5) · use_cases_es: PARECE_EN
+- **Humata AI** (`humata-ai`): features_es: INCOMPLETO(4/10) · cons_es: COPIA_EN · use_cases_es: PARCIAL(3/5)
+- **Hydra** (`hydra`): best_for_es: PENDIENTE
+- **Hyperbound** (`hyperbound`): features_es: PARCIAL(7/8)
+- **Hypergro** (`hypergro`): features_es: PARECE_EN
+- **Hypotenuse** (`hypotenuse-ai`): features_es: INCOMPLETO(4/10)
+- **i10X** (`i10x`): pros_es: COPIA_EN
+- **IamVERA** (`iamvera`): best_for_es: PENDIENTE
+- **Ideogram** (`ideogram`): features_es: PARECE_EN
+- **iFoto** (`ifoto`): features_es: PARECE_EN
+- **Image Candy** (`image-candy`): pros_es: PARECE_EN
+- **Immersity AI** (`immersity-ai`): pros_es: COPIA_EN
+- **IngestAI** (`ingestai`): features_es: PARCIAL(7/8)
+- **Inkfluence AI** (`inkfluence-ai`): features_es: PARECE_EN · pros_es: PARECE_EN · use_cases_es: PARECE_EN
+- **Inner AI** (`inner-ai`): pros_es: COPIA_EN · cons_es: COPIA_EN · use_cases_es: PARCIAL(4/5)
+- **Insight7** (`insight7`): use_cases_es: PARCIAL(3/5)
+- **InsightBase** (`insightbase`): features_es: INCOMPLETO(10/11)
+- **Insta Headshots** (`insta-headshots`): features_es: INCOMPLETO(4/11) · pros_es: PARECE_EN · cons_es: COPIA_EN · use_cases_es: PARCIAL(3/5)
+- **Instant Answers** (`instantanswers`): features_es: PARECE_EN
+- **Instories** (`instories`): best_for_es: PENDIENTE
+- **Integrity** (`integrity`): features_es: PARECE_EN · use_cases_es: PARECE_EN
+- **Intenseye** (`intenseye`): features_es: INCOMPLETO(8/10)
+- **Intrascope** (`intrascope`): features_es: PARECE_EN
+- **invideo AI** (`invideo`): pros_es: PARCIAL(2/4) · cons_es: COPIA_EN · use_cases_es: PARCIAL(4/5)
+- **Inworld** (`inworld`): features_es: PARECE_EN · use_cases_es: PARCIAL(4/5)
+- **Ivo** (`ivo`): features_es: INCOMPLETO(5/10)
+- **Jace** (`jace`): features_es: PARECE_EN
+- **Jammable** (`jammable`): pros_es: COPIA_EN
+- **Jasper** (`jasper`): pros_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Jasper Art** (`jasper-art`): use_cases_es: COPIA_EN
+- **Jeffrey Celavie** (`jeffrey-celavie`): features_es: INCOMPLETO(5/10)
+- **Jestor** (`jestor`): features_es: PARECE_EN · pros_es: PARECE_EN · cons_es: PARCIAL(2/3)
+- **Jetwriter AI** (`jetwriter-ai`): features_es: INCOMPLETO(5/10)
+- **Jigso** (`jigso`): features_es: PARECE_EN · cons_es: COPIA_EN · use_cases_es: PARECE_EN
+- **Jinna.ai** (`jinna-ai`): features_es: PARCIAL(7/8)
+- **Jitera** (`jitera`): features_es: PARECE_EN
+- **JungleAI** (`jungleai`): use_cases_es: PARECE_EN
+- **Juno Research** (`juno-research`): features_es: PARECE_EN
+- **JustCopy.ai** (`justcopy-ai`): features_es: PARECE_EN
+- **Kaiber** (`kaiberai`): features_es: PARECE_EN
+- **Kanwas** (`kanwas`): pros_es: COPIA_EN · use_cases_es: PARCIAL(4/5)
+- **Katalis AI** (`katalis-ai`): features_es: INCOMPLETO(4/10)
+- **Kea** (`kea`): use_cases_es: PARCIAL(3/5)
+- **KiloClaw** (`kiloclaw`): features_es: PARCIAL(7/8)
+- **KindredMind** (`kindredmind`): features_es: PARCIAL(5/8)
+- **Kinovi** (`kinovi`): pros_es: PARECE_EN
+- **Kira Systems** (`kira-systems`): features_es: PARCIAL(7/8)
+- **Kits AI** (`kits-ai`): cons_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Klap** (`klap`): pros_es: COPIA_EN · use_cases_es: COPIA_EN
+- **KlavisAI** (`klavisai`): features_es: PARCIAL(5/8) · cons_es: COPIA_EN
+- **Krev AI** (`krev-ai`): features_es: PARECE_EN
+- **Krisp** (`krisp`): features_es: INCOMPLETO(4/10)
+- **KrispCall** (`krispcall`): features_es: PARECE_EN · use_cases_es: PARCIAL(3/5)
+- **Kubiya** (`kubiya`): features_es: PARCIAL(6/8)
+- **KwaKwa** (`kwakwa`): features_es: PARECE_EN
+- **Lakera** (`lakera`): features_es: PARCIAL(7/8) · pros_es: PARCIAL(2/4) · cons_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Lambda** (`lambda`): pros_es: COPIA_EN
+- **Langdock** (`langdock`): features_es: PARECE_EN
+- **LegalOn** (`legalon`): features_es: PARCIAL(7/8)
+- **Leni** (`leni`): features_es: PARECE_EN
+- **Lessie AI** (`lessie-ai`): pros_es: PARCIAL(4/5)
+- **Letterbook** (`letterbook`): features_es: INCOMPLETO(9/11)
+- **Lex Machina** (`lex-machina`): features_es: PARECE_EN · use_cases_es: PARECE_EN
+- **Leya AI** (`leya-ai`): features_es: PARECE_EN · pros_es: PARCIAL(2/4) · cons_es: COPIA_EN · use_cases_es: PARCIAL(1/5)
+- **Liberate** (`liberate`): features_es: PARECE_EN
+- **Lido** (`lido`): features_es: PARECE_EN
+- **Lily AI** (`lily-ai`): pros_es: PARCIAL(1/4)
+- **Liner.ai** (`linerai`): features_es: PARCIAL(7/8) · pros_es: COPIA_EN · use_cases_es: PARCIAL(4/5)
+- **LiveDocs** (`livedocs`): cons_es: INCOMPLETO(2/3)
+- **LLMStack** (`llmstack`): features_es: INCOMPLETO(10/15)
+- **LogoFast** (`logofast`): target_audience_es: PENDIENTE · features_es: INCOMPLETO(9/10)
+- **Loom** (`loom`): features_es: PARECE_EN
+- **Looq AI** (`looq-ai`): features_es: INCOMPLETO(4/10) · pros_es: PARCIAL(1/4) · use_cases_es: COPIA_EN
+- **Loora** (`loora`): features_es: PARCIAL(7/8) · pros_es: COPIA_EN
+- **Lorka AI** (`lorka-ai`): cons_es: COPIA_EN · use_cases_es: PARCIAL(4/5)
+- **Lovable** (`lovable`): use_cases_es: PARCIAL(3/5)
+- **LOVO** (`lovo`): features_es: PARECE_EN · pros_es: COPIA_EN · cons_es: COPIA_EN · use_cases_es: PARCIAL(2/5)
+- **Lumana** (`lumana`): features_es: INCOMPLETO(4/10)
+- **Lumi** (`lumi`): features_es: PARECE_EN
+- **Lumiere 3D** (`lumiere-3d`): use_cases_es: PARECE_EN
+- **Lutra AI** (`lutra-ai`): features_es: PARECE_EN
+- **Lyzr Agent Studio** (`lyzr`): features_es: PARECE_EN
+- **Magic Hour AI** (`magic-hour-ai`): features_es: PARECE_EN
+- **Magic School AI** (`magic-school-ai`): features_es: PARECE_EN
+- **Magic Studio** (`magic-studio`): features_es: FORMATO_STRINGIFY
+- **Magic Type AI** (`magic-type-ai`): features_es: PARCIAL(7/8) · pros_es: PARCIAL(1/4)
+- **MagicLight** (`magiclight`): cons_es: COPIA_EN
+- **MagicPhotos** (`magicphotos`): features_es: PARCIAL(7/8)
+- **Magnific AI** (`magnific-ai`): features_es: INCOMPLETO(4/10)
+- **Magnific AI Image Generator** (`magnific-ai-image-generator`): features_es: PARECE_EN
+- **mailmodo** (`mailmodo`): features_es: PARECE_EN
+- **Make** (`make`): cons_es: COPIA_EN
+- **Manus** (`manus`): use_cases_es: COPIA_EN
+- **MarketingBlocks** (`marketingblock-ai`): pros_es: COPIA_EN
+- **Markopolo** (`markopolo`): cons_es: COPIA_EN · use_cases_es: PARCIAL(2/5)
+- **MarsX** (`marsai`): features_es: PARCIAL(7/8)
+- **MarsCode** (`marscode`): features_es: PARECE_EN
+- **MaxAI.me** (`maxai`): features_es: PARCIAL(7/8)
+- **MCP Showcase** (`mcp-showcase`): features_es: PARCIAL(7/8)
+- **Mem0** (`mem0`): features_es: INCOMPLETO(4/10)
+- **MemeGen AI** (`memegen-ai`): features_es: PARECE_EN
+- **Mental Models AI** (`mental-models-ai`): features_es: PARCIAL(7/8)
+- **Meshy** (`meshy`): features_es: PARCIAL(7/8)
+- **MetaGPT** (`metagpt`): pros_es: COPIA_EN · cons_es: PARCIAL(2/3) · use_cases_es: PARCIAL(3/5)
+- **micro1** (`micro1`): features_es: PARECE_EN
+- **Microsoft Bing** (`microsoft-bing`): use_cases_es: PARECE_EN
+- **Microsoft Copilot** (`microsoft-copilot`): pros_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Microsoft Translator** (`microsoft-translator`): features_es: PARCIAL(7/8) · pros_es: PARECE_EN · cons_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Midjourney** (`midjourney`): features_es: PARCIAL(6/8)
+- **Mimica** (`mimica`): features_es: PARCIAL(7/8) · cons_es: COPIA_EN
+- **MimicPC** (`mimicpc`): features_es: INCOMPLETO(4/10)
+- **Mindflow** (`mindflow`): features_es: INCOMPLETO(4/10) · cons_es: COPIA_EN
+- **Mindgrasp AI** (`mindgrasp`): pros_es: COPIA_EN · cons_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Mindra** (`mindra`): features_es: PARECE_EN
+- **Mindsera** (`mindsera`): features_es: PARECE_EN
+- **Mindverse** (`mindverse`): pros_es: PARCIAL(2/4) · use_cases_es: COPIA_EN
+- **Mirai** (`mirai`): features_es: PARCIAL(6/8)
+- **MIRI** (`miri`): features_es: INCOMPLETO(8/10)
+- **Miro** (`miro`): features_es: PARECE_EN
+- **Mirror** (`mirror`): features_es: PARECE_EN
+- **MixAudio** (`mixaudio`): features_es: PARCIAL(7/8) · cons_es: COPIA_EN
+- **Mixo** (`mixoio`): features_es: PARECE_EN
+- **Mixus** (`mixus`): features_es: PARCIAL(7/8) · pros_es: PARCIAL(1/4) · use_cases_es: PARCIAL(2/5)
+- **Moda** (`moda`): features_es: INCOMPLETO(4/10)
+- **Moderne** (`moderne`): features_es: PARCIAL(7/8)
+- **MolyPix.AI** (`molypix-ai`): features_es: PARECE_EN · use_cases_es: PARCIAL(2/5)
+- **Momen** (`momen`): pros_es: COPIA_EN · cons_es: PARCIAL(2/3) · use_cases_es: PARECE_EN
+- **Momentic** (`momentic`): pros_es: COPIA_EN · use_cases_es: PARCIAL(3/5)
+- **Monica** (`monica`): features_es: INCOMPLETO(4/10)
+- **Moonbeam** (`moonbeam`): pros_es: PARECE_EN
+- **Moonhub** (`moonhub`): pros_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Moonshot AI** (`moonshot-ai`): pros_es: PARCIAL(1/4) · cons_es: PARCIAL(1/3)
+- **Moosend** (`moosend`): features_es: PARCIAL(7/8)
+- **Motiff** (`motiff`): pros_es: COPIA_EN
+- **MuleRun** (`mulerun`): features_es: INCOMPLETO(5/10)
+- **Mumble Note** (`mumble-note`): pros_es: COPIA_EN · cons_es: COPIA_EN · use_cases_es: PARCIAL(4/5)
+- **MurmurCast** (`murmurcast`): features_es: INCOMPLETO(4/11)
+- **Musicfy** (`musicfy`): pros_es: COPIA_EN · cons_es: COPIA_EN
+- **Muze AI** (`muze-ai`): features_es: PARECE_EN
+- **MyMap AI** (`mymap-ai`): features_es: INCOMPLETO(4/11) · use_cases_es: PARCIAL(3/5)
+- **MyMemo AI** (`mymemo-ai`): pros_es: COPIA_EN · use_cases_es: PARCIAL(2/5)
+- **Namecheap Logo Maker** (`namecheap-logo-maker`): features_es: PARECE_EN
+- **Namelix** (`namelix`): features_es: PARCIAL(6/8)
+- **Nametastic** (`nametastic`): cons_es: INCOMPLETO(2/3)
+- **Namy.ai** (`namy-ai`): features_es: PARECE_EN
+- **NanaImage** (`nanaimage`): pros_es: COPIA_EN · cons_es: PARECE_EN
+- **Nanonets** (`nanonets`): features_es: PARECE_EN
+- **Natix Network** (`natix-network`): features_es: PARCIAL(7/8) · pros_es: PARCIAL(2/4) · cons_es: PARECE_EN · use_cases_es: PARECE_EN
+- **Navina** (`navina`): features_es: PARECE_EN
+- **NetworkAI** (`network-ai`): features_es: PARECE_EN
+- **Neurons AI** (`neurons-ai`): features_es: PARECE_EN
+- **NightCafe Studio** (`nightcafe-studio`): features_es: INCOMPLETO(6/10)
+- **Nimbalyst** (`nimbalyst`): features_es: PARCIAL(6/8) · pros_es: COPIA_EN · use_cases_es: PARECE_EN
+- **Ninja AI** (`ninja-ai`): use_cases_es: COPIA_EN
+- **Niomake** (`niomake`): features_es: PARECE_EN · pros_es: PARECE_EN · cons_es: PARCIAL(1/2) · use_cases_es: PARCIAL(3/5)
+- **Noah** (`noah`): features_es: PARECE_EN
+- **Nominal** (`nominal`): cons_es: PARECE_EN
+- **Noodle Seed** (`noodle-seed`): pros_es: PARCIAL(1/5)
+- **Noteithub** (`noteithub`): use_cases_es: PARECE_EN
+- **Notta** (`notta`): features_es: INCOMPLETO(9/10)
+- **Numeric** (`numeric`): features_es: PARCIAL(7/8)
+- **OdysseyGPT** (`odysseygpt`): features_es: INCOMPLETO(8/10) · pros_es: PARCIAL(1/4) · use_cases_es: COPIA_EN
+- **Offrs** (`offrs`): cons_es: COPIA_EN · use_cases_es: PARCIAL(4/5)
+- **One AI** (`one-ai`): features_es: PARECE_EN · cons_es: COPIA_EN
+- **ON1 Photo RAW** (`one-photo-raw`): features_es: PARCIAL(7/8) · use_cases_es: COPIA_EN
+- **OneReach.ai** (`onereach-ai`): pros_es: PARCIAL(1/4)
+- **Onlook** (`onlook`): features_es: INCOMPLETO(4/10) · pros_es: COPIA_EN
+- **OpenArt** (`openart`): use_cases_es: PARCIAL(4/6)
+- **OpenClaw** (`openclaw`): pros_es: PARECE_EN · cons_es: COPIA_EN · use_cases_es: PARECE_EN
+- **OpenOwl** (`openowl`): features_es: INCOMPLETO(4/10) · use_cases_es: PARECE_EN
+- **Originality.AI** (`originalityai`): features_es: PARCIAL(8/10) · pros_es: COPIA_EN · cons_es: COPIA_EN
+- **Otio AI** (`otio-ai`): features_es: INCOMPLETO(8/10)
+- **Otter.ai** (`otter-ai`): cons_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Outread** (`outread`): features_es: INCOMPLETO(8/10)
+- **OverallGPT** (`overallgpt`): features_es: INCOMPLETO(4/10) · cons_es: COPIA_EN
+- **Overchat AI** (`overchat-ai`): pros_es: COPIA_EN
+- **Overjet** (`overjet`): features_es: INCOMPLETO(7/10)
+- **Ovren** (`ovren`): features_es: INCOMPLETO(8/10)
+- **Painnt** (`painnt`): features_es: PARECE_EN
+- **Paintit** (`paintitai`): pros_es: PARCIAL(1/5) · use_cases_es: PARCIAL(4/5)
+- **Pantera Deals** (`pantera-deals`): features_es: PARECE_EN
+- **PaperBrain** (`paperbrain`): features_es: PARCIAL(6/8) · use_cases_es: COPIA_EN
+- **Parabola** (`parabola`): features_es: PARCIAL(6/8)
+- **Paradox** (`paradox`): features_es: INCOMPLETO(9/10)
+- **Paraflow** (`paraflow`): features_es: PARECE_EN
+- **Paraphraser.io** (`paraphraser-io`): use_cases_es: COPIA_EN
+- **Parliant.AI** (`parliant-ai`): features_es: INCOMPLETO(4/10) · cons_es: COPIA_EN
+- **Parspec** (`parspec`): features_es: PARCIAL(7/8)
+- **Pathfinder** (`pathfinder`): features_es: INCOMPLETO(4/10) · pros_es: PARECE_EN · cons_es: PARECE_EN
+- **Patlytics** (`patlytics`): features_es: PARCIAL(7/8) · use_cases_es: PARCIAL(2/5)
+- **Patterned AI** (`patterned-ai`): features_es: PARECE_EN
+- **Paxton AI** (`paxton-ai`): features_es: PARECE_EN
+- **PDF Flex** (`pdf-flex`): features_es: PARCIAL(7/8)
+- **PDNob Image Translator** (`pdnob-image-translator`): features_es: PARCIAL(7/8) · pros_es: PARCIAL(1/4)
+- **PenguinBot** (`penguinbot`): features_es: PARECE_EN · cons_es: COPIA_EN · use_cases_es: PARCIAL(2/5)
+- **PerfectEssayWriter** (`perfectessaywriterai`): features_es: PARCIAL(7/8) · cons_es: COPIA_EN
+- **PerfectGift** (`perfectgift`): pros_es: COPIA_EN
+- **Perso AI** (`perso-ai`): features_es: PARCIAL(7/8) · pros_es: COPIA_EN
+- **Personal AI** (`personalai`): features_es: FORMATO_STRINGIFY
+- **Photo AI** (`photo-ai-`): features_es: PARECE_EN
+- **Photomath** (`photomath`): pros_es: COPIA_EN · cons_es: COPIA_EN · use_cases_es: COPIA_EN
+- **PhotoTag.ai** (`phototagai`): features_es: INCOMPLETO(8/10)
+- **PicMa Studio** (`picma-studio`): features_es: INCOMPLETO(8/10)
+- **Picsart** (`picsart`): features_es: INCOMPLETO(6/11)
+- **Pie** (`pie`): features_es: PARCIAL(7/8)
+- **Pika** (`pika`): cons_es: COPIA_EN
+- **Pine AI** (`pine-ai`): features_es: PARECE_EN
+- **PingPrompt** (`pingprompt`): features_es: INCOMPLETO(5/10) · cons_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Pitch Monster** (`pitch-monster`): use_cases_es: COPIA_EN
+- **PitchBob.io** (`pitchbob-io`): features_es: INCOMPLETO(8/10)
+- **PixelMotion** (`pixelmotion`): features_es: PARECE_EN · pros_es: PARECE_EN · cons_es: COPIA_EN · use_cases_es: PARECE_EN
+- **Pixero** (`pixero`): features_es: PARCIAL(6/8)
+- **Pixite** (`pixite`): features_es: PARCIAL(7/8) · pros_es: PARCIAL(2/4)
+- **Pixlr: AI-Powered Editor** (`pixlr`): features_es: PARCIAL(9/10)
+- **Pizi** (`pizi`): features_es: PARECE_EN
+- **Plane** (`plane`): use_cases_es: COPIA_EN
+- **Playcode** (`playcode`): features_es: INCOMPLETO(4/10)
+- **Playground AI** (`playground-ai`): features_es: INCOMPLETO(4/10) · pros_es: COPIA_EN · cons_es: COPIA_EN · use_cases_es: PARCIAL(4/5)
+- **PlayHT** (`playht`): features_es: PARECE_EN
+- **Plot Factory** (`plot-factory`): features_es: INCOMPLETO(4/11) · cons_es: COPIA_EN
+- **Pollinations** (`pollinations`): features_es: PARECE_EN
+- **Ponzu** (`ponzu`): features_es: INCOMPLETO(8/10)
+- **PopTask** (`poptask`): features_es: PARECE_EN
+- **PortfolioGPT** (`portfoliogpt`): use_cases_es: COPIA_EN
+- **Post-Boost** (`post-boost`): pros_es: COPIA_EN
+- **Postly** (`postly`): features_es: INCOMPLETO(4/10)
+- **PostSam** (`postsam`): features_es: PARECE_EN · use_cases_es: PARCIAL(4/5)
+- **PostSyncer** (`postsyncer`): cons_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Powder** (`powder`): features_es: PARCIAL(7/8)
+- **PowerDirector** (`powerdirector`): use_cases_es: PARCIAL(2/5)
+- **PracTalk** (`practalk`): pros_es: PARCIAL(1/4)
+- **Praktika** (`praktika-ai`): pros_es: PARCIAL(1/5)
+- **Preswald** (`preswald`): cons_es: COPIA_EN · use_cases_es: PARCIAL(2/5)
+- **Prisma** (`prisma`): features_es: PARECE_EN
+- **ProductAI** (`productai`): features_es: PARCIAL(7/8)
+- **ProductBot** (`productbot`): features_es: INCOMPLETO(4/10)
+- **Project Mirage** (`project-mirage`): features_es: INCOMPLETO(9/11)
+- **Prompt Security** (`prompt-security`): cons_es: COPIA_EN
+- **PromptBase** (`promptbase`): features_es: INCOMPLETO(8/10)
+- **PromptCompose** (`promptcompose`): features_es: INCOMPLETO(4/10)
+- **PromptDrive.ai** (`promptdriveai`): use_cases_es: PARCIAL(3/5)
+- **Promptomania** (`promptomania`): features_es: PARCIAL(6/8)
+- **Prophet Security** (`prophet-security`): features_es: PARCIAL(7/8)
+- **Proposal Genie** (`proposal-genie`): target_audience_es: PENDIENTE
+- **ProtectAI** (`protectai`): features_es: PARCIAL(5/8)
+- **PublicAI** (`publicai`): features_es: PARECE_EN
+- **QashBoard** (`qashboard`): features_es: INCOMPLETO(5/10) · use_cases_es: PARCIAL(4/5)
+- **QualGent** (`qualgent`): features_es: PARCIAL(7/8)
+- **Questas** (`questas`): features_es: FORMATO_STRINGIFY
+- **QuickMagic** (`quickmagic`): features_es: PARECE_EN · cons_es: COPIA_EN · use_cases_es: PARCIAL(2/5)
+- **Quilter** (`quilter`): features_es: PARCIAL(7/8) · pros_es: PARCIAL(1/4)
+- **Quizgecko** (`quizgecko`): cons_es: COPIA_EN · use_cases_es: PARCIAL(3/5)
+- **quso.ai** (`qusoai`): pros_es: COPIA_EN · use_cases_es: COPIA_EN
+- **RebeccAI** (`rebeccai`): features_es: PARCIAL(7/8)
+- **Recall** (`recall`): features_es: PARECE_EN
+- **Recapext** (`recapext`): features_es: PARECE_EN · pros_es: COPIA_EN
+- **RecCloud** (`reccloud`): use_cases_es: PARECE_EN
+- **Reclaim** (`reclaim`): pros_es: PARCIAL(1/4)
+- **Regie** (`regie`): features_es: PARCIAL(8/10)
+- **RehearseNow** (`rehearsenow`): features_es: INCOMPLETO(4/10) · pros_es: COPIA_EN · cons_es: PARECE_EN · use_cases_es: PARCIAL(3/5)
+- **REimagine Home** (`reimagine-home`): features_es: INCOMPLETO(5/10)
+- **Relativity** (`relativity`): features_es: FORMATO_STRINGIFY
+- **Renamer.ai** (`renamer-ai`): features_es: INCOMPLETO(9/10)
+- **Replicate** (`replicate`): features_es: PARECE_EN · pros_es: PARECE_EN · cons_es: COPIA_EN
+- **Replika** (`replika`): features_es: INCOMPLETO(4/12)
+- **Replit** (`replit`): use_cases_es: COPIA_EN
+- **RepoClip** (`repoclip`): features_es: FORMATO_STRINGIFY · cons_es: PARECE_EN · use_cases_es: COPIA_EN
+- **Reshot AI** (`reshot-ai`): pros_es: COPIA_EN · cons_es: COPIA_EN · use_cases_es: COPIA_EN
+- **ResumeCoach** (`resumecoach`): features_es: PARECE_EN · pros_es: PARECE_EN
+- **ResumeTrick** (`resumetrick`): features_es: PARECE_EN · pros_es: COPIA_EN · cons_es: COPIA_EN · use_cases_es: PARCIAL(3/5)
+- **RewarxStudio** (`rewarxstudio`): features_es: PARCIAL(7/8)
+- **Riffusion** (`riffusion`): features_es: INCOMPLETO(4/15)
+- **Robopost AI** (`robopost-ai`): features_es: INCOMPLETO(5/10)
+- **Rodin** (`rodin`): features_es: PARCIAL(6/8) · use_cases_es: COPIA_EN
+- **ROK Solution** (`rok-solution`): features_es: PARECE_EN · pros_es: COPIA_EN · cons_es: COPIA_EN
+- **RoomGPT** (`roomgpt`): features_es: INCOMPLETO(7/10)
+- **Rose AI** (`rose-ai`): features_es: PARECE_EN
+- **Rows AI** (`rows-ai`): features_es: INCOMPLETO(8/10)
+- **Runware** (`runware`): features_es: INCOMPLETO(8/10)
+- **Runway** (`runway`): cons_es: COPIA_EN
+- **Rytr** (`rytr`): features_es: PARECE_EN · use_cases_es: PARCIAL(4/5)
+- **SalesCred PRO** (`salescred-pro`): features_es: PARCIAL(7/8) · pros_es: PARCIAL(2/4) · use_cases_es: PARCIAL(1/5)
+- **Salesforce AI** (`salesforce-ai`): features_es: PARECE_EN
+- **SalesTarget.ai** (`salestarget-ai`): features_es: PARCIAL(7/8) · pros_es: COPIA_EN · cons_es: COPIA_EN · use_cases_es: PARCIAL(3/5)
+- **Sapien** (`sapien`): features_es: INCOMPLETO(4/10)
+- **Scite** (`scite`): features_es: INCOMPLETO(7/10)
+- **Scottie** (`scottie`): features_es: PARECE_EN
+- **Scribble Diffusion** (`scribble-diffusion`): features_es: INCOMPLETO(7/10)
+- **SeaArt AI** (`seaart`): pros_es: COPIA_EN · cons_es: COPIA_EN · use_cases_es: PARECE_EN
+- **SellerPic** (`sellerpic`): features_es: PARCIAL(7/8)
+- **Semrush Advertising Toolkit** (`semrush-advertising-toolkit`): features_es: PARECE_EN · pros_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Semrush AI Visibility Toolkit** (`semrush-ai-visibility-toolkit`): features_es: PARCIAL(7/8)
+- **Semrush Content Toolkit** (`semrush-content-toolkit`): features_es: INCOMPLETO(8/10) · pros_es: COPIA_EN · cons_es: COPIA_EN
+- **Semrush One** (`semrush-one`): pros_es: COPIA_EN · use_cases_es: PARCIAL(3/5)
+- **SEO GPT** (`seo-gpt`): features_es: PARECE_EN
+- **SEOWriteX** (`seowritex`): use_cases_es: COPIA_EN
+- **Sferal** (`sferal`): pros_es: PARCIAL(1/5)
+- **Shakespeare** (`shakespeare`): features_es: PARECE_EN · cons_es: PARCIAL(1/3) · use_cases_es: PARCIAL(4/5)
+- **SheetAI.app** (`sheetai-app`): features_es: PARECE_EN · pros_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Shipixen** (`shipixen`): features_es: FORMATO_STRINGIFY · pros_es: PARCIAL(1/4) · use_cases_es: PARCIAL(3/5)
+- **Shopify** (`shopify`): features_es: INCOMPLETO(4/10) · use_cases_es: PARCIAL(3/5)
+- **ShortMake** (`shortmake`): features_es: PARECE_EN
+- **Shorts Generator** (`shorts-generator`): cons_es: COPIA_EN
+- **Shortwave** (`shortwave`): pros_es: COPIA_EN · cons_es: COPIA_EN
+- **Shuffll** (`shuffll`): cons_es: COPIA_EN · use_cases_es: PARCIAL(3/7)
+- **Sibyl AI** (`sibyl-ai`): features_es: PARECE_EN · use_cases_es: PARECE_EN
+- **Sierra** (`sierra`): features_es: PARCIAL(7/8) · pros_es: COPIA_EN
+- **Sigma AI Browser** (`sigma-ai-browser`): features_es: PARECE_EN · use_cases_es: PARCIAL(3/4)
+- **SimCam** (`simcam`): features_es: PARCIAL(7/8)
+- **Similar video** (`similar-video`): features_es: PARECE_EN
+- **Simplified** (`simplified`): pros_es: COPIA_EN · cons_es: COPIA_EN
+- **SiteExplainer** (`siteexplainer`): cons_es: COPIA_EN
+- **Siteline** (`siteline`): pros_es: PARCIAL(1/4)
+- **Slazzer** (`slazzer`): features_es: PARECE_EN
+- **SlideTeam AI Presentation Generator** (`slideteam-ai-presentation-generator`): use_cases_es: COPIA_EN
+- **Sloyd** (`sloyd`): features_es: INCOMPLETO(8/10)
+- **Smart Clerk** (`smart-clerk`): use_cases_es: COPIA_EN
+- **Smart Targeting** (`smart-targeting`): features_es: PARCIAL(7/8)
+- **Smartsheet** (`smartsheet`): use_cases_es: COPIA_EN
+- **SmartStudi Sidebar** (`smartstudi-sidebar`): pros_es: COPIA_EN · cons_es: COPIA_EN
+- **Smodin** (`smodin`): features_es: INCOMPLETO(4/11)
+- **SnapHeadshots** (`snapheadshots`): pros_es: COPIA_EN · cons_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Social Catfish Reverse Image Search** (`social-catfish-reverse-image-search`): use_cases_es: COPIA_EN
+- **SocialBee** (`socialbee`): features_es: PARECE_EN · use_cases_es: PARCIAL(4/5)
+- **Socratic by Google** (`socratic-by-google`): pros_es: PARCIAL(3/4) · cons_es: COPIA_EN
+- **SofaBrain** (`sofabrain`): cons_es: COPIA_EN
+- **Softr** (`softr`): features_es: PARECE_EN
+- **Solda AI** (`solda-ai`): features_es: INCOMPLETO(10/11)
+- **Solid** (`solid`): features_es: PARECE_EN
+- **Solvely** (`solvely`): features_es: INCOMPLETO(5/10)
+- **Soniox Speech-to-Text** (`soniox-speech-to-text`): features_es: PARECE_EN
+- **Soroco** (`soroco`): features_es: PARCIAL(7/8)
+- **Speaktor** (`speaktor`): features_es: PARECE_EN
+- **Speechify Studio - AI Voice Generator** (`speechify`): features_es: INCOMPLETO(4/10)
+- **Spellbook** (`spellbook`): features_es: INCOMPLETO(8/12)
+- **Spikes Studio** (`spikes-studio`): cons_es: COPIA_EN
+- **Spiritme** (`spiritme`): features_es: INCOMPLETO(4/15) · pros_es: PARCIAL(3/5) · use_cases_es: COPIA_EN
+- **Spoke.ai** (`spoke`): features_es: PARCIAL(7/8)
+- **Spotter Studio** (`spotter-studio`): cons_es: PARCIAL(1/3) · use_cases_es: COPIA_EN
+- **Squirrly SEO** (`squirrly-seo`): features_es: PARCIAL(7/8) · pros_es: COPIA_EN
+- **Stability** (`stability`): use_cases_es: COPIA_EN
+- **Stable Diffusion** (`stable-diffusion`): features_es: INCOMPLETO(6/10)
+- **Stammer** (`stammer`): cons_es: PARCIAL(1/3) · use_cases_es: COPIA_EN
+- **StealthMole** (`stealthmole`): features_es: INCOMPLETO(4/10)
+- **Stimuler** (`stimuler`): features_es: INCOMPLETO(12/15)
+- **Stormy** (`stormy`): features_es: FORMATO_STRINGIFY
+- **Straico** (`straico`): features_es: PARECE_EN
+- **Stratup.ai** (`stratupai`): features_es: PARECE_EN
+- **StreamAlive** (`streamalive`): use_cases_es: PARECE_EN
+- **Sully AI** (`sully-ai`): features_es: PARECE_EN
+- **Summify** (`summify`): features_es: PARECE_EN
+- **Suno** (`suno`): pros_es: COPIA_EN
+- **super.AI** (`super-ai`): features_es: PARCIAL(7/8) · pros_es: PARCIAL(1/4) · cons_es: COPIA_EN
+- **Superapp** (`superapp`): features_es: PARECE_EN
+- **Superflows** (`superflows`): use_cases_es: PARCIAL(3/5)
+- **Superhuman** (`superhuman`): use_cases_es: PARCIAL(3/5)
+- **Superintelligent** (`superintelligent`): features_es: INCOMPLETO(4/10)
+- **SuperX** (`superx`): pros_es: PARCIAL(1/5) · cons_es: COPIA_EN · use_cases_es: COPIA_EN
+- **SureThing** (`surething`): features_es: INCOMPLETO(4/12)
+- **Syllaby** (`syllaby`): features_es: FORMATO_STRINGIFY
+- **Synthesia** (`synthesia`): features_es: INCOMPLETO(4/10) · pros_es: COPIA_EN · cons_es: COPIA_EN · use_cases_es: PARCIAL(3/5)
+- **Synthesys** (`synthesys-x`): features_es: PARECE_EN
+- **SYSTRAN** (`systran`): features_es: PARECE_EN
+- **Tabnine** (`tabnine`): features_es: INCOMPLETO(8/10)
+- **Taggy** (`taggy`): cons_es: PARCIAL(1/3) · use_cases_es: COPIA_EN
+- **Talefy** (`talefy`): pros_es: COPIA_EN
+- **talk to dai** (`talk-to-dai`): features_es: PARCIAL(3/8)
+- **TalkPal** (`talkpal`): features_es: INCOMPLETO(4/10) · pros_es: COPIA_EN · cons_es: COPIA_EN
+- **tambo-ai** (`tambo-ai`): features_es: PARECE_EN
+- **Tangia** (`tangia`): features_es: PARCIAL(7/8)
+- **Tarotap** (`tarotap`): features_es: PARECE_EN
+- **TaxGPT** (`taxgpt`): cons_es: COPIA_EN
+- **Teachable Machine** (`teachable-machine`): features_es: PARCIAL(7/8)
+- **Teal Resume Builder** (`teal-resume-builder`): features_es: INCOMPLETO(4/10)
+- **Tely AI** (`tely-ai`): features_es: INCOMPLETO(8/10)
+- **Template.net** (`template-net`): features_es: PARCIAL(7/8) · pros_es: PARCIAL(4/5) · use_cases_es: PARECE_EN
+- **Terrakotta** (`terrakotta`): pros_es: COPIA_EN
+- **Text2SQL** (`text2sql`): features_es: INCOMPLETO(4/10)
+- **The Brief** (`the-brief`): features_es: PARCIAL(7/8)
+- **TheB.AI** (`theb-ai`): features_es: PARCIAL(7/8) · cons_es: COPIA_EN · use_cases_es: PARCIAL(4/5)
+- **Thoughtly** (`thoughtly`): features_es: PARCIAL(7/8) · pros_es: PARCIAL(2/4)
+- **ThumbnailAI** (`thumbnailai`): features_es: PARCIAL(7/8)
+- **Timelaps** (`timelaps`): features_es: INCOMPLETO(10/11) · use_cases_es: PARCIAL(4/5)
+- **timeOS** (`timeos`): pros_es: COPIA_EN · use_cases_es: PARCIAL(3/5)
+- **tl;dv** (`tldv`): features_es: PARECE_EN
+- **Together AI** (`together-ai`): cons_es: COPIA_EN · use_cases_es: PARCIAL(2/5)
+- **TollBit** (`tollbit`): features_es: PARECE_EN
+- **Top VS Best** (`top-vs-best`): features_es: INCOMPLETO(8/10)
+- **Topaz Labs** (`topaz-labs`): features_es: INCOMPLETO(8/10)
+- **Topview AI** (`topview-ai`): features_es: INCOMPLETO(4/10) · use_cases_es: COPIA_EN
+- **Trace** (`trace`): target_audience_es: PENDIENTE
+- **Trade Ideas** (`trade-ideas`): features_es: INCOMPLETO(4/10)
+- **Trading Literacy** (`trading-literacy`): use_cases_es: PARECE_EN
+- **Transcriptik** (`transcriptik`): cons_es: COPIA_EN
+- **Transcript.LOL** (`transcriptlol`): features_es: PARCIAL(6/8) · pros_es: PARCIAL(1/4) · cons_es: COPIA_EN
+- **Travel Plan AI** (`travel-plan-ai`): features_es: FORMATO_STRINGIFY
+- **Traycer** (`traycer`): use_cases_es: COPIA_EN
+- **Trello** (`trello`): features_es: PARECE_EN
+- **Trigify** (`trigify`): features_es: PARCIAL(6/8)
+- **Trint** (`trint`): features_es: PARECE_EN · use_cases_es: PARECE_EN
+- **Tripo AI** (`tripo-ai`): use_cases_es: PARCIAL(1/5)
+- **Trupeer** (`trupeer`): features_es: PARCIAL(7/8)
+- **TubeMagic** (`tubemagic`): features_es: PARECE_EN
+- **TurboScribe** (`turboscribe`): features_es: INCOMPLETO(8/11)
+- **TurnCage** (`turncage`): features_es: PARECE_EN
+- **Turnitin** (`turnitin`): features_es: PARCIAL(7/8)
+- **TutorAI** (`tutorai`): features_es: FORMATO_STRINGIFY
+- **Typeface** (`typeface`): features_es: INCOMPLETO(9/10) · pros_es: PARCIAL(2/4) · cons_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Undetectable ChatGPT Chrome Extension** (`undetectable-chatgpt-chrome-extension`): features_es: PARCIAL(9/10)
+- **UniFab Video Enhancer** (`unifab-video-enhancer`): pros_es: PARCIAL(3/4) · cons_es: COPIA_EN · use_cases_es: PARECE_EN
+- **Unreal Speech** (`unreal-speech`): use_cases_es: COPIA_EN
+- **Unriddle** (`unriddle`): features_es: PARECE_EN · cons_es: COPIA_EN
+- **UpSynth** (`upsynth`): features_es: PARECE_EN
+- **UpWin** (`upwin`): features_es: FORMATO_STRINGIFY
+- **Motion** (`usemotion`): pros_es: COPIA_EN · cons_es: COPIA_EN · use_cases_es: PARCIAL(4/6)
+- **Vacay** (`vacay`): use_cases_es: PARCIAL(3/5)
+- **Validator AI** (`validator-ai`): features_es: PARCIAL(6/8)
+- **Vance Video AI** (`vance-video-ai`): cons_es: PARCIAL(1/2)
+- **Vapi** (`vapi`): features_es: PARCIAL(7/8)
+- **Vectorize** (`vectorize`): features_es: FORMATO_STRINGIFY
+- **VectorShift** (`vectorshift`): features_es: PARECE_EN · pros_es: PARCIAL(1/4) · use_cases_es: COPIA_EN
+- **Velona** (`velona`): features_es: PARCIAL(5/8)
+- **Vertech Academy** (`vertech-academy`): features_es: PARCIAL(7/8)
+- **Vetted** (`vetted`): features_es: FORMATO_STRINGIFY
+- **Vibeo** (`vibeo`): features_es: PARECE_EN
+- **Vid.AI** (`vid-ai`): features_es: PARCIAL(7/8)
+- **VidAU** (`vidau`): features_es: PARCIAL(7/8)
+- **Video Candy** (`video-candy`): features_es: PARCIAL(6/8) · pros_es: COPIA_EN · cons_es: COPIA_EN
+- **VideoGen** (`videogen`): target_audience_es: PENDIENTE · features_es: INCOMPLETO(9/10)
+- **VideoIdeas.ai** (`videoideas-ai`): cons_es: COPIA_EN
+- **vidflux.ai** (`vidflux-ai`): pros_es: PARCIAL(1/4) · use_cases_es: COPIA_EN
+- **vidIQ** (`vidiq`): use_cases_es: COPIA_EN
+- **VidMage** (`vidmage`): cons_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Vidnoz** (`vidnoz`): features_es: PARCIAL(7/8)
+- **Vidu AI** (`vidu-ai`): features_es: PARCIAL(9/10)
+- **Viggle AI** (`viggle`): features_es: PARECE_EN
+- **Viktor** (`viktor`): features_es: PARECE_EN
+- **Vimeo AI** (`vimeo-ai`): use_cases_es: COPIA_EN
+- **Vimerse Studio** (`vimerse-studio`): features_es: PARECE_EN
+- **Vimi** (`vimi`): features_es: INCOMPLETO(5/10) · cons_es: COPIA_EN · use_cases_es: COPIA_EN
+- **ViralMoment** (`viralmoment`): cons_es: PARCIAL(1/3)
+- **Virtual House Flip** (`virtual-house-flip`): pros_es: PARCIAL(1/4) · cons_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Virtual Staging AI** (`virtual-staging-ai`): use_cases_es: PARCIAL(3/5)
+- **ViSenze** (`visenze`): features_es: INCOMPLETO(4/10)
+- **Visual Translate** (`visual-translate`): features_es: PARCIAL(7/8)
+- **vivago.ai** (`vivagoai`): features_es: INCOMPLETO(6/12)
+- **Viyou AI** (`viyou-ai`): features_es: INCOMPLETO(6/11)
+- **Vmake** (`vmake`): features_es: PARECE_EN
+- **Voctiv** (`voctiv`): pros_es: COPIA_EN · cons_es: COPIA_EN · use_cases_es: PARECE_EN
+- **VoiceAppear** (`voiceappear`): pros_es: COPIA_EN · cons_es: PARCIAL(1/3) · use_cases_es: PARCIAL(4/5)
+- **Vyro AI** (`vyro-ai`): features_es: INCOMPLETO(8/10)
+- **WalletFinder.ai** (`walletfinder-ai`): pros_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Wan** (`wan`): features_es: PARECE_EN
+- **Waydev** (`waydev`): features_es: INCOMPLETO(4/11) · pros_es: PARCIAL(1/5)
+- **We Made A Story** (`we-made-a-story`): features_es: PARECE_EN
+- **Webbotify** (`webbotify`): use_cases_es: PARCIAL(1/4)
+- **Wegic** (`wegic`): use_cases_es: PARCIAL(4/5)
+- **Whacka** (`whacka`): features_es: PARECE_EN
+- **Where To** (`where-to`): features_es: PARCIAL(7/8)
+- **Whoop** (`whoop`): features_es: PARCIAL(9/10)
+- **Windsurf** (`windsurf`): features_es: PARCIAL(6/8)
+- **Wisdomise** (`wisdomise`): features_es: PARCIAL(6/8)
+- **Wix Logo Maker** (`wix-logo-maker`): features_es: INCOMPLETO(4/10) · pros_es: PARCIAL(2/4)
+- **Woebot Health** (`woebot-health`): features_es: INCOMPLETO(4/10) · pros_es: PARCIAL(2/4)
+- **Wonder Studio** (`wonder-studio`): features_es: INCOMPLETO(8/10)
+- **Wondershare Virbo** (`wondershare-virbo`): features_es: PARCIAL(7/8)
+- **WordAI** (`wordai`): features_es: INCOMPLETO(6/11)
+- **Wordsmith** (`wordsmith`): features_es: PARCIAL(9/10)
+- **WOXO - Idea to Videos** (`woxo-idea-to-videos`): pros_es: PARECE_EN · use_cases_es: COPIA_EN
+- **WPTurbo** (`wpturbo`): features_es: INCOMPLETO(4/10)
+- **WriteHuman** (`writehuman`): pros_es: PARCIAL(1/4)
+- **Writesonic** (`writesonic`): features_es: PARECE_EN · pros_es: PARCIAL(1/4) · cons_es: COPIA_EN
+- **WTF Does This Company Do?** (`wtf-does-this-company-do`): cons_es: COPIA_EN
+- **Wuri** (`wuri`): use_cases_es: PARCIAL(4/5)
+- **Xano** (`xano`): features_es: INCOMPLETO(4/10)
+- **xeditai** (`xeditai`): features_es: INCOMPLETO(7/10)
+- **You** (`you`): features_es: PARECE_EN
+- **YouMind** (`youmind`): features_es: INCOMPLETO(8/10)
+- **Your Next Store** (`your-next-store`): features_es: INCOMPLETO(8/10)
+- **YouTube Summarizer** (`youtube-summarizer`): features_es: PARCIAL(7/8)
+- **Zapier** (`zapier`): features_es: PARCIAL(7/8) · cons_es: COPIA_EN
+- **Zapt** (`zapt`): features_es: PARECE_EN
+- **ZenAI** (`zenai`): features_es: PARECE_EN
+- **ZenCall.ai** (`zencall-ai`): features_es: PARCIAL(6/8) · cons_es: COPIA_EN · use_cases_es: COPIA_EN
+- **Zenity** (`zenity`): features_es: PARECE_EN
+- **Zepic** (`zepic`): use_cases_es: PARCIAL(1/5)
+- **Zing Coach** (`zing-coach`): features_es: PARECE_EN
+- **Zoho Sheet** (`zoho-sheet`): features_es: INCOMPLETO(4/10)
+- **Zylon** (`zylon`): features_es: PARCIAL(6/8)
