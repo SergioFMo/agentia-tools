@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Sparkles, Search, Zap, TrendingUp, ArrowRight, ThumbsUp } from 'lucide-react';
+import { CategoriesSection } from '@/components/home/categories-section';
 import { cookies } from 'next/headers';
 import { createClient } from '@supabase/supabase-js';
 
@@ -84,6 +85,14 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* Categories Section */}
+      <CategoriesSection
+        t={{
+          title: locale === 'es' ? 'Explora por categoría' : 'Explore by category',
+          tools: locale === 'es' ? 'herramientas' : 'tools',
+        }}
+      />
 
       {/* Featured Tools Section */}
       <section className="py-16">
