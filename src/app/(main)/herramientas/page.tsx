@@ -1,10 +1,22 @@
 import { createClient } from '@supabase/supabase-js';
 import Link from 'next/link';
+import { cookies } from 'next/headers';
 import FilterBar from './filter-bar';
 
 export const dynamic = 'force-dynamic';
 
 const TOOL_COLUMNS = 'id,slug,name,tagline,tagline_es,logo_url,pricing_type,avg_rating,review_count,is_featured,category';
+
+async function getLocale(): Promise<'es' | 'en'> {
+  try {
+    const cookieStore = await cookies();
+    const saved = cookieStore.get('agentia-lang')?.value;
+    if (saved === 'en' || saved === 'es') return saved;
+  } catch {
+    // ignore
+  }
+  return 'es';
+}
 
 async function getTools() {
   const supabase = createClient(
@@ -54,8 +66,29 @@ export default async function HerramientasPage({
   searchParams: Promise<{ q?: string; pricing?: string; category?: string; sort?: string }>;
 }) {
   const tools = await getTools();
+  const locale = await getLocale();
+  const isEs = locale === 'es';
   const params = await searchParams;
   const { q = '', pricing = '', category = '', sort = 'featured' } = params;
+
+  // Copy UI según idioma
+  const copy = {
+    title: isEs ? 'Herramientas' : 'Tools',
+    noResults: isEs ? 'No se encontraron herramientas.' : 'No tools found.',
+  };
+
+  // Etiquetas de pricing según idioma
+  const pricingLabel = (p: string) => {
+    const map: Record<string, [string, string]> = {
+      free: ['Gratis', 'Free'],
+      freemium: ['Freemium', 'Freemium'],
+      paid: ['De pago', 'Paid'],
+      contact: ['Consultar', 'Contact'],
+      'open-source': ['Código abierto', 'Open Source'],
+    };
+    const pair = map[p];
+    return pair ? (isEs ? pair[0] : pair[1]) : p;
+  };
 
   // Filter server-side
   let filtered = tools;
@@ -65,7 +98,8 @@ export default async function HerramientasPage({
     filtered = filtered.filter(
       (t) =>
         t.name.toLowerCase().includes(lower) ||
-        (t.tagline_es || t.tagline).toLowerCase().includes(lower)
+        (t.tagline_es || t.tagline).toLowerCase().includes(lower) ||
+        (t.tagline || '').toLowerCase().includes(lower)
     );
   }
 
@@ -82,12 +116,14 @@ export default async function HerramientasPage({
   return (
     <div className="min-h-screen bg-background">
       <div className="container mx-auto px-4 py-8">
-        <h1 className="text-2xl font-bold mb-4">Herramientas ({filtered.length})</h1>
+        <h1 className="text-2xl font-bold mb-4">
+          {copy.title} ({filtered.length})
+        </h1>
 
-        <FilterBar q={q} pricing={pricing} category={category} sort={sort} />
+        <FilterBar q={q} pricing={pricing} category={category} sort={sort} locale={locale} />
 
         {filtered.length === 0 ? (
-          <p className="text-muted-foreground">No se encontraron herramientas.</p>
+          <p className="text-muted-foreground">{copy.noResults}</p>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             {filtered.map((tool) => (
@@ -117,9 +153,9 @@ export default async function HerramientasPage({
                     )}
                   </div>
                   <p className="text-xs text-muted-foreground truncate">
-                    {tool.tagline_es || tool.tagline}
+                    {isEs ? (tool.tagline_es || tool.tagline) : (tool.tagline || tool.tagline_es)}
                   </p>
-                  <p className="text-xs text-muted-foreground capitalize">{tool.pricing_type}</p>
+                  <p className="text-xs text-muted-foreground">{pricingLabel(tool.pricing_type)}</p>
                 </div>
               </Link>
             ))}

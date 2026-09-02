@@ -1,5 +1,6 @@
 'use client';
 import { createContext, useContext, useState, useEffect, ReactNode } from 'react';
+import { useRouter } from 'next/navigation';
 
 export type Locale = 'es' | 'en';
 
@@ -265,6 +266,7 @@ const LanguageContext = createContext<LanguageContextType | null>(null);
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const [locale, setLocaleState] = useState<Locale>('es');
   const [mounted, setMounted] = useState(false);
+  const router = useRouter();
 
   useEffect(() => {
     setMounted(true);
@@ -282,6 +284,8 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     localStorage.setItem(STORAGE_KEY, newLocale);
     document.cookie = `${STORAGE_KEY}=${newLocale};path=/;max-age=31536000`;
     window.dispatchEvent(new Event('langchange'));
+    // Refrescar Server Components (listado /herramientas renderiza según cookie)
+    router.refresh();
   };
 
   // Always render with 'es' on server to prevent hydration mismatch

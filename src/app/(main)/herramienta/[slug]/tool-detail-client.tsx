@@ -10,16 +10,11 @@ import { useLanguage } from '@/lib/i18n';
 import { useTranslatedTool } from '@/lib/use-translated-tool';
 import type { Tool } from '@/lib/types';
 
-interface ToolDetailClientProps {
-  tool: Tool;
-  initialLocale?: string;
-}
-
-export default function ToolDetailClient({ tool, initialLocale }: ToolDetailClientProps) {
-  // Use initialLocale from server for SSR, then LanguageContext for client updates
+export default function ToolDetailClient({ tool }: { tool: Tool; initialLocale?: string }) {
+  // Locale del LanguageContext (toggle) — la cookie agentia-lang ya llega al server,
+  // pero el contenido reactivo vive en el cliente para cambiar sin recargar.
   const { locale, t } = useLanguage();
-  const activeLocale = initialLocale || locale;
-  const translated = useTranslatedTool(tool, activeLocale);
+  const translated = useTranslatedTool(tool, locale);
 
   // Localized UI strings
   const backLabel = locale === 'es' ? 'Volver al directorio' : 'Back to directory';

@@ -309,6 +309,8 @@ export default function ComparativasClient() {
 function ComparisonTable({ tools, loading }: { tools: Tool[]; loading: boolean }) {
   const { locale } = useLanguage();
   const tn = (es: string, en: string) => (locale === 'es' ? es : en);
+  // Sufijo de campos localizados según idioma seleccionado
+  const suf: '_es' | '_en' = locale === 'es' ? '_es' : '_en';
 
   // Helper para campos localizados
   const loc = (t: Tool, base: string, suffix: '_es' | '_en'): string => {
@@ -366,7 +368,7 @@ function ComparisonTable({ tools, loading }: { tools: Tool[]; loading: boolean }
                     <div className="flex-1 min-w-0">
                       <div className="font-bold group-hover:text-accent truncate">{t.name}</div>
                       <div className="text-xs text-muted-foreground line-clamp-2 mt-0.5">
-                        {loc(t, 'tagline', '_es')}
+                        {loc(t, 'tagline', suf)}
                       </div>
                     </div>
                   </Link>
@@ -427,14 +429,14 @@ function ComparisonTable({ tools, loading }: { tools: Tool[]; loading: boolean }
             <Row label={tn('Descripción', 'Description')} tools={tools}>
               {(t) => (
                 <p className="text-sm text-muted-foreground line-clamp-3">
-                  {loc(t, 'description', '_es')}
+                  {loc(t, 'description', suf)}
                 </p>
               )}
             </Row>
             {/* Features */}
             <Row label={tn('Características', 'Features')} tools={tools}>
               {(t) => {
-                const fs = locArr(t, 'features', '_es');
+                const fs = locArr(t, 'features', suf);
                 return fs.length > 0 ? (
                   <ul className="space-y-1 text-sm">
                     {fs.slice(0, 4).map((f, i) => (
@@ -451,7 +453,7 @@ function ComparisonTable({ tools, loading }: { tools: Tool[]; loading: boolean }
             {/* Pros */}
             <Row label={tn('Pros', 'Pros')} tools={tools}>
               {(t) => {
-                const ps = locArr(t, 'pros', '_es');
+                const ps = locArr(t, 'pros', suf);
                 return ps.length > 0 ? (
                   <ul className="space-y-1 text-sm">
                     {ps.slice(0, 3).map((p, i) => (
@@ -467,7 +469,7 @@ function ComparisonTable({ tools, loading }: { tools: Tool[]; loading: boolean }
             {/* Cons */}
             <Row label={tn('Contras', 'Cons')} tools={tools}>
               {(t) => {
-                const cs = locArr(t, 'cons', '_es');
+                const cs = locArr(t, 'cons', suf);
                 return cs.length > 0 ? (
                   <ul className="space-y-1 text-sm">
                     {cs.slice(0, 3).map((c, i) => (
@@ -483,7 +485,7 @@ function ComparisonTable({ tools, loading }: { tools: Tool[]; loading: boolean }
             {/* Use cases */}
             <Row label={tn('Casos de uso', 'Use cases')} tools={tools}>
               {(t) => {
-                const uc = locArr(t, 'use_cases', '_es');
+                const uc = locArr(t, 'use_cases', suf);
                 return uc.length > 0 ? (
                   <div className="flex flex-wrap gap-1">
                     {uc.slice(0, 3).map((u, i) => (

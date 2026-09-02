@@ -3,12 +3,45 @@ export default function FilterBar({
   pricing,
   category,
   sort,
+  locale = 'es',
 }: {
   q: string;
   pricing: string;
   category: string;
   sort: string;
+  locale?: string;
 }) {
+  const isEs = locale !== 'en';
+
+  const copy = {
+    searchPlaceholder: isEs ? 'Buscar herramientas...' : 'Search tools...',
+    pricing: isEs ? 'Precio' : 'Pricing',
+    category: isEs ? 'Categoría' : 'Category',
+    sort: isEs ? 'Orden' : 'Sort',
+    submit: isEs ? 'Filtrar' : 'Filter',
+    allPrices: isEs ? 'Todos los precios' : 'All prices',
+    allCategories: isEs ? 'Todas' : 'All',
+    featured: isEs ? 'Destacadas' : 'Featured',
+    nameAZ: isEs ? 'Nombre A-Z' : 'Name A-Z',
+    bestRated: isEs ? 'Mejor valoradas' : 'Best rated',
+    free: isEs ? 'Gratis' : 'Free',
+    paid: isEs ? 'De pago' : 'Paid',
+    contact: isEs ? 'Consultar' : 'Contact',
+  };
+
+  const categories: [string, string, string][] = [
+    ['writing', 'Escritura', 'Writing'],
+    ['code', 'Código', 'Code'],
+    ['video', 'Vídeo', 'Video'],
+    ['audio', 'Audio', 'Audio'],
+    ['design', 'Diseño', 'Design'],
+    ['marketing', 'Marketing', 'Marketing'],
+    ['productivity', 'Productividad', 'Productivity'],
+    ['analytics', 'Analítica', 'Analytics'],
+    ['research', 'Investigación', 'Research'],
+    ['other', 'Otros', 'Other'],
+  ];
+
   return (
     <form
       method="get"
@@ -21,7 +54,7 @@ export default function FilterBar({
         type="search"
         name="q"
         defaultValue={q}
-        placeholder="Buscar herramientas..."
+        placeholder={copy.searchPlaceholder}
         className="flex-1 min-w-[200px] px-3 py-2 border rounded-lg bg-background text-foreground text-sm"
       />
 
@@ -31,11 +64,11 @@ export default function FilterBar({
         defaultValue={pricing}
         className="px-3 py-2 border rounded-lg bg-background text-foreground text-sm"
       >
-        <option value="">Precio</option>
-        <option value="free">Gratis</option>
+        <option value="">{copy.pricing}</option>
+        <option value="free">{copy.free}</option>
         <option value="freemium">Freemium</option>
-        <option value="paid">De pago</option>
-        <option value="contact">Consultar</option>
+        <option value="paid">{copy.paid}</option>
+        <option value="contact">{copy.contact}</option>
       </select>
 
       {/* Category filter */}
@@ -44,17 +77,12 @@ export default function FilterBar({
         defaultValue={category}
         className="px-3 py-2 border rounded-lg bg-background text-foreground text-sm"
       >
-        <option value="">Categoría</option>
-        <option value="writing">Escritura</option>
-        <option value="code">Código</option>
-        <option value="video">Vídeo</option>
-        <option value="audio">Audio</option>
-        <option value="design">Diseño</option>
-        <option value="marketing">Marketing</option>
-        <option value="productivity">Productividad</option>
-        <option value="analytics">Analítica</option>
-        <option value="research">Investigación</option>
-        <option value="other">Otros</option>
+        <option value="">{copy.category}</option>
+        {categories.map(([value, es, en]) => (
+          <option key={value} value={value}>
+            {isEs ? es : en}
+          </option>
+        ))}
       </select>
 
       {/* Sort */}
@@ -63,10 +91,10 @@ export default function FilterBar({
         defaultValue={sort}
         className="px-3 py-2 border rounded-lg bg-background text-foreground text-sm"
       >
-        <option value="">Orden</option>
-        <option value="featured">Destacadas</option>
-        <option value="name">Nombre A-Z</option>
-        <option value="rating">Mejor valoradas</option>
+        <option value="">{copy.sort}</option>
+        <option value="featured">{copy.featured}</option>
+        <option value="name">{copy.nameAZ}</option>
+        <option value="rating">{copy.bestRated}</option>
       </select>
 
       {/* Submit */}
@@ -74,7 +102,7 @@ export default function FilterBar({
         type="submit"
         className="px-4 py-2 border rounded-lg bg-muted text-foreground text-sm hover:bg-accent"
       >
-        Filtrar
+        {copy.submit}
       </button>
     </form>
   );
