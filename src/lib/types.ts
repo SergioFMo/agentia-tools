@@ -31,6 +31,7 @@ export interface Tool {
   integration_with?: string[];
   avg_rating?: number;
   review_count?: number;
+  upvotes?: number;
   is_featured?: boolean;
   is_premium?: boolean;
   created_at: string;

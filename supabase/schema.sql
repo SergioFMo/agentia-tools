@@ -46,6 +46,7 @@ CREATE TABLE tools (
   integration_with JSONB DEFAULT '[]',
   avg_rating DECIMAL(3,2) DEFAULT 0,
   review_count INTEGER DEFAULT 0,
+  upvotes INTEGER DEFAULT 0,
   is_featured BOOLEAN DEFAULT false,
   is_premium BOOLEAN DEFAULT false,
   embedding VECTOR(1536),

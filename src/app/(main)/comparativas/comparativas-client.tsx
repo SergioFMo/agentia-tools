@@ -5,7 +5,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
-import { X, Plus, ArrowRight, Sparkles, Star, Zap, Check, Minus, ExternalLink } from 'lucide-react';
+import { X, Plus, ArrowRight, Sparkles, ThumbsUp, Zap, Check, Minus, ExternalLink } from 'lucide-react';
 import { useLanguage } from '@/lib/i18n';
 import { CATEGORIES, getCategoryLabel, getCategoryIcon } from '@/lib/categories';
 import Link from 'next/link';
@@ -402,15 +402,12 @@ function ComparisonTable({ tools, loading }: { tools: Tool[]; loading: boolean }
                 </Badge>
               )}
             </Row>
-            {/* Rating */}
-            <Row label={tn('Valoración', 'Rating')} tools={tools}>
-              {(t) => t.avg_rating ? (
+            {/* Votes */}
+            <Row label={tn('Votos', 'Votes')} tools={tools}>
+              {(t) => t.upvotes ? (
                 <div className="flex items-center gap-1">
-                  <Star className="h-4 w-4 fill-yellow-400 text-yellow-400" />
-                  <span className="font-semibold">{t.avg_rating.toFixed(1)}</span>
-                  {t.review_count && (
-                    <span className="text-xs text-muted-foreground">({t.review_count.toLocaleString()})</span>
-                  )}
+                  <ThumbsUp className="h-4 w-4 text-muted-foreground" />
+                  <span className="font-semibold">{t.upvotes}</span>
                 </div>
               ) : <Minus className="h-4 w-4 text-muted-foreground" />}
             </Row>

@@ -5,7 +5,7 @@ import FilterBar from './filter-bar';
 
 export const dynamic = 'force-dynamic';
 
-const TOOL_COLUMNS = 'id,slug,name,tagline,tagline_es,logo_url,pricing_type,avg_rating,review_count,is_featured,category';
+const TOOL_COLUMNS = 'id,slug,name,tagline,tagline_es,logo_url,pricing_type,upvotes,is_featured,category';
 
 async function getLocale(): Promise<'es' | 'en'> {
   try {
@@ -48,7 +48,7 @@ async function getTools() {
 
 function sortTools(tools: any[], sortBy: string) {
   if (sortBy === 'rating') {
-    return [...tools].sort((a, b) => (b.avg_rating ?? 0) - (a.avg_rating ?? 0));
+    return [...tools].sort((a, b) => (b.upvotes ?? 0) - (a.upvotes ?? 0));
   }
   if (sortBy === 'name') {
     return [...tools].sort((a, b) => a.name.localeCompare(b.name));
@@ -56,7 +56,7 @@ function sortTools(tools: any[], sortBy: string) {
   return [...tools].sort((a, b) => {
     if (a.is_featured && !b.is_featured) return -1;
     if (!a.is_featured && b.is_featured) return 1;
-    return (b.avg_rating ?? 0) - (a.avg_rating ?? 0);
+    return (b.upvotes ?? 0) - (a.upvotes ?? 0);
   });
 }
 
