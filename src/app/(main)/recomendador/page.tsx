@@ -877,12 +877,20 @@ export default function RecommenderPage() {
             <div className="mt-6">
               <p className="text-sm text-muted-foreground mb-3">{translations.exampleQueries}</p>
               <div className="flex flex-wrap gap-2">
-                {[
-                  'Automatizar soporte al cliente de mi e-commerce',
-                  'Crear contenido para redes sociales',
-                  'Análisis predictivo de ventas',
-                  'Asistente virtual para agenda y tareas',
-                ].map((example) => (
+                {(lang === 'es'
+                  ? [
+                      'Automatizar soporte al cliente de mi e-commerce',
+                      'Crear contenido para redes sociales',
+                      'Análisis predictivo de ventas',
+                      'Asistente virtual para agenda y tareas',
+                    ]
+                  : [
+                      'Automate customer support for my e-commerce',
+                      'Create content for social media',
+                      'Predictive sales analytics',
+                      'Virtual assistant for scheduling and tasks',
+                    ]
+                ).map((example) => (
                   <Button
                     key={example}
                     variant="outline"
