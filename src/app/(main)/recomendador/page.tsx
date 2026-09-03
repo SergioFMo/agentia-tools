@@ -289,6 +289,11 @@ export default function RecommenderPage() {
   const [mode, setMode] = useState<'wizard' | 'conversational'>('wizard');
   const [wizardStep, setWizardStep] = useState(0);
   const [wizardAnswers, setWizardAnswers] = useState<Record<string, string>>({});
+
+  // Filtros duros
+  const [filterFreeOnly, setFilterFreeOnly] = useState(false);
+  const [filterApiOnly, setFilterApiOnly] = useState(false);
+  const [filterMaxPrice, setFilterMaxPrice] = useState<number>(500);
   const [conversationalInput, setConversationalInput] = useState('');
   const [interpretedQuery, setInterpretedQuery] = useState('');
   const [autoSubmitEnabled, setAutoSubmitEnabled] = useState(true);
@@ -468,17 +473,26 @@ export default function RecommenderPage() {
   // IMPORTANT: Don't fall back to hardcoded sampleRecommendations - show empty state instead
   const recommendations = typeof window !== 'undefined' ? (window.__agentiaRecommendations || []) : [];
 
-  // Dynamic summary calculations from actual recommended tools
-  const prices = recommendations.map((r: any) => r.tool.price_monthly || 0).filter((p: number) => p > 0);
+  // Filtro duro client-side sobre los resultados del embedding
+  const filteredRecommendations = recommendations.filter((rec: any) => {
+    if (filterFreeOnly && rec.tool.pricing_type !== 'free' && rec.tool.pricing_type !== 'freemium') return false;
+    if (filterApiOnly && !rec.tool.api_available) return false;
+    const price = rec.tool.price_monthly || 0;
+    if (price > 0 && price > filterMaxPrice) return false;
+    return true;
+  });
+
+  // Dynamic summary calculations from actual recommended tools (based on filtered set)
+  const prices = filteredRecommendations.map((r: any) => r.tool.price_monthly || 0).filter((p: number) => p > 0);
   const totalMonthly = prices.reduce((s: number, p: number) => s + p, 0);
   const avgMonthly = prices.length > 0 ? Math.round(totalMonthly / prices.length) : 0;
   const minMonthly = prices.length > 0 ? Math.min(...prices) : 0;
   const maxMonthly = prices.length > 0 ? Math.max(...prices) : 0;
+  const roiHoursTotal = Math.min(filteredRecommendations.length * 5, 20);
   const roiHoursPerTool = recommendations.length > 0 ? Math.max(3, Math.round(18 / recommendations.length)) : 0;
   const implDaysMap: Record<number, string> = { 1: '1', 2: '1-2', 3: '1-3', 4: '2-4', 5: '2-5' };
-  const implDaysKey = Math.min(recommendations.length, 5) as keyof typeof implDaysMap;
+  const implDaysKey = Math.min(filteredRecommendations.length, 5) as keyof typeof implDaysMap;
   const dynImplDays = implDaysMap[implDaysKey] || '1-3';
-  const roiHoursTotal = Math.min(20, Math.max(4, Math.round(recommendations.length * 5)));
 
   if (showResults) {
     return (
@@ -532,8 +546,78 @@ export default function RecommenderPage() {
           </Card>
 
           {/* Recommended Tools */}
-          <div className="space-y-6">
-            <h2 className="text-2xl font-bold">{translations.recommendedTools}</h2>
+          <div className="space-y-4">
+            <div className="flex flex-wrap items-center gap-3">
+              <h2 className="text-2xl font-bold">{translations.recommendedTools}</h2>
+              <div className="flex flex-wrap items-center gap-3 ml-auto">
+                {/* Toggle: Solo gratuitas */}
+                <label className="flex items-center gap-2 text-sm cursor-pointer select-none">
+                  <input
+                    type="checkbox"
+                    checked={filterFreeOnly}
+                    onChange={(e) => setFilterFreeOnly(e.target.checked)}
+                    className="w-4 h-4 accent-accent"
+                  />
+                  {lang === 'es' ? 'Solo gratuitas' : 'Free only'}
+                </label>
+                {/* Toggle: Solo con API */}
+                <label className="flex items-center gap-2 text-sm cursor-pointer select-none">
+                  <input
+                    type="checkbox"
+                    checked={filterApiOnly}
+                    onChange={(e) => setFilterApiOnly(e.target.checked)}
+                    className="w-4 h-4 accent-accent"
+                  />
+                  {lang === 'es' ? 'Solo con API' : 'API only'}
+                </label>
+                {/* Precio máximo */}
+                <label className="flex items-center gap-2 text-sm cursor-pointer select-none">
+                  {lang === 'es' ? 'Max:' : 'Max:'}
+                  <select
+                    value={filterMaxPrice}
+                    onChange={(e) => setFilterMaxPrice(Number(e.target.value))}
+                    className="border border-input bg-background rounded-md px-2 py-1 text-sm"
+                  >
+                    <option value={500}>$500</option>
+                    <option value={200}>$200</option>
+                    <option value={100}>$100</option>
+                    <option value={50}>$50</option>
+                    <option value={20}>$20</option>
+                    <option value={0}>{lang === 'es' ? 'Gratis' : 'Free'}</option>
+                  </select>
+                </label>
+                {(filterFreeOnly || filterApiOnly || filterMaxPrice < 500) && (
+                  <button
+                    onClick={() => { setFilterFreeOnly(false); setFilterApiOnly(false); setFilterMaxPrice(500); }}
+                    className="text-xs text-accent hover:underline"
+                  >
+                    {lang === 'es' ? 'Limpiar' : 'Clear'}
+                  </button>
+                )}
+              </div>
+            </div>
+            <div className="flex flex-wrap gap-2 text-xs text-muted-foreground">
+              <span>
+                {filteredRecommendations.length !== recommendations.length
+                  ? `${lang === 'es'
+                      ? `${filteredRecommendations.length} de ${recommendations.length} herramientas`
+                      : `${filteredRecommendations.length} of ${recommendations.length} tools`
+                    }`
+                  : `${recommendations.length} ${lang === 'es' ? 'herramientas' : 'tools'}`
+                }
+              </span>
+            </div>
+            {filteredRecommendations.length === 0 && recommendations.length > 0 && (
+              <Card>
+                <CardContent className="p-6 text-center">
+                  <p className="text-muted-foreground">
+                    {lang === 'es'
+                      ? 'Ningún resultado con los filtros activos. Prueba a limpiarlos.'
+                      : 'No results match the active filters. Try clearing them.'}
+                  </p>
+                </CardContent>
+              </Card>
+            )}
             {recommendations.length === 0 ? (
               <Card>
                 <CardContent className="p-8 text-center">
@@ -546,7 +630,7 @@ export default function RecommenderPage() {
               </Card>
             ) : (
               <div className="space-y-6">
-                {recommendations.map((rec, index) => {
+                {filteredRecommendations.map((rec, index) => {
                   const isSelected = selectedForCompare.includes(rec.tool.id);
                   return (
                   <Card key={rec.tool.id} className={`overflow-hidden ${isSelected ? 'ring-2 ring-accent' : ''}`}>

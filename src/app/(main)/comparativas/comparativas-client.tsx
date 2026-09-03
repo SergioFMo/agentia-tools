@@ -54,12 +54,13 @@ export default function ComparativasClient() {
   useEffect(() => {
     if (typeof window === 'undefined' || !toolsLoaded) return;
     const params = new URLSearchParams(window.location.search);
-    const idsParam = params.get('ids');
-    if (idsParam) {
-      const slugs = idsParam.split(',').filter(Boolean).slice(0, MAX_COMPARE);
+    const toolsParam = params.get('tools');  // param name from recommendador
+    if (toolsParam) {
+      const parts = toolsParam.split(',').filter(Boolean).slice(0, MAX_COMPARE);
       const ids: string[] = [];
-      for (const slug of slugs) {
-        const t = availableTools.find(x => x.slug === slug || x.id === slug);
+      for (const part of parts) {
+        // part may be a slug (preferred) or an id — try slug first
+        const t = availableTools.find(x => x.slug === part || x.id === part);
         if (t && !ids.includes(t.id)) ids.push(t.id);
       }
       if (ids.length >= MIN_COMPARE) setSelectedIds(ids);
