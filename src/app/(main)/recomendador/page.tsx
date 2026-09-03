@@ -16,6 +16,7 @@ import {
   ArrowLeft,
   CheckCircle,
   ThumbsUp,
+  Loader2,
   DollarSign,
   Clock,
   Lightbulb,
@@ -228,6 +229,8 @@ const t = {
     describeSituation: 'Describe tu situación',
     naturalLanguage: 'Escribe en lenguaje natural qué necesitas resolver. Cuanto más detalles, mejores recomendaciones.',
     analyzing: 'Analizando...',
+    searching: 'Buscando herramientas...',
+    workingOnIt: 'El Recomendador está buscando tus herramientas perfectas. Un momento...',
     getRecommendations: 'Obtener recomendaciones',
     previous: 'Anterior',
     next: 'Siguiente',
@@ -261,6 +264,8 @@ const t = {
     describeSituation: 'Describe your situation',
     naturalLanguage: 'Write in natural language what you need to solve. The more details, the better recommendations.',
     analyzing: 'Analyzing...',
+    searching: 'Searching tools...',
+    workingOnIt: 'The Recommender is finding your perfect tools. One moment...',
     getRecommendations: 'Get recommendations',
     previous: 'Previous',
     next: 'Next',
@@ -773,13 +778,20 @@ export default function RecommenderPage() {
                   </Button>
                   <Button
                     onClick={handleWizardNext}
-                    disabled={!wizardAnswers[currentStep.id]}
+                    disabled={!wizardAnswers[currentStep.id] || (wizardStep === wizardSteps.length - 1 && isLoading)}
                   >
                     {wizardStep === wizardSteps.length - 1 ? (
-                      <>
-                        <Sparkles className="mr-2 h-4 w-4" />
-                        {translations.getRecommendations}
-                      </>
+                      isLoading ? (
+                        <>
+                          <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+                          {translations.searching}
+                        </>
+                      ) : (
+                        <>
+                          <Sparkles className="mr-2 h-4 w-4" />
+                          {translations.getRecommendations}
+                        </>
+                      )
                     ) : (
                       <>
                         {translations.next}
@@ -788,6 +800,12 @@ export default function RecommenderPage() {
                     )}
                   </Button>
                 </div>
+                {wizardStep === wizardSteps.length - 1 && isLoading && (
+                  <div className="mt-4 flex items-center justify-center gap-2 text-sm text-muted-foreground">
+                    <Loader2 className="h-4 w-4 animate-spin" />
+                    <span>{translations.workingOnIt}</span>
+                  </div>
+                )}
               </CardContent>
             </Card>
           </TabsContent>
