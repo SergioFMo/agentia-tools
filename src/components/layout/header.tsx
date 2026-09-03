@@ -21,11 +21,11 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/50 bg-background/80 backdrop-blur-md">
       <div className="container mx-auto px-4">
-        <div className="flex h-16 items-center justify-between">
+        <div className="flex h-18 items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2">
-            <Image src="/logo-lg.png" alt="Agentia Tools" width={36} height={36} className="rounded-lg" />
-            <span className="text-xl font-bold text-primary">Agentia Tools</span>
+          <Link href="/" className="flex items-center gap-3">
+            <Image src="/logo-lg.png" alt="Agentia Tools" width={48} height={48} className="rounded-lg" />
+            <span className="text-2xl font-bold text-primary tracking-tight">Agentia Tools</span>
           </Link>
 
           {/* Desktop Navigation */}
