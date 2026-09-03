@@ -51,6 +51,9 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  other: {
+    'impact-site-verification': '1b8028ff-1626-4f0a-b3b2-06cfe4036f05',
+  },
   icons: {
     icon: '/favicon.png',
     shortcut: '/favicon.png',
