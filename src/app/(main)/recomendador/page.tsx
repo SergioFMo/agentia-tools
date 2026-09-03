@@ -15,7 +15,7 @@ import {
   ArrowRight,
   ArrowLeft,
   CheckCircle,
-  Star,
+  ThumbsUp,
   DollarSign,
   Clock,
   Lightbulb,
@@ -138,8 +138,8 @@ const sampleRecommendations: {
       use_cases: ['Soporte automatizado', 'Chatbots', 'Asistentes'],
       pros: ['Interfaz intuitiva', 'Altamente versátil', 'API completa'],
       cons: ['Coste en uso intensivo', 'Limitaciones en tiempo real'],
-      avg_rating: 4.8,
-      review_count: 15420,
+      upvotes: 342,
+
       is_featured: true,
       created_at: '2024-01-01',
       updated_at: '2024-01-01',
@@ -163,8 +163,8 @@ const sampleRecommendations: {
       use_cases: ['Análisis', 'Asistentes', 'Documentos'],
       pros: ['Contexto largo (200k)', 'Seguridad', 'RGPD compliant'],
       cons: ['Menos plugins', 'Interfaz menos intuitiva'],
-      avg_rating: 4.9,
-      review_count: 11234,
+      upvotes: 2851,
+
       is_featured: true,
       created_at: '2024-01-01',
       updated_at: '2024-01-01',
@@ -188,8 +188,8 @@ const sampleRecommendations: {
       use_cases: ['Soporte', 'Onboarding', 'Conversational Marketing'],
       pros: ['Plataforma completa', 'Integraciones', 'Analytics'],
       cons: ['Precio alto', 'Curva de aprendizaje'],
-      avg_rating: 4.6,
-      review_count: 5600,
+      upvotes: 187,
+
       is_featured: false,
       created_at: '2024-01-01',
       updated_at: '2024-01-01',
@@ -350,7 +350,7 @@ export default function RecommenderPage() {
             pros: tool.pros || [],
             cons: tool.cons || [],
             avg_rating: tool.rating || 4.0,
-            review_count: tool.review_count || 0,
+            upvotes: tool.upvotes ?? 0,
             is_featured: tool.is_featured || false,
             created_at: new Date().toISOString(),
             updated_at: new Date().toISOString(),
@@ -401,7 +401,7 @@ export default function RecommenderPage() {
             pros: tool.pros || [],
             cons: tool.cons || [],
             avg_rating: tool.rating || 4.0,
-            review_count: tool.review_count || 0,
+            upvotes: tool.upvotes ?? 0,
             is_featured: tool.is_featured || false,
             created_at: new Date().toISOString(),
             updated_at: new Date().toISOString(),
@@ -572,10 +572,10 @@ export default function RecommenderPage() {
                           <div>
                             <h3 className="text-xl font-semibold">{rec.tool.name}</h3>
                             <p className="text-sm text-muted-foreground">{rec.tool.tagline}</p>
-                            <div className="flex items-center gap-1 mt-2">
-                              <Star className="h-4 w-4 fill-accent text-accent" />
-                              <span className="font-medium">{rec.tool.avg_rating}</span>
-<span className="text-muted-foreground text-sm">({rec.tool.review_count ? new Intl.NumberFormat('en-US').format(rec.tool.review_count) : 0})</span>
+                            <div className="flex items-center gap-1 mt-2 text-sm text-muted-foreground">
+                              <ThumbsUp className="h-3.5 w-3.5" />
+                              <span className="font-medium">{rec.tool.upvotes ?? 0}</span>
+                              <span className="text-xs">{lang === 'es' ? 'votos' : 'votes'}</span>
                             </div>
                           </div>
                         </div>
