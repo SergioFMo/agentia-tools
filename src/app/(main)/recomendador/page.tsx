@@ -208,6 +208,10 @@ const t = {
     estimatedCost: 'Coste estimado mensual',
     implementationTime: 'Tiempo de implementación',
     roiExpected: 'ROI esperado',
+    implementationDays: '2-5 días',
+    roiHours: 'Ahorro de ~15h/semana',
+    scoreLabel: 'Puntuación',
+    perMonth: '/mes',
     recommendedTools: 'Herramientas Recomendadas',
     noResultsTitle: 'No hay herramientas disponibles',
     noResultsMessage: 'Intenta con otros términos o ajusta tu búsqueda para encontrar herramientas que coincidan mejor con tus necesidades.',
@@ -243,6 +247,10 @@ const t = {
     estimatedCost: 'Estimated monthly cost',
     implementationTime: 'Implementation time',
     roiExpected: 'Expected ROI',
+    implementationDays: '2-5 days',
+    roiHours: '~15h/week saved',
+    scoreLabel: 'Score',
+    perMonth: '/mo',
     recommendedTools: 'Recommended Tools',
     noResultsTitle: 'No tools available',
     noResultsMessage: 'Try different terms or adjust your search to find tools that better match your needs.',
@@ -495,7 +503,7 @@ export default function RecommenderPage() {
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground">{translations.implementationTime}</p>
-                    <p className="text-xl font-bold">2-5 días</p>
+                    <p className="text-xl font-bold">{translations.implementationDays}</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
@@ -504,7 +512,7 @@ export default function RecommenderPage() {
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground">{translations.roiExpected}</p>
-                    <p className="text-xl font-bold">Ahorro de ~15h/semana</p>
+                    <p className="text-xl font-bold">{translations.roiHours}</p>
                   </div>
                 </div>
               </div>
@@ -591,7 +599,7 @@ export default function RecommenderPage() {
                             rec.tool.pricing_type === 'paid' ? 'bg-purple-100 text-purple-800' :
                             'bg-blue-100 text-blue-800'
                           }>
-                            {rec.tool.pricing_type === 'free' ? translations.free : rec.tool.pricing_type === 'freemium' ? 'Freemium' : `$${rec.tool.price_monthly}/mes`}
+                            {rec.tool.pricing_type === 'free' ? translations.free : rec.tool.pricing_type === 'freemium' ? 'Freemium' : `$${rec.tool.price_monthly}${translations.perMonth}`}
                           </Badge>
                           {rec.tool.api_available && (
                             <Badge variant="outline" className="gap-1">
@@ -600,7 +608,7 @@ export default function RecommenderPage() {
                           )}
                         </div>
                         <div className="mt-4">
-                          <p className="text-sm font-medium text-accent mb-1">Puntuación: {rec.score}%</p>
+                          <p className="text-sm font-medium text-accent mb-1">{translations.scoreLabel}: {rec.score}%</p>
                           <div className="h-2 bg-muted rounded-full overflow-hidden">
                             <div
                               className="h-full bg-accent"
@@ -827,7 +835,7 @@ export default function RecommenderPage() {
                 <Textarea
                   value={conversationalInput}
                   onChange={(e) => setConversationalInput(e.target.value)}
-                  placeholder="Ej: Quiero automatizar la generación de informes mensuales de ventas y enviarlos automáticamente por email a mi equipo. Somos 5 personas y tenemos presupuesto de unos 100€/mes."
+                  placeholder={lang === 'es' ? 'Ej: Quiero automatizar la generación de informes mensuales de ventas y enviarlos automáticamente por email a mi equipo. Somos 5 personas y tenemos presupuesto de unos 100€/mes.' : 'E.g: I want to automate our monthly sales reporting and email it automatically to my team. We are 5 people with a budget of around $100/month.'}
                   rows={6}
                 />
                 {/* Fase 2.D: Query interpretada */}
