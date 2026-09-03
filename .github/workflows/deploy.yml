@@ -1,0 +1,36 @@
+name: Vercel Deploy
+
+on:
+  push:
+    branches: [main, develop]
+
+env:
+  VERCEL_ORG_ID: team_Ax59CTlKEkOXfAJpi54Y6ish
+  VERCEL_PROJECT_ID: prj_yiom2TW9G3sTzuzyfVLij8pdhXXP
+
+jobs:
+  # Producción: cada push a main despliega a agentia-tools.vercel.app
+  deploy-production:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Vercel CLI
+        run: npm i -g vercel@latest
+
+      - name: Deploy to Production
+        run: vercel deploy --prod --yes --token=${{ secrets.VERCEL_TOKEN }}
+
+  # Preview: cada push a develop genera URL de preview para probar
+  deploy-preview:
+    if: github.ref == 'refs/heads/develop'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Vercel CLI
+        run: npm i -g vercel@latest
+
+      - name: Deploy Preview
+        run: vercel deploy --yes --token=${{ secrets.VERCEL_TOKEN }}
