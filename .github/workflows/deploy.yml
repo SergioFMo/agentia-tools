@@ -22,7 +22,7 @@ jobs:
       - name: Deploy to Production
         run: vercel deploy --prod --yes --token=${{ secrets.VERCEL_TOKEN }}
 
-  # Preview: cada push a develop genera URL de preview para probar
+  # Preview: cada push a develop genera URL de preview para probar (token verificado 3-sep)
   deploy-preview:
     if: github.ref == 'refs/heads/develop'
     runs-on: ubuntu-latest
