@@ -45,9 +45,11 @@ interface CategoriesSectionProps {
     title: string;
     tools: string;
   };
+  /** Idioma para los nombres de categoría (default: es) */
+  locale?: 'es' | 'en';
 }
 
-export async function CategoriesSection({ t }: CategoriesSectionProps) {
+export async function CategoriesSection({ t, locale = 'es' }: CategoriesSectionProps) {
   const counts = await getCategoryCounts();
 
   // Ordenar categorías por count descendente, "other" al final
@@ -79,7 +81,7 @@ export async function CategoriesSection({ t }: CategoriesSectionProps) {
                   <CardContent className="p-4 text-center">
                     <div className="text-3xl mb-2">{cat.icon}</div>
                     <h3 className="font-semibold group-hover:text-accent transition-colors">
-                      {cat.es}
+                      {locale === 'en' ? cat.en : cat.es}
                     </h3>
                     <p className="text-sm text-muted-foreground">{n} {t.tools}</p>
                   </CardContent>

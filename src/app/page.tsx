@@ -88,6 +88,7 @@ export default async function HomePage() {
 
       {/* Categories Section */}
       <CategoriesSection
+        locale={locale}
         t={{
           title: locale === 'es' ? 'Explora por categoría' : 'Explore by category',
           tools: locale === 'es' ? 'herramientas' : 'tools',
