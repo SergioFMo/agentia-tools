@@ -196,9 +196,11 @@ async function scrapeOne(slug) {
   out.pros = grabList('Pros');
   out.cons = grabList('Cons');
 
-  // 8. Use Cases (sección "Use Cases" si existe)
-  const uc = html.match(/Use Cases<?\/h[23]>?[\s\S]{0,80}?<ul[^>]*>([\s\S]*?)<\/ul>/) ||
-             html.match(/id="use-cases">[\s\S]*?<ul[^>]*>([\s\S]*?)<\/ul>/);
+  // 8. Use Cases — sección "Who is Using {tool}?" → <ul> con los use cases
+  //    Fallback: busca "Use Cases" como h3 antiguo
+  let uc = html.match(/id="who-is-using[^"]*"[\s\S]{0,100}?<ul[^>]*>([\s\S]*?)<\/ul>/);
+  if (!uc) uc = html.match(/Use Cases<?\/h[23]>?[\s\S]{0,80}?<ul[^>]*>([\s\S]*?)<\/ul>/) ||
+                       html.match(/id="use-cases">[\s\S]*?<ul[^>]*>([\s\S]*?)<\/ul>/);
   out.use_cases = uc ? [...uc[1].matchAll(/<li[^>]*>([\s\S]*?)<\/li>/g)]
     .map(li => li[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim())
     .filter(Boolean).slice(0, 8) : [];
