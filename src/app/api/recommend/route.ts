@@ -567,7 +567,7 @@ async function textSearch(query: string, limit: number, locale: string): Promise
         pros, pros_es, pros_agentia,
         cons, cons_es, cons_agentia, use_cases,
         category, pricing_type, price_monthly, price_yearly,
-        logo_url, website_url, affiliate_url, is_featured, avg_rating,
+        logo_url, website_url, affiliate_url, is_featured, avg_rating, api_available, review_count,
         best_for, best_for_es, best_for_agentia
       `)
       .order('is_featured', { ascending: false })
@@ -595,7 +595,7 @@ async function textSearch(query: string, limit: number, locale: string): Promise
       pros, pros_es, pros_agentia,
       cons, cons_es, cons_agentia, use_cases,
       category, pricing_type, price_monthly, price_yearly,
-      logo_url, website_url, affiliate_url, is_featured, avg_rating,
+      logo_url, website_url, affiliate_url, is_featured, avg_rating, api_available, review_count,
       best_for, best_for_es, best_for_agentia
     `)
     .order('is_featured', { ascending: false })
@@ -896,6 +896,8 @@ function formatTool({ tool, score, maxScore = 100, matchReasons }: { tool: any; 
       yearly: tool.price_yearly
     },
     logo_url: tool.logo_url,
+    api_available: !!tool.api_available,
+    review_count: tool.review_count || 0,
     website_url: tool.website_url,
     affiliate_url: tool.affiliate_url,
     category: tool.category,
@@ -980,7 +982,7 @@ export async function POST(request: NextRequest) {
               pros, pros_es, pros_agentia,
               cons, cons_es, cons_agentia, use_cases,
               pricing_type, price_monthly, price_yearly,
-              logo_url, website_url, affiliate_url,
+              logo_url, website_url, affiliate_url, api_available, review_count,
               category, is_featured, avg_rating,
               best_for, best_for_es, best_for_agentia
             `)

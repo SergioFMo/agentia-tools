@@ -343,13 +343,14 @@ export default function RecommenderPage() {
             pricing_type: tool.pricing?.type || 'free',
             price_monthly: tool.pricing?.monthly || 0,
             website_url: tool.website_url || '#',
-            api_available: !!tool.website_url,
+            logo_url: tool.logo_url || '',
+            api_available: !!tool.api_available,
             features: tool.features || [],
             use_cases: [],
             pros: tool.pros || [],
             cons: tool.cons || [],
             avg_rating: tool.rating || 4.0,
-            review_count: 0,
+            review_count: tool.review_count || 0,
             is_featured: tool.is_featured || false,
             created_at: new Date().toISOString(),
             updated_at: new Date().toISOString(),
@@ -393,13 +394,14 @@ export default function RecommenderPage() {
             pricing_type: tool.pricing?.type || 'free',
             price_monthly: tool.pricing?.monthly || 0,
             website_url: tool.website_url || '#',
-            api_available: !!tool.website_url,
+            logo_url: tool.logo_url || '',
+            api_available: !!tool.api_available,
             features: tool.features || [],
             use_cases: [],
             pros: tool.pros || [],
             cons: tool.cons || [],
             avg_rating: tool.rating || 4.0,
-            review_count: 0,
+            review_count: tool.review_count || 0,
             is_featured: tool.is_featured || false,
             created_at: new Date().toISOString(),
             updated_at: new Date().toISOString(),
@@ -547,8 +549,25 @@ export default function RecommenderPage() {
                           </label>
                         </div>
                         <div className="flex items-start gap-4">
-                          <div className="h-14 w-14 rounded-xl bg-primary flex items-center justify-center text-2xl font-bold text-white">
-                            {rec.tool.name.charAt(0)}
+                          <div className="h-14 w-14 shrink-0">
+                            {rec.tool.logo_url ? (
+                              <img
+                                src={rec.tool.logo_url}
+                                alt={`${rec.tool.name} logo`}
+                                className="h-14 w-14 rounded-xl object-contain bg-white p-1.5 border"
+                                onError={(e) => {
+                                  const img = e.target as HTMLImageElement;
+                                  img.style.display = 'none';
+                                  const fallback = img.nextElementSibling as HTMLElement;
+                                  if (fallback) fallback.style.display = 'flex';
+                                }}
+                              />
+                            ) : null}
+                            <div
+                              className={`h-14 w-14 rounded-xl bg-primary items-center justify-center text-2xl font-bold text-white ${rec.tool.logo_url ? 'hidden' : 'flex'}`}
+                            >
+                              {rec.tool.name.charAt(0)}
+                            </div>
                           </div>
                           <div>
                             <h3 className="text-xl font-semibold">{rec.tool.name}</h3>
@@ -556,7 +575,7 @@ export default function RecommenderPage() {
                             <div className="flex items-center gap-1 mt-2">
                               <Star className="h-4 w-4 fill-accent text-accent" />
                               <span className="font-medium">{rec.tool.avg_rating}</span>
-<span className="text-muted-foreground text-sm">(rec.tool.review_count ? new Intl.NumberFormat('en-US').format(rec.tool.review_count) : 0)</span>
+<span className="text-muted-foreground text-sm">({rec.tool.review_count ? new Intl.NumberFormat('en-US').format(rec.tool.review_count) : 0})</span>
                             </div>
                           </div>
                         </div>
