@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Card, CardContent } from "@/components/ui/card";
 import { CATEGORIES } from "@/lib/categories";
 import { createClient } from "@supabase/supabase-js";
@@ -78,8 +79,17 @@ export async function CategoriesSection({ t, locale = 'es' }: CategoriesSectionP
             return (
               <Link key={cat.slug} href={`/herramientas?category=${cat.slug}`}>
                 <Card className="group cursor-pointer hover:border-accent transition-colors">
-                  <CardContent className="p-4 text-center">
-                    <div className="text-3xl mb-2">{cat.icon}</div>
+                  <CardContent className="p-5 text-center">
+                    {cat.icon.endsWith('.svg') ? (
+                      <img
+                        src={cat.icon}
+                        alt={locale === 'en' ? cat.en : cat.es}
+                        className="w-12 h-12 mx-auto mb-2 object-contain"
+                        style={{ filter: 'drop-shadow(0 2px 8px rgba(99,102,241,0.3))' }}
+                      />
+                    ) : (
+                      <div className="text-4xl mb-2">{cat.icon}</div>
+                    )}
                     <h3 className="font-semibold group-hover:text-accent transition-colors">
                       {locale === 'en' ? cat.en : cat.es}
                     </h3>
