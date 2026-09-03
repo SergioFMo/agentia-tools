@@ -468,6 +468,18 @@ export default function RecommenderPage() {
   // IMPORTANT: Don't fall back to hardcoded sampleRecommendations - show empty state instead
   const recommendations = typeof window !== 'undefined' ? (window.__agentiaRecommendations || []) : [];
 
+  // Dynamic summary calculations from actual recommended tools
+  const prices = recommendations.map((r: any) => r.tool.price_monthly || 0).filter((p: number) => p > 0);
+  const totalMonthly = prices.reduce((s: number, p: number) => s + p, 0);
+  const avgMonthly = prices.length > 0 ? Math.round(totalMonthly / prices.length) : 0;
+  const minMonthly = prices.length > 0 ? Math.min(...prices) : 0;
+  const maxMonthly = prices.length > 0 ? Math.max(...prices) : 0;
+  const roiHoursPerTool = recommendations.length > 0 ? Math.max(3, Math.round(18 / recommendations.length)) : 0;
+  const implDaysMap: Record<number, string> = { 1: '1', 2: '1-2', 3: '1-3', 4: '2-4', 5: '2-5' };
+  const implDaysKey = Math.min(recommendations.length, 5) as keyof typeof implDaysMap;
+  const dynImplDays = implDaysMap[implDaysKey] || '1-3';
+  const roiHoursTotal = Math.min(20, Math.max(4, Math.round(recommendations.length * 5)));
+
   if (showResults) {
     return (
       <div className="min-h-screen bg-background">
@@ -494,7 +506,7 @@ export default function RecommenderPage() {
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground">{translations.estimatedCost}</p>
-                    <p className="text-2xl font-bold">$74 - $120</p>
+                    <p className="text-2xl font-bold">{minMonthly > 0 && maxMonthly > 0 ? (minMonthly === maxMonthly ? `$${minMonthly}` : `$${minMonthly} - $${maxMonthly}`) : translations.free}</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
@@ -503,7 +515,7 @@ export default function RecommenderPage() {
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground">{translations.implementationTime}</p>
-                    <p className="text-xl font-bold">{translations.implementationDays}</p>
+                    <p className="text-xl font-bold">{dynImplDays}</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
@@ -512,7 +524,7 @@ export default function RecommenderPage() {
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground">{translations.roiExpected}</p>
-                    <p className="text-xl font-bold">{translations.roiHours}</p>
+                    <p className="text-xl font-bold">{lang === 'es' ? `Ahorro de ~${roiHoursTotal}h/semana` : `~${roiHoursTotal}h/week saved`}</p>
                   </div>
                 </div>
               </div>
