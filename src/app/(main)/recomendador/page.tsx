@@ -671,8 +671,12 @@ export default function RecommenderPage() {
           <Card className="mt-8 bg-muted/50">
             <CardContent className="p-4">
               <p className="text-sm text-muted-foreground text-center">
-                Algunos enlaces pueden ser de afiliado. Esto no afecta tu precio ni nuestra objetividad.
-                <Link href="/afiliados" className="text-accent ml-1">Más info sobre afiliados →</Link>
+                {lang === 'es'
+                  ? 'Algunos enlaces pueden ser de afiliado. Esto no afecta tu precio ni nuestra objetividad.'
+                  : 'Some links may be affiliate links. This does not affect your price or our objectivity.'}
+                <Link href="/afiliados" className="text-accent ml-1">
+                  {lang === 'es' ? 'Más info sobre afiliados →' : 'More about affiliates →'}
+                </Link>
               </p>
             </CardContent>
           </Card>
