@@ -1,0 +1,7 @@
+{
+  "name": "agentia-tools",
+  "compatibility_date": "2025.1.1",
+  "main": ".open-next/worker.js",
+  "account_id": "1e86427fe8c496ce6dbbd4ce89119453",
+  "compatibility_flags": ["nodejs_compat"]
+}
