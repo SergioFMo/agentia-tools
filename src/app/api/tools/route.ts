@@ -13,9 +13,12 @@ export async function GET() {
 
     const supabase = createClient(supabaseUrl, supabaseKey);
 
+    // Explicit columns: avoid embedding/embedding_4096 vectors (~23KB/row → 33MB total)
+    const TOOL_COLUMNS = 'id,name,slug,tagline,tagline_es,description,description_es,category,subcategory,pricing_type,price_monthly,price_yearly,logo_url,website_url,avg_rating,review_count,is_featured,is_popular,upvotes,support_spanish';
+
     const { data: tools1, error: e1 } = await supabase
       .from('tools')
-      .select('*')
+      .select(TOOL_COLUMNS)
       .order('is_featured', { ascending: false })
       .order('avg_rating', { ascending: false })
       .range(0, 999);
@@ -24,7 +27,7 @@ export async function GET() {
 
     const { data: tools2, error: e2 } = await supabase
       .from('tools')
-      .select('*')
+      .select(TOOL_COLUMNS)
       .order('is_featured', { ascending: false })
       .order('avg_rating', { ascending: false })
       .range(1000, 1999);
