@@ -49,7 +49,7 @@ export function Footer() {
           <div>
             <h4 className="font-semibold mb-4">{t.footer.contact}</h4>
             <ul className="space-y-2 text-sm text-gray-400">
-              <li><a href="mailto:hola@agentia.tools" className="hover:text-accent transition-colors">hola@agentia.tools</a></li>
+              <li><a href="mailto:synaptialab@gmail.com" className="hover:text-accent transition-colors">synaptialab@gmail.com</a></li>
               <li><Link href="/sobre-nosotros" className="hover:text-accent transition-colors">{t.footer.aboutUs}</Link></li>
             </ul>
           </div>

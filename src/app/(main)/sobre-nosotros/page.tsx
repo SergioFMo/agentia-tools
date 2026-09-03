@@ -117,8 +117,8 @@ export default async function AboutPage() {
             <h2 className="text-xl font-semibold mb-3">{c.contactTitle}</h2>
             <p className="text-muted-foreground">
               {c.contactBody}{' '}
-              <a href="mailto:hola@agentia.tools" className="text-accent hover:underline">
-                hola@agentia.tools
+              <a href="mailto:synaptialab@gmail.com" className="text-accent hover:underline">
+                synaptialab@gmail.com
               </a>{' '}
               {c.contactTail}
             </p>

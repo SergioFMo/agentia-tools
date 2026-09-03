@@ -96,7 +96,7 @@ export default function TermsPage() {
             <h2 className="text-xl font-semibold mb-3">Contacto</h2>
             <p className="text-muted-foreground">
               Para cualquier cuestión relacionada con estos términos, contacta con nosotros 
-              en <a href="mailto:hola@agentia.tools" className="text-accent hover:underline">hola@agentia.tools</a>.
+              en <a href="mailto:synaptialab@gmail.com" className="text-accent hover:underline">synaptialab@gmail.com</a>.
             </p>
           </section>
         </div>

@@ -24,7 +24,7 @@ export default function PrivacyPage() {
             <h2 className="text-xl font-semibold mb-3">Responsable del tratamiento</h2>
             <p className="text-muted-foreground">
               Agentia Tools<br />
-              Email de contacto: <a href="mailto:hola@agentia.tools" className="text-accent hover:underline">hola@agentia.tools</a>
+              Email de contacto: <a href="mailto:synaptialab@gmail.com" className="text-accent hover:underline">synaptialab@gmail.com</a>
             </p>
           </section>
 
@@ -61,7 +61,7 @@ export default function PrivacyPage() {
             <h2 className="text-xl font-semibold mb-3">Tus derechos</h2>
             <p className="text-muted-foreground">
               Puedes ejercer tus derechos de acceso, rectificación, supresión y portabilidad 
-              escribiendo a <a href="mailto:hola@agentia.tools" className="text-accent hover:underline">hola@agentia.tools</a>.
+              escribiendo a <a href="mailto:synaptialab@gmail.com" className="text-accent hover:underline">synaptialab@gmail.com</a>.
             </p>
           </section>
 

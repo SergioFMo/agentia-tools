@@ -85,7 +85,7 @@ export default async function PricingPage() {
                 {c.ctaExplore}
               </Button>
             </a>
-            <a href="mailto:hola@agentia.tools">
+            <a href="mailto:synaptialab@gmail.com">
               <Button variant="outline" size="lg">
                 <Mail className="mr-2 h-4 w-4" />
                 {c.ctaContact}
