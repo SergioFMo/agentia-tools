@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-09-03 10:06
+ AGENTIA TOOLS — INFORME DIARIO: 2026-09-05 10:07
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-09-03 — 10 tools
-   • Facy AI Face Swap (facy-ai-face-swap)
-   • Intellemo (intellemo)
-   • Intercom (intercom)
-   • Kane CLI (kane-cli)
-   • KaneAI (kaneai)
-   • Knotr AI (knotr-ai)
-   • Kustomer (kustomer)
-   • Lazyeyefix AI Photo Editor (lazyeyefix-photo-editor)
-   • Lebesgue (lebesgue)
-   • Limestone Digital (limestone-digital)
+📅 2026-09-05 — 10 tools
+   • Mubert (mubert)
+   • MyReport (myreport)
+   • Navos (navos)
+   • Neolemon (neolemon)
+   • Noodle Tomato (noodle-tomato)
+   • Nova AI App (nova-ai-app)
+   • NovelAI (novel-ai)
+   • Obsess AI (obsess-ai)
+   • OnlyDoc (onlydoc)
+   • Optimly (optimly)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1408
+Total en BD: 1428
 
 ── Pendientes de traducción ES ──
-17 tools pendientes de traducción ES
+25 tools pendientes de traducción ES
