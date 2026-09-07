@@ -43,7 +43,7 @@ El plan v1.0 asumía pre-lanzamiento. La realidad de septiembre 2026:
 - [x] **P0.2 — sitemap.ts con baseUrl equivocado** → ✅ FIXED 07/09/2026 (commit `a7e3722`): las 1.324 URLs ahora apuntan al dominio real.
 - [x] **P0.3 — Sin canonical ni metadataBase** → ✅ FIXED 07/09/2026 (commit `a7e3722`): `metadataBase` en layout + **generateMetadata en las 1.438 fichas** (title/desc/OG/canonical únicos — antes no tenían metadata propia).
 - [ ] **P0.4 — Decisión de dominio**: o se configura `agentia.tools` con redirección 301 permanente → tools.agentia.click, o se elimina toda referencia al mismo (robots, sitemap, docs). Mantener ambos a medias daña SEO.
-- [ ] **P0.5 — Commits pendientes**: fix de `use-translated-tool.ts` (use_cases_es) sin commitear; `docs/AFILIADOS-SEGUIMIENTO.xlsx` untracked (no sube al repo → sin backup).
+- [x] **P0.5 — Commits pendientes** → ✅ FIXED 07/09/2026 (commit `413afaa`): fix de `use-translated-tool.ts` commiteado + `AFILIADOS-SEGUIMIENTO.xlsx` subido al repo (backup en GitHub).
 
 ## 2-bis. P1 — calidad de datos (credibilidad del directorio)
 
