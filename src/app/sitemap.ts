@@ -1,6 +1,10 @@
 import { MetadataRoute } from 'next';
 import { createClient } from '@supabase/supabase-js';
 
+// Cache ISR 1h: el sitemap se regenera como máximo una vez por hora.
+// Evita que un cold-start de Supabase provoque timeouts ante crawlers (GSC).
+export const revalidate = 3600;
+
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL!,
   process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
