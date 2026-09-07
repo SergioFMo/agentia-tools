@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-09-06 10:07
+ AGENTIA TOOLS — INFORME DIARIO: 2026-09-07 10:07
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-09-06 — 10 tools
-   • PaioClaw (paioclaw)
-   • PDFFly (pdffly)
-   • Perso Dubbing (perso-dubbing)
-   • Pexo (pexo)
-   • Pixmax.ai (pixmax-ai)
-   • Pixo (pixo)
-   • PlayArti (playarti)
-   • PlotStudio AI (plotstudio-ai)
-   • PostWizard AI (postwizard-ai)
-   • Powabase (powabase)
+📅 2026-09-07 — 10 tools
+   • Proxima (proxima)
+   • Quizlet (quizlet)
+   • Referent (referent)
+   • RNDRS (rndrs)
+   • RowSpeak (rowspeak)
+   • How to Build a Fully Autonomous Ecommerce Store in Minutes (runner-ai)
+   • Scalenut Review: Most Powerful All In One AI Copywriter?! (+ Black Friday Deal🔥) (scalenut)
+   • SearchCans (searchcans)
+   • Sendmux (sendmux)
+   • Shownotes (shownotes)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1438
+Total en BD: 1448
 
 ── Pendientes de traducción ES ──
-31 tools pendientes de traducción ES
+33 tools pendientes de traducción ES
