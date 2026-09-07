@@ -42,7 +42,7 @@ El plan v1.0 asumía pre-lanzamiento. La realidad de septiembre 2026:
 - [x] **P0.1 — robots.txt apunta a dominio aparcado** → ✅ FIXED 07/09/2026 (commit `a7e3722`): ahora `https://tools.agentia.click/sitemap.xml`, verificado en producción.
 - [x] **P0.2 — sitemap.ts con baseUrl equivocado** → ✅ FIXED 07/09/2026 (commit `a7e3722`): las 1.324 URLs ahora apuntan al dominio real.
 - [x] **P0.3 — Sin canonical ni metadataBase** → ✅ FIXED 07/09/2026 (commit `a7e3722`): `metadataBase` en layout + **generateMetadata en las 1.438 fichas** (title/desc/OG/canonical únicos — antes no tenían metadata propia).
-- [ ] **P0.4 — Decisión de dominio**: o se configura `agentia.tools` con redirección 301 permanente → tools.agentia.click, o se elimina toda referencia al mismo (robots, sitemap, docs). Mantener ambos a medias daña SEO.
+- [x] **P0.4 — Decisión de dominio** → ✅ CERRADO 07/09/2026: `agentia.tools` **no es nuestro** (aparcado por un tercero) → descartado. Cero referencias runtime tras commit `a7e3722`. Dominio único y definitivo: `tools.agentia.click`.
 - [x] **P0.5 — Commits pendientes** → ✅ FIXED 07/09/2026 (commit `413afaa`): fix de `use-translated-tool.ts` commiteado + `AFILIADOS-SEGUIMIENTO.xlsx` subido al repo (backup en GitHub).
 
 ## 2-bis. P1 — calidad de datos (credibilidad del directorio)
@@ -81,7 +81,7 @@ El plan v1.0 asumía pre-lanzamiento. La realidad de septiembre 2026:
 
 ### DNS y dominio
 - [x] tools.agentia.click operativo en Vercel ✅
-- [ ] ~~agentia.tools~~ → resolver P0.4 (aparcado / decidir 301 o eliminar referencias)
+- [x] ~~agentia.tools~~ descartado 07/09 (no es nuestro — aparcado por tercero)
 - [ ] Decidir y configurar email de contacto del dominio (hoy: synaptialab@gmail.com)
 
 ### SEO
@@ -207,7 +207,7 @@ Mes 2-3
 |----------|--------|
 | Vercel (producción + preview) | ✅ Operativo |
 | Dominio tools.agentia.click | ✅ Operativo (DNS wildcard → Vercel, gestionado en Porkbun) |
-| agentia.tools | ⚠️ Aparcado — decisión pendiente (P0.4) |
+| agentia.tools | ❌ Descartado (no es nuestro, aparcado por tercero) |
 | Supabase (BD + pgvector) | ✅ Operativo |
 | Google Search Console | ❌ Pendiente |
 | Plausible Analytics | ❌ Pendiente (recomendado) |

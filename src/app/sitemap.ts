@@ -24,12 +24,22 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   ];
 
   // Dynamic tool pages
-  const { data: tools } = await supabase
-    .from('tools')
-    .select('slug, updated_at')
-    .limit(5000);
+  // PostgREST caps queries at 1000 rows by default (Supabase max-rows):
+  // .limit(5000) silently returns only 1000. Paginate to cover the full catalog.
+  const PAGE = 1000;
+  const allTools: { slug: string; updated_at: string | null }[] = [];
+  for (let from = 0; ; from += PAGE) {
+    const { data: page } = await supabase
+      .from('tools')
+      .select('slug, updated_at')
+      .order('id', { ascending: true })
+      .range(from, from + PAGE - 1);
+    if (!page || page.length === 0) break;
+    allTools.push(...page);
+    if (page.length < PAGE) break;
+  }
 
-  const toolPages: MetadataRoute.Sitemap = (tools || []).map((tool) => ({
+  const toolPages: MetadataRoute.Sitemap = allTools.map((tool) => ({
     url: `${baseUrl}/herramienta/${tool.slug}`,
     lastModified: new Date(tool.updated_at || Date.now()),
     changeFrequency: 'weekly' as const,
