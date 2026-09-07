@@ -41,7 +41,9 @@ export function useTranslatedTool(tool: Tool, locale?: string) {
     features: isSpanish ? strArr(tool.features_es?.length ? tool.features_es : tool.features) : strArr(tool.features),
     pros: isSpanish ? strArr(tool.pros_es?.length ? tool.pros_es : tool.pros) : strArr(tool.pros),
     cons: isSpanish ? strArr(tool.cons_es?.length ? tool.cons_es : tool.cons) : strArr(tool.cons),
-    use_cases: isSpanish ? strArr(tool.use_cases_es?.length ? tool.use_cases_es : tool.use_cases) : strArr(tool.use_cases),
+    use_cases: isSpanish
+      ? (tool.use_cases_es?.length ? strArr(tool.use_cases_es) : strArr(tool.use_cases))
+      : strArr(tool.use_cases),
     best_for: isSpanish ? (tool.best_for_es || tool.best_for || '') : (tool.best_for || ''),
     target_audience: isSpanish ? (tool.target_audience_es || tool.target_audience || '') : (tool.target_audience || ''),
     isTranslating: false,
