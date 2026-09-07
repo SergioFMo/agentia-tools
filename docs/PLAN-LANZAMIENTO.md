@@ -1,212 +1,244 @@
 # Plan de Lanzamiento — Agentia Tools
 
-> Versión: 1.0 — septiembre 2026
-> Estado: Pre-lanzamiento
+> Versión: 2.0 — 7 septiembre 2026
+> Estado: **EN PRODUCCIÓN** (soft launch completado de facto — ver §1.1)
+> Revisión anterior: v1.0 (pre-lanzamiento, obsoleta)
 
 ---
 
 ## 1. Resumen ejecutivo
 
-Agentia Tools es un directorio curado de más de 1.300 herramientas de IA en español, con un recomendador inteligente y comparativas. El lanzamiento inicial es **gratuito** — sin planes de pago — para establecer tráfico, validar el producto y construir una audiencia antes de monetizar con afiliación.
+Agentia Tools es un directorio curado de herramientas de IA en español, con recomendador inteligente (búsqueda vectorial pgvector) y comparativas dinámicas. Monetización planificada vía afiliación (transparencia total) y, más adelante, suscripciones premium.
 
-**Datos clave:**
-- 1.368 herramientas en la base de datos
-- Traducción completa al español (pros, cons, features, use cases)
-- Recomendador inteligente con búsqueda vectorial
-- Comparativas dinámicas entre herramientas
-- Sin dependencias de pago — gratuito para el usuario
+**Datos clave (verificados 07/09/2026):**
+- **1.438 herramientas** en base de datos (sync diario automático funcionando)
+- Producción live en **https://tools.agentia.click** (HTTP 200, deploy automático desde `main` vía GitHub Actions + Vercel)
+- Traducción ES/EN: home, /herramientas, /recomendador, /comparativas, /precios, /sobre-nosotros, /afiliados ✅ (legales solo ES)
+- Meta tag de verificación **Impact.com** insertado en `layout.tsx`
+- Cookie banner implementado y montado en el layout
+- Programa de afiliados **ElevenLabs activo** (primer enlace de afiliado operativo)
 
----
+### 1.1 Situación real vs plan v1.0
 
-## 2. Objetivos del lanzamiento
+El plan v1.0 asumía pre-lanzamiento. La realidad de septiembre 2026:
 
-### Semana 1 — Lanzamiento suave (soft launch)
-- [ ] Subir código a producción (Vercel)
-- [ ] Configurar dominio agentia.tools
-- [ ] Verificar SSL, HTTPS, todas las rutas devuelven 200
-- [ ] Test en móvil, tablet y desktop
-- [ ] Revisar logs de errores en Vercel durante 48h
-
-### Semana 2-4 — Crecimiento inicial
-- [ ] Registrar en directorios y agregadores
-- [ ] Primeros contenidos en redes sociales
-- [ ] Outreach inicial a comunidades hispanas de IA
-- [ ] Primera newsletter (si hay email list)
-
-### Mes 2-3 — Monetización inicial
-- [ ] Implementar 5-10 enlaces de afiliado prioritarios
-- [ ] Primeros ingresos de afiliación
-- [ ] Analizar qué herramientas generan más tráfico
+| Área | Plan v1.0 decía | Estado real |
+|------|-----------------|-------------|
+| Deploy | Pendiente | ✅ Hecho (producción + CI/CD) |
+| Dominio | agentia.tools por configurar | ⚠️ Se usa **tools.agentia.click**; agentia.tools está **aparcado** (parking) |
+| Sync de datos | No existía | ✅ Cron diario: nuevas tools + logos + commit/push automático |
+| Cookie banner | Pendiente | ✅ Implementado (`cookie-banner.tsx`) |
+| Search Console | No configurado | ❌ Sigue sin configurar |
+| Analytics | Ninguno | ❌ Sigue sin analytics (solo Vercel Analytics básico) |
+| Afiliados | "Mes 2-3" | 🔄 En curso: 1 activo, 1 rechazado, redes en negociación |
+| Votaciones | — | ⚠️ votes_count inventado (5 votos en todas) — riesgo de credibilidad |
 
 ---
 
-## 3. Checklist pre-lanzamiento técnico
+## 2. Prioridades P0 — bugs y bloqueantes (descubiertos 07/09/2026)
+
+> Orden de ejecución recomendado. Nada de marketing hasta tener P0 cerrado.
+
+- [x] **P0.1 — robots.txt apunta a dominio aparcado** → ✅ FIXED 07/09/2026 (commit `a7e3722`): ahora `https://tools.agentia.click/sitemap.xml`, verificado en producción.
+- [x] **P0.2 — sitemap.ts con baseUrl equivocado** → ✅ FIXED 07/09/2026 (commit `a7e3722`): las 1.324 URLs ahora apuntan al dominio real.
+- [x] **P0.3 — Sin canonical ni metadataBase** → ✅ FIXED 07/09/2026 (commit `a7e3722`): `metadataBase` en layout + **generateMetadata en las 1.438 fichas** (title/desc/OG/canonical únicos — antes no tenían metadata propia).
+- [ ] **P0.4 — Decisión de dominio**: o se configura `agentia.tools` con redirección 301 permanente → tools.agentia.click, o se elimina toda referencia al mismo (robots, sitemap, docs). Mantener ambos a medias daña SEO.
+- [ ] **P0.5 — Commits pendientes**: fix de `use-translated-tool.ts` (use_cases_es) sin commitear; `docs/AFILIADOS-SEGUIMIENTO.xlsx` untracked (no sube al repo → sin backup).
+
+## 2-bis. P1 — calidad de datos (credibilidad del directorio)
+
+- [ ] **P1.1 — votes_count falso**: todas las tools muestran 5 votos inventados. Opción A: ocultar el contador hasta tener votación real. Opción B: resetear a 0/ocultar. Requiere decidir modelo de usuarios primero.
+- [ ] **P1.2 — Precios congelados**: estimaciones, no datos reales. Mitigación corta: disclaimer visible "precios orientativos". Solución de fondo: scraping periódico de pricing (~1.400 sitios, vía sync diario existente).
+- [ ] **P1.3 — best_for vacío en BD** (NULL en todas las tools): inferir con LLM a partir de use_cases. Mejora directa el recomendador.
+- [ ] **P1.4 — arrays ES vacíos** (p. ej. Akool, Craiyon): fallback silencioso a EN — auditar y completar.
+
+---
+
+## 3. Objetivos próximos 90 días
+
+### Semana 1 — Cimientos SEO y medición
+- [ ] Cerrar P0.1–P0.5 (bugs de dominio/canonical + commits)
+- [ ] Google Search Console: verificar tools.agentia.click y enviar sitemap corregido
+- [ ] Instalar **Plausible Analytics** (privacy-first, sin cookies → compatible con banner actual). Dato de tráfico real = imprescindible para re-aplicar a afiliados (PartnerStack/HubSpot rechazaron por perfil débil)
+- [ ] Lighthouse en producción; optimizar logos > 50KB
+
+### Semanas 2-4 — Crecimiento inicial
+- [ ] Registrar en directorios: Product Hunt, AlternativeTo, directorios ES de startups
+- [ ] Cuentas sociales: X @AgentiaTools + página LinkedIn; post de lanzamiento + 3-5 posts educativos programados
+- [ ] Outreach: 20 comunidades hispanas de IA (Reddit, Discord, Telegram) — mensaje no-spam
+- [ ] Contactar 5-10 creadores de contenido IA en español
+- [ ] Primera newsletter (requisito: captura de emails en la web — hoy no existe)
+
+### Mes 2-3 — Monetización y contenido
+- [ ] Desplegar enlaces de afiliado activos en fichas y comparativas (empezando por ElevenLabs)
+- [ ] Contenido SEO: comparativas profundas por keyword ("mejor X para Y" en español)
+- [ ] Re-aplicar a HubSpot (con métricas Plausible) y reintentar PartnerStack cuando haya tráfico
+- [ ] Sistema de votación real (tras decidir modelo de usuarios)
+
+---
+
+## 4. Checklist técnico (estado verificado)
 
 ### DNS y dominio
-- [ ] agentia.tools comprado y apuntando a Vercel
-- [ ] SSL activo (Vercel lo hace automáticamente)
-- [ ] Email hola@agentia.tools configurado (forwarding a gmail)
-- [ ] Verificar que todos los subdominios responden
+- [x] tools.agentia.click operativo en Vercel ✅
+- [ ] ~~agentia.tools~~ → resolver P0.4 (aparcado / decidir 301 o eliminar referencias)
+- [ ] Decidir y configurar email de contacto del dominio (hoy: synaptialab@gmail.com)
 
 ### SEO
-- [x] robots.txt ✅
-- [x] sitemap.xml ✅
-- [x] Meta tags en cada página ✅
-- [x] OG image ✅
-- [x] Twitter card ✅
-- [x] 404 page ✅
-- [ ] Google Search Console: verificar e indexar
-- [ ] Google Analytics o alternativa privacy-first (Plausible/Fathom)
+- [x] robots.txt ✅ ( FIXED 07/09: sitemap al dominio correcto — commit `a7e3722`)
+- [x] sitemap.xml ✅ ( FIXED 07/09: 1.324 URLs al dominio correcto — commit `a7e3722`; revisar hueco vs 1.438 tools)
+- [x] Meta tags por página ✅
+- [x] OG image ✅ / Twitter card ✅ / 404 page ✅
+- [x] Canonical + metadataBase ✅ ( FIXED 07/09 — commit `a7e3722`, incluye generateMetadata en fichas)
+- [ ] Google Search Console: verificar + indexar
+- [ ] Plausible (u alternativa privacy-first)
 
 ### Legal
-- [x] /privacidad ✅
-- [x] /terminos ✅
-- [x] /cookies ✅
-- [ ] Aviso de cookies (banner en web)
-- [ ] Registrar dominio con datos de contacto correctos
+- [x] /privacidad /terminos /cookies ✅
+- [x] Banner de cookies implementado y montado ✅
+- [ ] Revisar textos legales: mencionan el dominio correcto y datos reales de contacto
+- [ ] Página /afiliados con disclaimer de enlaces (existe — verificar texto EN/ES)
 
-### Performance
-- [ ] Medir Lighthouse score en producción
-- [ ] Optimizar logos que pesan > 50KB
-- [ ] Verificar que no hay 404 en recursos estáticos
-
-### Calidad
-- [ ] Test end-to-end: search, filtros, recomendación, comparativas
-- [ ] Verificar responsive en Safari, Chrome, Firefox
-- [ ] Verificar que el toggle EN/ES funciona en todas las páginas
-- [ ] Probar en móvil real (no solo responsive de DevTools)
+### Performance y calidad
+- [ ] Medir Lighthouse en producción
+- [ ] Optimizar logos > 50KB
+- [ ] Verificar 0 errores 404 en recursos estáticos
+- [ ] E2E: búsqueda, filtros, recomendador (wizard completo), comparativas
+- [ ] Toggle EN/ES en TODAS las páginas (legales siguen solo ES)
+- [ ] Test en móvil real (no solo DevTools)
 
 ---
 
-## 4. Checklist pre-lanzamiento de contenido
+## 5. Checklist de contenido
 
-### Página principal
-- [ ] Copy del hero revisado por Sergio
-- [ ] Herramientas destacadas actualizadas (no hardcoded de hace meses)
-- [ ] CTA claro — qué quieres que haga el usuario?
-
-### Recomendador
-- [ ] Mensajes de ejemplo funcionan
-- [ ] Flujo de wizard completo sin errores
-- [ ] Respuesta de IA legible y útil
-
-### Comparativas
-- [ ] Al menos 3 comparativas predefinidas visibles
-- [ ] Selección múltiple de herramientas funcional
-
-### Página de precios
-- [x] Landing "Próximamente" ✅
-- [ ] Cuando se active: textos legales revisados
+- [ ] Hero copy revisado por Sergio
+- [ ] Herramientas destacadas: dinámicas (no hardcoded)
+- [ ] CTA principal claro en home
+- [ ] Recomendador: mensajes de ejemplo OK, wizard sin errores, respuesta útil
+- [ ] Comparativas: ≥3 predefinidas visibles; selección múltiple funcional
+- [ ] Captura de emails (newsletter) — hoy inexistente, bloquea objetivo de audiencia
+- [ ] Página de precios: mantener landing "Próximamente"; textos legales al activar
 
 ---
 
-## 5. Checklist pre-lanzamiento de marketing
+## 6. Marketing y outreach
 
-### Redes sociales
-- [ ] Cuenta de X/Twitter creada: @AgentiaTools
-- [ ] Cuenta de LinkedIn creada
-- [ ] Post de lanzamiento preparado
-- [ ] 3-5 posts de contenido educativo programados
+### Redes
+- [ ] Cuenta X @AgentiaTools
+- [ ] Página LinkedIn (Synaptia Lab / Agentia Tools)
+- [ ] Post de lanzamiento + 3-5 posts educativos programados
 
-### Outreach inicial
-- [ ] Identificar 20 comunidades españolas de IA/tech en Reddit, Discord, Telegram
-- [ ] Primer mensaje de lanzamiento preparado (no spam)
-- [ ] Contactar a 5-10 influencers/creadores de contenido IA en español
-
-### Directorios
-- [ ] Registrar en Product Hunt (el día del lanzamiento)
-- [ ] Registrar en alternativeTo.net
-- [ ] Registrar en directorios españoles de startups/productos
-
-### Nota de prensa / comunicación
-- [ ] Comunicado de lanzamiento (300-500 palabras)
-- [ ] Lista de 10 periodistas/blogueros de tecnología en español
-- [ ] Enviar nota cuando haya 500+ visitas/día
+### Directorios y prensa
+- [ ] Product Hunt (día del push de lanzamiento)
+- [ ] AlternativeTo, directorios ES
+- [ ] Comunicado 300-500 palabras + lista de 10 periodistas/blogueros tech ES
+- [ ] Enviar nota cuando haya 500+ visitas/día (medible con Plausible)
 
 ---
 
-## 6. Timeline de lanzamiento
+## 7. Monetización: estado de afiliados (07/09/2026)
+
+> Detalle completo en `docs/AFILIADOS-SEGUIMIENTO.xlsx` (hojas: Programa, Top 10, Ingresos, Roadmap)
+
+### Programas individuales
+| Programa | Estado | Siguiente paso |
+|----------|--------|----------------|
+| **ElevenLabs** | ✅ Activo (20% recurrente) | Insertar enlace en ficha BD + comparativas |
+| **HubSpot** | ❌ Rechazado 07/09/2026 | Responden a replique — draft de respuesta preparado; reenviar con métricas Plausible |
+| Canva | 🔄 Pendiente (Canvassador) | Follow-up |
+| HeyGen, Synthesia, ClickUp, Surfer SEO | 🔄 Pendientes | Completar registros |
+| ~~Jasper, Windsurf~~ | Eliminados | No aceptan afiliados individuales |
+| ~~Perplexity~~ | Eliminado | Sin programa público |
+
+### Redes de afiliación
+| Red | Estado | Siguiente paso |
+|-----|--------|----------------|
+| **PartnerStack** | ⚠️ Acceso a Marketplace limitado ("not a great fit… may be in the future") | Reintentar en 2-3 meses con métricas reales |
+| **Impact.com** | 🔄 Verificación de sitio insertada (meta tag en layout) | Completar aplicación cuando pida tráfico → esperar Plausible |
+| **Tradedoubler** | 🔄 Conversación abierta (email de Partner Support) | Enviar respuesta (draft preparado); fuerte en ES, complementa |
+
+### Principios
+- CPA/CPL sí; CPC no (tráfico de directorio no monetiza bien por click)
+- Prioridad a programas **recurrentes** (SaaS suscripción)
+- Disclaimer de afiliado visible y elegante en cada página con enlaces
+- Nunca inventar cifras de tráfico en solicitudes — instalar analítica primero
+
+---
+
+## 8. Timeline
 
 ```
-Semana -1 (antes del lanzamiento)
-├── Revisión final de código y contenido
-├── Configurar Vercel + dominio
-├── Testing completo
-└── Preparar assets de marketing
-
-Día 0 — Lanzamiento
-├── Deploy a producción
-├── Publicar en Product Hunt
-├── Post de lanzamiento en X + LinkedIn
-├── Outreach a comunidades
-└── Monitorizar errores durante 48h
-
-Semana 1
-├── Corregir bugs reportados por usuarios
-├── Primeros feedbacks
-└── Empezar a responder en redes
+Semana 1 (ahora)
+├── P0: robots/sitemap/canonical + decisión dominio
+├── Commits pendientes (use-translated-tool, xlsx)
+├── Search Console + Plausible
+└── Lighthouse + logos
 
 Semana 2-4
-├── Analizar datos de Google Search Console
-├── Ajustar SEO según datos
-├── Implementar primeros 5 programas de afiliado
-└── Primera newsletter
+├── Directorios + redes sociales + outreach comunidades
+├── Captura de emails + primera newsletter
+└── Enlaces ElevenLabs en producción
 
-Mes 2
-├── Revisión de métricas
-├── Ajustar estrategia de contenidos
-├── Activar programas de afiliado restantes
-└── Empezar a medir ingresos de afiliación
+Mes 2-3
+├── Contenido SEO (comparativas por keyword ES)
+├── Re-apply HubSpot / PartnerStack con métricas
+├── Votación real + best_for relleno
+└── Primeros ingresos (> $0)
 ```
 
 ---
 
-## 7. Responsabilidades
+## 9. Responsabilidades
 
 | Tarea | Responsable | Notas |
 |-------|-------------|-------|
-| Deploy a producción | Sergio | Cuenta Vercel |
-| Configurar dominio | Sergio | Proveedor DNS |
-| Outreach comunidades | Sergio | Comunicación directa |
-| Contenido redes sociales | Sergio | Copy y publicaciones |
-| Nota de prensa | Sergio | Envío a medios |
-| Seguimiento de afiliados | Sergio | Registro en programas |
+| Deploys y CI/CD | Automático | main → Vercel producción; develop → preview |
+| Sync diario (tools + logos) | Automático (cron) | Commit+push incluido desde 04/09 |
+| Estrategia y copy | Sergio | Revisión bloque a bloque |
+| Registro en programas de afiliados | Sergio | Con soporte de drafts de Hermes |
+| Bugs/código | Sergio + Hermes | Hermes propone, Sergio revisa antes de push a main |
+| Comunicación (redes, prensa) | Sergio | |
 
 ---
 
-## 8. Herramientas y cuentas necesarias
+## 10. Herramientas y cuentas
 
-| Servicio | Cuenta necesaria | Estado |
-|----------|-----------------|--------|
-| Vercel | vercel.com | ✅ Proyecto creado |
-| Dominio agentia.tools | Registrador | ❓ Por confirmar |
-| Google Search Console | google.com/webmasters | ❌ No configurado |
-| Product Hunt | producthunt.com | ❌ Crear cuenta |
-| X/Twitter | @AgentiaTools | ❌ Crear cuenta |
-| LinkedIn | Página de empresa | ❌ Crear página |
-| Plausible Analytics | plausible.io | Recomendado (privacy-first) |
-
----
-
-## 9. Métricas de éxito (primeros 30 días)
-
-| Métrica | Objetivo |
-|---------|----------|
-| Visitas únicas | 1.000 |
-| Usuarios registrados/email | 50 |
-| Herramientas recomendadas | 100 |
-| Compartidos en redes | 20 |
-| Backlinks conseguidos | 5 |
-| Ingresos afiliación | > $0 |
+| Servicio | Estado |
+|----------|--------|
+| Vercel (producción + preview) | ✅ Operativo |
+| Dominio tools.agentia.click | ✅ Operativo (DNS wildcard → Vercel, gestionado en Porkbun) |
+| agentia.tools | ⚠️ Aparcado — decisión pendiente (P0.4) |
+| Supabase (BD + pgvector) | ✅ Operativo |
+| Google Search Console | ❌ Pendiente |
+| Plausible Analytics | ❌ Pendiente (recomendado) |
+| Product Hunt / X / LinkedIn | ❌ Crear |
+| Email contacto | synaptialab@gmail.com (decidir email de dominio) |
 
 ---
 
-## 10. Gestión de riesgos
+## 11. Métricas de éxito (próximos 90 días)
 
-| Riesgo | Probabilidad | Impacto | Mitigación |
-|--------|-------------|---------|------------|
-| Dominio no disponible | Baja | Alto | Verificar antes del lanzamiento |
-| Errors en producción | Media | Alto | Monitoring 48h post-deploy |
-| Sin tracción inicial | Media | Medio | Outreach proactivo |
-| Contenido obsoleto (precios) | Alta | Bajo | Añadir disclaimer "datos abril 2024" |
-| Problemas legales (cookies) | Baja | Alto | Banner de cookies |
+| Métrica | Objetivo 30d | Objetivo 90d |
+|---------|--------------|--------------|
+| Visitas únicas | 1.000 | 10.000 |
+| Clicks en enlaces de afiliado | — | 500 |
+| Conversiones afiliación | — | 10 |
+| Ingresos afiliación | > $0 | > $100 |
+| Emails capturados | 50 | 500 |
+| Páginas indexadas (GSC) | 500 | 1.400+ |
+| Backlinks | 5 | 20 |
+
+---
+
+## 12. Gestión de riesgos (actualizada)
+
+| Riesgo | Prob. | Impacto | Mitigación |
+|--------|-------|---------|------------|
+| Sitemap/robots en dominio aparcado (P0.1-2) | Cierto | Alto | Fix inmediato — bloquea todo el SEO orgánico |
+| Contenido duplicado sin canonical | Alta | Alto | metadataBase + canonical (P0.3) |
+| Rechazos de afiliados por perfil débil | Cierto | Medio | Plausible + contenido + re-apply con métricas |
+| votes_count falso descubierto por usuarios | Media | Medio | P1.1: ocultar/resetear |
+| Precios desactualizados | Alta | Medio | Disclaimer + scraping en sync diario |
+| Dependencia de un solo afiliado activo (ElevenLabs) | Alta | Medio | Diversificar redes (Tradedoubler, Impact) |
+| Sync diario introduce tools sin logo | Media | Bajo | Pipeline de logos ya integrado; monitorizar |
+| Sin captura de emails | Alta | Medio | Formulario newsletter semana 2-4 |
