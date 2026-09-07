@@ -7,7 +7,7 @@ const supabase = createClient(
 );
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = 'https://agentia.tools';
+  const baseUrl = 'https://tools.agentia.click';
 
   // Static pages
   const staticPages: MetadataRoute.Sitemap = [

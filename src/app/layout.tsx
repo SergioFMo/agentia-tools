@@ -14,6 +14,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://tools.agentia.click'),
   title: {
     default: "Agentia Tools - Directorio Inteligente de Herramientas de IA",
     template: "%s | Agentia Tools",
@@ -33,7 +34,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'es_ES',
-    url: 'https://agentia.tools',
+    url: 'https://tools.agentia.click',
     siteName: 'Agentia Tools',
     title: 'Agentia Tools - Directorio Inteligente de Herramientas de IA',
     description:

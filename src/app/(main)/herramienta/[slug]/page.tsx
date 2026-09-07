@@ -1,9 +1,52 @@
 import { createClient } from '@supabase/supabase-js';
 import { notFound } from 'next/navigation';
+import type { Metadata } from 'next';
 import ToolDetailClient from './tool-detail-client';
+
+const SITE_URL = 'https://tools.agentia.click';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
+}
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { slug } = await params;
+
+  const supabase = createClient(
+    process.env.NEXT_PUBLIC_SUPABASE_URL!,
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
+  );
+
+  const { data: tool } = await supabase
+    .from('tools')
+    .select('name,tagline,tagline_es,description,description_es,logo_url')
+    .eq('slug', slug)
+    .single();
+
+  const name = tool?.name ?? 'Herramienta';
+  const desc =
+    (tool && [tool.description_es, tool.tagline_es, tool.description, tool.tagline].find(d => typeof d === 'string' && d.trim().length > 0)?.slice(0, 155)) ||
+    `Descubre ${name}: características, precios, pros y contras en Agentia Tools.`;
+  const ogImage = tool?.logo_url?.startsWith('http') ? tool.logo_url : undefined;
+
+  return {
+    title: `${name}: análisis, precios y alternativas`,
+    description: desc,
+    alternates: { canonical: `/herramienta/${slug}` },
+    openGraph: {
+      title: `${name} | Agentia Tools`,
+      description: desc,
+      url: `${SITE_URL}/herramienta/${slug}`,
+      type: 'website',
+      ...(ogImage ? { images: [{ url: ogImage }] } : {}),
+    },
+    twitter: {
+      card: 'summary',
+      title: `${name} | Agentia Tools`,
+      description: desc,
+      ...(ogImage ? { images: [ogImage] } : {}),
+    },
+  };
 }
 
 export default async function ToolDetailPage({ params }: PageProps) {

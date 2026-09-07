@@ -496,7 +496,7 @@ function generateEmbeddingRaw(text: string): Promise<number[]> {
       headers: {
         'Content-Type': 'application/json',
         'Authorization': `Bearer ${OPENROUTER_API_KEY}`,
-        'HTTP-Referer': 'https://agentia.tools',
+        'HTTP-Referer': 'https://tools.agentia.click',
         'X-Title': 'Agentia Tools'
       }
     };

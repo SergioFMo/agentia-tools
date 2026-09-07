@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://agentia.tools/sitemap.xml
+Sitemap: https://tools.agentia.click/sitemap.xml
