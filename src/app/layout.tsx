@@ -54,6 +54,7 @@ export const metadata: Metadata = {
   },
   other: {
     'impact-site-verification': '1b8028ff-1626-4f0a-b3b2-06cfe4036f05',
+    'google-site-verification': 'FkpO_jPVtvETUREXQuQ__iLEbXV8t1fg34ICfYst6Ho',
   },
   icons: {
     icon: '/favicon.png',
