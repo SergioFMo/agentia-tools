@@ -2,6 +2,7 @@ import { createClient } from '@supabase/supabase-js';
 import Link from 'next/link';
 import { cookies } from 'next/headers';
 import FilterBar from './filter-bar';
+import ToolList from './tool-list';
 
 export const dynamic = 'force-dynamic';
 
@@ -125,41 +126,7 @@ export default async function HerramientasPage({
         {filtered.length === 0 ? (
           <p className="text-muted-foreground">{copy.noResults}</p>
         ) : (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-            {filtered.map((tool) => (
-              <Link
-                key={tool.id}
-                href={`/herramienta/${tool.slug}`}
-                className="border rounded-lg p-4 hover:shadow-md hover:border-accent/50 transition flex items-center gap-3"
-              >
-                {tool.logo_url ? (
-                  <img
-                    src={tool.logo_url}
-                    alt={tool.name}
-                    className="w-10 h-10 object-contain flex-shrink-0"
-                  />
-                ) : (
-                  <div className="w-10 h-10 bg-muted rounded flex items-center justify-center text-xs">
-                    {tool.name.substring(0, 2).toUpperCase()}
-                  </div>
-                )}
-                <div className="flex-1 min-w-0">
-                  <div className="flex items-center gap-2">
-                    <span className="font-semibold text-sm truncate">{tool.name}</span>
-                    {tool.is_featured && (
-                      <span className="text-xs bg-yellow-100 text-yellow-800 px-1.5 py-0.5 rounded">
-                        ★
-                      </span>
-                    )}
-                  </div>
-                  <p className="text-xs text-muted-foreground truncate">
-                    {isEs ? (tool.tagline_es || tool.tagline) : (tool.tagline || tool.tagline_es)}
-                  </p>
-                  <p className="text-xs text-muted-foreground">{pricingLabel(tool.pricing_type)}</p>
-                </div>
-              </Link>
-            ))}
-          </div>
+          <ToolList tools={filtered} isEs={isEs} pricingLabel={pricingLabel} />
         )}
       </div>
     </div>
