@@ -64,9 +64,13 @@ export async function POST(req: NextRequest) {
     .maybeSingle();
 
   if (error) {
-    console.error('[subscribe]', error.message);
-    // 42P01 = tabla no existe todavía (migración 008 pendiente de aplicar)
-    if (error.code === '42P01' || error.message.includes('does not exist')) {
+    console.error('[subscribe]', error.code, error.message);
+    // Tabla no existe todavía (migración 008 pendiente de aplicar en el dashboard)
+    const missingTable =
+      error.code === '42P01' ||
+      error.code === 'PGRST205' ||
+      /does not exist|could not be found/i.test(error.message || '');
+    if (missingTable) {
       return NextResponse.json({ error: 'not_setup' }, { status: 503 });
     }
     return NextResponse.json({ error: 'server_error' }, { status: 500 });
