@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Sparkles } from 'lucide-react';
 import { useLanguage } from '@/lib/i18n';
+import { NewsletterForm } from '@/components/newsletter-form';
 
 export function Footer() {
   const { t } = useLanguage();
@@ -45,13 +46,18 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Contact */}
+          {/* Newsletter */}
           <div>
-            <h4 className="font-semibold mb-4">{t.footer.contact}</h4>
-            <ul className="space-y-2 text-sm text-gray-400">
-              <li><a href="mailto:synaptialab@gmail.com" className="hover:text-accent transition-colors">synaptialab@gmail.com</a></li>
-              <li><Link href="/sobre-nosotros" className="hover:text-accent transition-colors">{t.footer.aboutUs}</Link></li>
-            </ul>
+            <h4 className="font-semibold mb-4">{t.footer.newsletterTitle}</h4>
+            <p className="text-xs text-gray-400 mb-3 leading-relaxed">
+              {t.footer.newsletterDesc}
+            </p>
+            <NewsletterForm />
+            <p className="text-[11px] text-gray-500 mt-3">
+              <a href="mailto:synaptialab@gmail.com" className="hover:text-accent transition-colors">synaptialab@gmail.com</a>
+              {' · '}
+              <Link href="/sobre-nosotros" className="hover:text-accent transition-colors">{t.footer.aboutUs}</Link>
+            </p>
           </div>
         </div>
 
