@@ -126,7 +126,7 @@ export default async function HerramientasPage({
         {filtered.length === 0 ? (
           <p className="text-muted-foreground">{copy.noResults}</p>
         ) : (
-          <ToolList tools={filtered} isEs={isEs} pricingLabel={pricingLabel} />
+          <ToolList tools={filtered} isEs={isEs} />
         )}
       </div>
     </div>

@@ -16,15 +16,29 @@ interface ToolItem {
 interface Props {
   tools: ToolItem[];
   isEs: boolean;
-  pricingLabel: (p: string) => string;
 }
 
 // Renderizado progresivo: bloques de cards que se montan al hacer scroll.
 // Antes: 1.460 <img> en el HTML inicial -> 12MB+ y 1.278 peticiones.
 // Ahora: primer bloque visible al cargar, el resto bajo demanda.
+// Nota: NO recibir funciones como props (pricingLabel) — las funciones no
+// cruzan el boundary server->client de React y rompen el SSR.
 const PAGE_SIZE = 60;
 
-export default function ToolList({ tools, isEs, pricingLabel }: Props) {
+const PRICING_MAP: Record<string, [string, string]> = {
+  free: ['Gratis', 'Free'],
+  freemium: ['Freemium', 'Freemium'],
+  paid: ['De pago', 'Paid'],
+  contact: ['Consultar', 'Contact'],
+  'open-source': ['Código abierto', 'Open Source'],
+};
+
+function pricingLabel(p: string, isEs: boolean): string {
+  const pair = PRICING_MAP[p];
+  return pair ? (isEs ? pair[0] : pair[1]) : p;
+}
+
+export default function ToolList({ tools, isEs }: Props) {
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const sentinelRef = useRef<HTMLDivElement | null>(null);
 
@@ -88,7 +102,7 @@ export default function ToolList({ tools, isEs, pricingLabel }: Props) {
               <p className="text-xs text-muted-foreground truncate">
                 {isEs ? (tool.tagline_es || tool.tagline) : (tool.tagline || tool.tagline_es)}
               </p>
-              <p className="text-xs text-muted-foreground">{pricingLabel(tool.pricing_type)}</p>
+              <p className="text-xs text-muted-foreground">{pricingLabel(tool.pricing_type, isEs)}</p>
             </div>
           </a>
         ))}
