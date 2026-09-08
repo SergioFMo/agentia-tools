@@ -47,7 +47,7 @@ El plan v1.0 asumía pre-lanzamiento. La realidad de septiembre 2026:
 
 ## 2-bis. P1 — calidad de datos (credibilidad del directorio)
 
-- [ ] **P1.1 — votes_count falso**: todas las tools muestran 5 votos inventados. Opción A: ocultar el contador hasta tener votación real. Opción B: resetear a 0/ocultar. Requiere decidir modelo de usuarios primero.
+- [x] **P1.1 — votes_count falso** → ✅ FIXED 08/09/2026: contador falso eliminado de la web y sustituido por sistema de votación rápida real.
 - [ ] **P1.2 — Precios congelados**: estimaciones, no datos reales. Mitigación corta: disclaimer visible "precios orientativos". Solución de fondo: scraping periódico de pricing (~1.400 sitios, vía sync diario existente).
 - [ ] **P1.3 — best_for vacío en BD** (NULL en todas las tools): inferir con LLM a partir de use_cases. Mejora directa el recomendador.
 - [ ] **P1.4 — arrays ES vacíos** (p. ej. Akool, Craiyon): fallback silencioso a EN — auditar y completar.

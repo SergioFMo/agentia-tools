@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { X } from 'lucide-react';
+import { gtagConsentGranted } from './google-analytics';
 
 const COOKIE_CONSENT = 'agentia_cookie_consent';
 
@@ -22,6 +23,7 @@ export default function CookieBanner() {
 
   function accept() {
     document.cookie = `${COOKIE_CONSENT}=accepted; max-age=31536000; path=/; SameSite=Lax`;
+    gtagConsentGranted(); // activa GA4 solo con consentimiento explícito
     setVisible(false);
   }
 

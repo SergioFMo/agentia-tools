@@ -7,6 +7,7 @@ import { Footer } from "@/components/layout/footer";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { LanguageProvider } from "@/lib/i18n";
 import CookieBanner from "@/components/cookie-banner";
+import GoogleAnalytics from "@/components/google-analytics";
 
 const inter = Inter({
   variable: "--font-sans",
@@ -77,6 +78,7 @@ export default function RootLayout({
             <Footer />
             <CookieBanner />
             <Analytics />
+            <GoogleAnalytics />
           </LanguageProvider>
         </TooltipProvider>
       </body>
