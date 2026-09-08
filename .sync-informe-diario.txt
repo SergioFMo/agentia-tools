@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-09-07 10:07
+ AGENTIA TOOLS — INFORME DIARIO: 2026-09-08 10:07
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-09-07 — 10 tools
-   • Proxima (proxima)
-   • Quizlet (quizlet)
-   • Referent (referent)
-   • RNDRS (rndrs)
-   • RowSpeak (rowspeak)
-   • How to Build a Fully Autonomous Ecommerce Store in Minutes (runner-ai)
-   • Scalenut Review: Most Powerful All In One AI Copywriter?! (+ Black Friday Deal🔥) (scalenut)
-   • SearchCans (searchcans)
-   • Sendmux (sendmux)
-   • Shownotes (shownotes)
+📅 2026-09-08 — 10 tools
+   • SmartlyQ (smartlyq)
+   • Solvea (solvea)
+   • SpeakUp (speakup)
+   • Spira AI (spira-ai)
+   • Stable Diffusion Web (stable-diffusion-web)
+   • Storycraft (storycraft)
+   • Stripo (stripo)
+   • TalkPix AI (talkpix-ai)
+   • TasteGPT (tastegpt)
+   • Tickclip (tickclip)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1448
+Total en BD: 1458
 
 ── Pendientes de traducción ES ──
-33 tools pendientes de traducción ES
+37 tools pendientes de traducción ES
