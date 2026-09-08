@@ -63,11 +63,12 @@ El plan v1.0 asumía pre-lanzamiento. La realidad de septiembre 2026:
 - [x] Lighthouse en producción; optimizar logos > 50KB ✅ 08/09/2026: **home 57→97, /herramientas 74→91, ficha 98→100** (móvil). 274 logos comprimidos (−93%, 15.8MB→1.1MB), listado con renderizado progresivo + lazy-load (24.7MB→520KB transferidos), GA4 solo tras consentimiento, fuente latin única, notebook-lm.png corrupto reparado.
 
 ### Semanas 2-4 — Crecimiento inicial
+- [x] Captura de emails ✅ 08/09/2026 (commits `8dcdeef`+`c53f8ca`): `NewsletterForm` bilingüe en footer, API `/api/subscribe` (validación + rate-limit 5/10min/IP + upsert idempotente), migración `008_newsletter_subscribers.sql` — **PENDIENTE: pegarla en SQL Editor de Supabase** (tabla no existe aún → API devuelve 503 not_setup). Sin doble opt-in hasta integrar Brevo/Resend.
 - [ ] Registrar en directorios: Product Hunt, AlternativeTo, directorios ES de startups
 - [ ] Cuentas sociales: X @AgentiaTools + página LinkedIn; post de lanzamiento + 3-5 posts educativos programados
 - [ ] Outreach: 20 comunidades hispanas de IA (Reddit, Discord, Telegram) — mensaje no-spam
 - [ ] Contactar 5-10 creadores de contenido IA en español
-- [ ] Primera newsletter (requisito: captura de emails en la web — hoy no existe)
+- [ ] Primera newsletter (requisito: captura de emails en la web — ✅ hecho 08/09)
 
 ### Mes 2-3 — Monetización y contenido
 - [ ] Desplegar enlaces de afiliado activos en fichas y comparativas (empezando por ElevenLabs)
