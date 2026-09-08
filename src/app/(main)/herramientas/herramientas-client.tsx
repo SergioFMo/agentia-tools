@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useRef, useEffect, useDeferredValue } from 'react';
 
 interface Tool {
   id: string;
@@ -44,6 +44,11 @@ const CATEGORIES = [
   { value: 'other', label: '📦 Otros' },
 ];
 
+// Renderizado progresivo: se pintan bloques de cards bajo demanda al hacer
+// scroll. Evita montar ~1.400 nodos y descargar todos los logos de golpe
+// (antes: 24MB en 1.281 peticiones).
+const PAGE_SIZE = 60;
+
 function sortTools(tools: Tool[], sortBy: string): Tool[] {
   const arr = [...tools];
   if (sortBy === 'rating') {
@@ -65,12 +70,17 @@ export default function HerramientasClient({ initialTools }: Props) {
   const [pricing, setPricing] = useState('');
   const [category, setCategory] = useState('');
   const [sortBy, setSortBy] = useState('featured');
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const sentinelRef = useRef<HTMLDivElement | null>(null);
 
-  // Simple filter - no useMemo
+  // Filtro diferido: escribir en el buscador no bloquea el hilo principal
+  // con el re-filtrado de 1.400 items en cada tecla.
+  const deferredQuery = useDeferredValue(query);
+
   let filtered = initialTools;
 
-  if (query.trim()) {
-    const q = query.toLowerCase();
+  if (deferredQuery.trim()) {
+    const q = deferredQuery.toLowerCase();
     filtered = filtered.filter(
       (t) =>
         t.name.toLowerCase().includes(q) ||
@@ -87,6 +97,28 @@ export default function HerramientasClient({ initialTools }: Props) {
   }
 
   filtered = sortTools(filtered, sortBy);
+  const visible = filtered.slice(0, visibleCount);
+
+  // Al cambiar filtros/orden, volver al primer bloque.
+  useEffect(() => {
+    setVisibleCount(PAGE_SIZE);
+  }, [deferredQuery, pricing, category, sortBy]);
+
+  // Sentinel infinito: cuando el centinela entra en viewport, +1 bloque.
+  useEffect(() => {
+    const el = sentinelRef.current;
+    if (!el) return;
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries[0]?.isIntersecting) {
+          setVisibleCount((c) => Math.min(c + PAGE_SIZE, filtered.length));
+        }
+      },
+      { rootMargin: '600px' }
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, [filtered.length]);
 
   return (
     <div>
@@ -142,7 +174,7 @@ export default function HerramientasClient({ initialTools }: Props) {
         <p className="text-muted-foreground">No se encontraron herramientas.</p>
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-          {filtered.map((tool) => (
+          {visible.map((tool) => (
             <a
               key={tool.id}
               href={`/herramienta/${tool.slug}`}
@@ -152,6 +184,10 @@ export default function HerramientasClient({ initialTools }: Props) {
                 <img
                   src={tool.logo_url}
                   alt={tool.name}
+                  width={40}
+                  height={40}
+                  loading="lazy"
+                  decoding="async"
                   className="w-10 h-10 object-contain flex-shrink-0"
                   onError={(e) => {
                     (e.target as HTMLImageElement).style.display = 'none';
@@ -179,6 +215,10 @@ export default function HerramientasClient({ initialTools }: Props) {
             </a>
           ))}
         </div>
+      )}
+
+      {visibleCount < filtered.length && (
+        <div ref={sentinelRef} className="h-px w-full" aria-hidden="true" />
       )}
     </div>
   );

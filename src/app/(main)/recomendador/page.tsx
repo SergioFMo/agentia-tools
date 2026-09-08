@@ -663,6 +663,8 @@ export default function RecommenderPage() {
                               <img
                                 src={rec.tool.logo_url}
                                 alt={`${rec.tool.name} logo`}
+                                loading="lazy"
+                                decoding="async"
                                 className="h-14 w-14 rounded-xl object-contain bg-white p-1.5 border"
                                 onError={(e) => {
                                   const img = e.target as HTMLImageElement;

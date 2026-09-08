@@ -30,7 +30,11 @@ function dlPush(...args: unknown[]) {
   window.dataLayer.push(args);
 }
 
-/** Activa la medición tras el consentimiento explícito del usuario. */
+/**
+ * Activa la medición tras el consentimiento explícito del usuario.
+ * Carga gtag.js bajo demanda: usuarios sin consentimiento no descargan
+ * ningún byte de Google (ahorra ~170KB y mejora Lighthouse).
+ */
 export function gtagConsentGranted() {
   dlPush('consent', 'update', {
     ad_storage: 'granted',
@@ -38,6 +42,14 @@ export function gtagConsentGranted() {
     ad_personalization: 'granted',
     analytics_storage: 'granted',
   });
+  dlPush('js', new Date());
+  dlPush('config', GA_MEASUREMENT_ID, { anonymize_ip: true });
+  if (document.getElementById('ga4-gtag-src')) return; // ya cargado
+  const s = document.createElement('script');
+  s.id = 'ga4-gtag-src';
+  s.async = true;
+  s.src = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`;
+  document.head.appendChild(s);
 }
 
 export default function GoogleAnalytics() {
@@ -50,13 +62,8 @@ export default function GoogleAnalytics() {
   }, []);
 
   return (
-    <>
-      <Script
-        src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
-        strategy="afterInteractive"
-      />
-      <Script id="ga4-consent-init" strategy="afterInteractive">
-        {`window.dataLayer = window.dataLayer || [];
+    <Script id="ga4-consent-init" strategy="afterInteractive">
+      {`window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 window.gtag = window.gtag || gtag;
 gtag('consent', 'default', {
@@ -64,10 +71,7 @@ gtag('consent', 'default', {
   ad_user_data: 'denied',
   ad_personalization: 'denied',
   analytics_storage: 'denied'
-});
-gtag('js', new Date());
-gtag('config', '${GA_MEASUREMENT_ID}', { anonymize_ip: true });`}
-      </Script>
-    </>
+});`}
+    </Script>
   );
 }

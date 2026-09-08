@@ -129,6 +129,8 @@ export default async function HomePage() {
                           <img
                             src={tool.logo_url}
                             alt={tool.name}
+                            loading="lazy"
+                            decoding="async"
                             className="h-9 w-9 object-contain"
                           />
                         </div>

@@ -84,6 +84,8 @@ export async function CategoriesSection({ t, locale = 'es' }: CategoriesSectionP
                       <img
                         src={cat.icon}
                         alt={locale === 'en' ? cat.en : cat.es}
+                        loading="lazy"
+                        decoding="async"
                         className="w-12 h-12 mx-auto mb-2 object-contain"
                         style={{ filter: 'drop-shadow(0 2px 8px rgba(99,102,241,0.3))' }}
                       />

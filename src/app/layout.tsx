@@ -11,7 +11,7 @@ import GoogleAnalytics from "@/components/google-analytics";
 
 const inter = Inter({
   variable: "--font-sans",
-  subsets: ["latin", "latin-ext"],
+  subsets: ["latin"],
 });
 
 export const metadata: Metadata = {

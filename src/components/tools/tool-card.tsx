@@ -50,6 +50,8 @@ export function ToolCard({ tool, variant = 'default' }: ToolCardProps) {
               <img
                 src={tool.logo_url}
                 alt={`${tool.name} logo`}
+                loading="lazy"
+                decoding="async"
                 className="h-12 w-12 rounded-lg object-contain"
                 onError={(e) => {
                   const img = e.target as HTMLImageElement;
