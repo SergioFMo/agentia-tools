@@ -70,9 +70,9 @@ export async function CategoriesSection({ t, locale = 'es' }: CategoriesSectionP
   }
 
   return (
-    <section className="py-16 bg-muted/50">
+    <section className="py-10 md:py-12 bg-muted/50">
       <div className="container mx-auto px-4">
-        <h2 className="text-2xl font-bold text-center mb-10">{t.title}</h2>
+        <h2 className="text-2xl font-bold text-center mb-6">{t.title}</h2>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           {ordered.map((cat) => {
             const n = counts[cat.slug] ?? 0;
