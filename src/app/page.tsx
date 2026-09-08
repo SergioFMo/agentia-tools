@@ -57,7 +57,7 @@ export default async function HomePage() {
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <section className="relative py-12 md:py-20 overflow-hidden">
+      <section className="relative py-8 md:py-12 overflow-hidden">
         <div className="container mx-auto px-4 text-center">
           <h1 className="text-4xl md:text-6xl font-bold mb-6">
             {locale === 'es'
@@ -96,9 +96,9 @@ export default async function HomePage() {
       />
 
       {/* Featured Tools Section */}
-      <section className="py-10 md:py-12">
+      <section className="py-6 md:py-8">
         <div className="container mx-auto px-4">
-          <div className="flex items-center justify-between mb-8">
+          <div className="flex items-center justify-between mb-4">
             <div>
               <h2 className="text-2xl font-bold">
                 {locale === 'es' ? 'Herramientas Destacadas' : 'Featured Tools'}
@@ -163,9 +163,9 @@ export default async function HomePage() {
       </section>
 
       {/* How It Works Section */}
-      <section className="py-12 md:py-16 bg-dark text-white">
+      <section className="py-8 md:py-10 bg-dark text-white">
         <div className="container mx-auto px-4">
-          <h2 className="text-2xl font-bold text-center mb-12">
+          <h2 className="text-2xl font-bold text-center mb-6">
             {locale === 'es' ? 'Cómo funciona' : 'How It Works'}
           </h2>
           <div className="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
@@ -213,7 +213,7 @@ export default async function HomePage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-10 md:py-12">
+      <section className="py-6 md:py-8">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-3xl font-bold mb-4">
             {locale === 'es' ? '¿Listo para encontrar tu herramienta ideal?' : 'Ready to find your ideal tool?'}
