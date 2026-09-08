@@ -60,7 +60,7 @@ El plan v1.0 asumía pre-lanzamiento. La realidad de septiembre 2026:
 - [x] Cerrar P0.1–P0.5 (bugs de dominio/canonical + commits)
 - [x] Google Search Console: verificar tools.agentia.click y enviar sitemap corregido ✅ 08/09 — además sitemap convertido a estático puro por CDN (commit `cae1a71`)
 - [x] Analytics instalado 08/09/2026: **GA4** (`G-2GPP6KQYP9`, gratis, métricas creíbles ante redes de afiliación) con **Consent Mode v2** — carga denegada por defecto y solo mide tras aceptar el banner (RGPD). Vercel Analytics queda como línea base cookieless. Plausible quedó descartado por ser de pago y Umami Cloud gratis por quedarse corto (10k eventos).
-- [ ] Lighthouse en producción; optimizar logos > 50KB
+- [x] Lighthouse en producción; optimizar logos > 50KB ✅ 08/09/2026: **home 57→97, /herramientas 74→91, ficha 98→100** (móvil). 274 logos comprimidos (−93%, 15.8MB→1.1MB), listado con renderizado progresivo + lazy-load (24.7MB→520KB transferidos), GA4 solo tras consentimiento, fuente latin única, notebook-lm.png corrupto reparado.
 
 ### Semanas 2-4 — Crecimiento inicial
 - [ ] Registrar en directorios: Product Hunt, AlternativeTo, directorios ES de startups
