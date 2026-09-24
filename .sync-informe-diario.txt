@@ -1,17 +1,17 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-09-19 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-09-24 10:02
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-09-19 — 2 tools
-   • AgentGit (agentgit)
-   • PosterMyWall (postermywall)
+📅 2026-09-24 — 2 tools
+   • Chatbot App (chatbot-app)
+   • Fulcra (fulcra)
 TOTAL: 2 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1477
+Total en BD: 1479
 
 ── Pendientes de traducción ES ──
-45 tools pendientes de traducción ES
+47 tools pendientes de traducción ES
