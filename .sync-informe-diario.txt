@@ -1,17 +1,19 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-09-24 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-09-25 10:04
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-09-24 — 2 tools
-   • Chatbot App (chatbot-app)
-   • Fulcra (fulcra)
-TOTAL: 2 herramientas actualizadas
+📅 2026-09-25 — 4 tools
+   • ChatGPT Work Is More Powerful Than You Think (chatgpt-work)
+   • Claude Chat vs Cowork vs Code: Which One Should You Use? (claude-code)
+   • Claude Chat vs Cowork vs Code: Which One Should You Use? (claude-cowork)
+   • Ultimate Guide To ChatGPT Codex for Everyday People (codex)
+TOTAL: 4 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1479
+Total en BD: 1483
 
 ── Pendientes de traducción ES ──
 47 tools pendientes de traducción ES
