@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-10-28 10:04
+ AGENTIA TOOLS — INFORME DIARIO: 2026-10-29 10:04
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-10-28 — 10 tools
-   • Addy AI (addy-ai)
-   • Adrenaline (adrenaline)
-   • Adversa (adversa)
-   • Afforai (afforai)
-   • Agentic (agentic)
-   • AgentOps (agentops)
-   • AgentScale AI (agentscale-ai)
-   • AgentsForce (agentsforce)
-   • Agnetic (agnetic)
-   • AHelp (ahelp)
+📅 2026-10-29 — 10 tools
+   • AI Character Generator (ai-character-generator)
+   • AI Detector (ai-detector-writehuman)
+   • AI LMS | Coursebox LMS (ai-lms-by-coursebox)
+   • AI Medical Technology (ai-medical-technology)
+   • AI Optics (ai-optics)
+   • AI Palette (ai-palette)
+   • AI Squared (ai-squared)
+   • AI SuitUp (ai-suitup)
+   • AI21 Studio (ai21-studio)
+   • Aidaptive (aidaptive)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1503
+Total en BD: 1513
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
