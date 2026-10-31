@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-10-30 10:04
+ AGENTIA TOOLS — INFORME DIARIO: 2026-10-31 10:04
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-10-30 — 10 tools
-   • AiDash (aidash)
-   • AilaFlow (ailaflow)
-   • AILayer (ailayer)
-   • Introducing AImReply: Revolutionize Your Email Replies with AI (aimreply)
-   • Aiorde (aiorde)
-   • Airkit (airkit)
-   • AirMDR (airmdr)
-   • Airs AI (airs-ai)
-   • Airtable AI (airtable-ai)
-   • AISAP (aisap)
+📅 2026-10-31 — 10 tools
+   • Aisera (aisera)
+   • Aizon (aizon)
+   • Akela Hub (akela-hub)
+   • Akirolabs (akirolabs)
+   • Aktiia (aktiia)
+   • Alaffia Health (alaffia-health)
+   • Alation (alation)
+   • AlbertBro (albertbro)
+   • ALIGO AI (aligo-ai)
+   • Alison (alison)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1523
+Total en BD: 1533
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
