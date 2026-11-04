@@ -1,26 +1,26 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-03 10:04
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-04 10:08
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-03 — 10 tools
-   • Adaptive Planning (adaptive-planning)
-   • Antithesis (antithesis)
-   • AntWorks (antworks)
-   • Anvilogic (anvilogic)
-   • APEX (apex)
-   • Aporia (aporia)
-   • Appian (appian)
-   • Applied Intuition (applied-intuition)
-   • Appsmith AI (appsmith-ai)
-   • AQEMIA (aqemia)
+📅 2026-11-04 — 10 tools
+   • Aquant (aquant)
+   • Archetype AI (archetype-ai)
+   • Archive Intel (archive-intel)
+   • Ark Fi (ark-fi)
+   • Armilla AI (armilla-ai)
+   • Artera (artera)
+   • Article Fiesta (article-fiesta)
+   • Artificial Labs (artificial-labs)
+   • Artisan (artisan)
+   • AskYourDatabase (askyourdatabase)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1563
+Total en BD: 1573
 
 ── Pendientes de traducción ES ──
-✓ Todo traducido
+10 tools pendientes de traducción ES — ejemplos: archive-intel, artificial-labs, askyourdatabase, artisan, ark-fi, aquant, article-fiesta, armilla-ai, archetype-ai, artera
 ℹ 10 tools sin tagline en origen (EN y ES vacíos; no requieren traducción)

@@ -56,7 +56,13 @@ async function minimax(messages, temperature = 0.3) {
   });
   if (!r.ok) throw new Error('MiniMax ' + r.status + ': ' + await r.text().then(t => t.slice(0, 200)));
   const j = await r.json();
-  return j.choices?.[0]?.message?.content?.trim() || '';
+  // HTTP 200 puede traer error real en base_resp (ej. modelo deprecado 2069) — no tragárselo
+  if (j?.base_resp?.status_code && j.base_resp.status_code !== 0) {
+    throw new Error('MiniMax API error ' + j.base_resp.status_code + ': ' + (j.base_resp.status_msg || 'unknown'));
+  }
+  const content = j.choices?.[0]?.message?.content?.trim() || '';
+  if (!content) throw new Error('MiniMax devolvió contenido vacío (sin choices/content)');
+  return content;
 }
 
 // ── Herramientas de Supabase ────────────────────────────────────────
@@ -212,23 +218,10 @@ Return ONLY valid JSON with this exact structure:
     if (!jsonMatch) throw new Error('No JSON found');
     return JSON.parse(jsonMatch[0]);
   } catch (e) {
-    // Fallback: try to extract individual fields with simpler approach
-    console.warn('  ⚠ JSON parse falló, intentando extracción manual');
-    return generateFallbackTranslations(tool);
+    // NO hacer fallback silencioso: copiar EN en campos _es envenena la BD
+    // (la tool parecería traducida y nunca se reprocesaría). Mejor fallar y reintentar.
+    throw new Error('translateFields: respuesta JSON inválida del modelo (' + e.message + ')');
   }
-}
-
-function generateFallbackTranslations(tool) {
-  // Fallback mínimo — solo tagline y description traducidas con prompt simple
-  return {
-    tagline_es: tool.tagline || '',
-    description_es: tool.description || '',
-    features_es: Array.isArray(tool.features) ? tool.features : [],
-    pros_es: Array.isArray(tool.pros) ? tool.pros : [],
-    cons_es: Array.isArray(tool.cons) ? tool.cons : [],
-    use_cases_es: Array.isArray(tool.use_cases) ? tool.use_cases : [],
-    best_for_es: tool.best_for || '',
-  };
 }
 
 // ── Actualizar Supabase ────────────────────────────────────────────
@@ -295,6 +288,10 @@ async function updateTool(id, updates) {
       } catch (e) {
         console.warn('    ⚠ Falló rewrite EN, manteniendo original');
         newDescription = cleaned.description || '';
+      }
+      // Nunca sobrescribir la description EN con contenido vacío (protección anti-wipe)
+      if (!newDescription || !newDescription.trim()) {
+        throw new Error('rewriteDescriptionEN devolvió vacío — abortando tool (no se toca la BD)');
       }
 
       // 2. Generar best_for EN
