@@ -52,7 +52,7 @@ async function minimax(messages, temperature = 0.3) {
   const r = await fetch(MINIMAX_URL, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + MINIMAX_KEY },
-    body: JSON.stringify({ model: 'MiniMax-Text-01', messages, temperature, max_tokens: 2048 }),
+    body: JSON.stringify({ model: env.MINIMAX_MODEL || 'MiniMax-M2.7', messages, temperature, max_tokens: 2048 }),
   });
   if (!r.ok) throw new Error('MiniMax ' + r.status + ': ' + await r.text().then(t => t.slice(0, 200)));
   const j = await r.json();

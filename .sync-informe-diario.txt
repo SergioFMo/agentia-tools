@@ -1,26 +1,26 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-04 10:08
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-05 10:06
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-04 — 10 tools
-   • Aquant (aquant)
-   • Archetype AI (archetype-ai)
-   • Archive Intel (archive-intel)
-   • Ark Fi (ark-fi)
-   • Armilla AI (armilla-ai)
-   • Artera (artera)
-   • Article Fiesta (article-fiesta)
-   • Artificial Labs (artificial-labs)
-   • Artisan (artisan)
-   • AskYourDatabase (askyourdatabase)
+📅 2026-11-05 — 10 tools
+   • Introducing Scout - Free AI-powered tool for searching assets by picture across 3D stocks. (assets-scout)
+   • Assort Health (assort-health)
+   • Athena (athena)
+   • Atlan (atlan)
+   • Atlas Design (atlas-design)
+   • Attentive (attentive)
+   • AudioStack (audiostack)
+   • Augmenta (augmenta)
+   • Augurisk (augurisk)
+   • AUI (aui)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1573
+Total en BD: 1583
 
 ── Pendientes de traducción ES ──
-10 tools pendientes de traducción ES — ejemplos: archive-intel, artificial-labs, askyourdatabase, artisan, ark-fi, aquant, article-fiesta, armilla-ai, archetype-ai, artera
+✓ Todo traducido
 ℹ 10 tools sin tagline en origen (EN y ES vacíos; no requieren traducción)
