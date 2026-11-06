@@ -1,26 +1,26 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-05 10:06
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-06 10:02
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-05 — 10 tools
-   • Introducing Scout - Free AI-powered tool for searching assets by picture across 3D stocks. (assets-scout)
-   • Assort Health (assort-health)
-   • Athena (athena)
-   • Atlan (atlan)
-   • Atlas Design (atlas-design)
-   • Attentive (attentive)
-   • AudioStack (audiostack)
-   • Augmenta (augmenta)
-   • Augurisk (augurisk)
-   • AUI (aui)
+📅 2026-11-06 — 10 tools
+   • Anara (anara-)
+   • Automaited (automaited)
+   • Automate.io | How to create a Multi-Step Bot (automata)
+   • Automation Anywhere (automation-anywhere)
+   • Autonomo Technologies (autonomo-technologies)
+   • Autopilot (autopilot)
+   • AutoRegex (autoregex)
+   • AutoResponder.ai (autoresponderai)
+   • Avaturn (avaturn)
+   • Avian.io (avianio)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1583
+Total en BD: 1593
 
 ── Pendientes de traducción ES ──
-✓ Todo traducido
+1 tools pendientes de traducción ES — ejemplos: autoresponderai
 ℹ 10 tools sin tagline en origen (EN y ES vacíos; no requieren traducción)
