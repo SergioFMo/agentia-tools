@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-06 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-07 10:02
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-06 — 10 tools
-   • Anara (anara-)
-   • Automaited (automaited)
-   • Automate.io | How to create a Multi-Step Bot (automata)
-   • Automation Anywhere (automation-anywhere)
-   • Autonomo Technologies (autonomo-technologies)
-   • Autopilot (autopilot)
-   • AutoRegex (autoregex)
-   • AutoResponder.ai (autoresponderai)
-   • Avaturn (avaturn)
-   • Avian.io (avianio)
+📅 2026-11-07 — 10 tools
+   • AviaryAI (aviaryai)
+   • Axion (axion)
+   • Axyon AI (axyon-ai)
+   • Ayfie (ayfie)
+   • Ayna (ayna)
+   • Ayora (ayora)
+   • AZmed (azmed)
+   • B2B Rocket (b2b-rocket)
+   • Banana (banana)
+   • Base64.ai (base64ai)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1593
+Total en BD: 1603
 
 ── Pendientes de traducción ES ──
 1 tools pendientes de traducción ES — ejemplos: autoresponderai
