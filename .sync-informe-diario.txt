@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-09 10:03
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-10 10:03
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-09 — 10 tools
-   • Beloga (beloga)
-   • Belong AI (belong-ai)
-   • Bench IQ (bench-iq)
-   • BerriAI-litellm (berriai-litellm)
-   • Automate Writing Excel Formula | Excel Formula Bot (better-analyst)
-   • BetterPic (betterpic)
-   • BforeAI (bforeai)
-   • Big Sur AI (big-sur-ai)
-   • BigID (bigid)
-   • BigPanda (bigpanda)
+📅 2026-11-10 — 10 tools
+   • BINARLY (binarly)
+   • Bioptimus (bioptimus)
+   • BioRaptor (bioraptor)
+   • Bitpart AI (bitpart-ai)
+   • Bizagi (bizagi)
+   • Black Swan (black-swan)
+   • Blinq (blinq)
+   • BlitzBear (blitzbear)
+   • Block Survey (block-survey)
+   • Blockode AI Photo Studio (blockode-ai-photo-studio)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1623
+Total en BD: 1633
 
 ── Pendientes de traducción ES ──
 1 tools pendientes de traducción ES — ejemplos: autoresponderai
