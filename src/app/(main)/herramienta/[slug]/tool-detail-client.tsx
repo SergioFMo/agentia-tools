@@ -91,14 +91,15 @@ export default function ToolDetailClient({ tool }: { tool: Tool; initialLocale?:
               </div>
 
               <div className="flex gap-3">
-                <a href={tool.website_url} target="_blank" rel="noopener noreferrer">
+                {/* Si hay deeplink de afiliado, TODOS los CTAs lo usan (comisión) */}
+                <a href={tool.affiliate_url ?? tool.website_url} target="_blank" rel="noopener noreferrer sponsored">
                   <Button className="gap-2">
                     <ExternalLink className="h-4 w-4" />
                     {visitWebsiteLabel}
                   </Button>
                 </a>
                 {tool.affiliate_url && (
-                  <a href={tool.affiliate_url} target="_blank" rel="noopener noreferrer">
+                  <a href={tool.affiliate_url} target="_blank" rel="noopener noreferrer sponsored">
                     <Button variant="outline" className="gap-2">
                       <Zap className="h-4 w-4" />
                       {tryNowLabel}
