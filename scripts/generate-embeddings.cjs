@@ -29,15 +29,21 @@ const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
 const ZAI_API_KEY = process.env.ZAI_API_KEY;
 const PROVIDER = process.env.EMBEDDING_PROVIDER || 'openai';
 
-// Read OpenRouter key from ~/.hermes/.env
+// Read OpenRouter key from process.env first, then ~/.hermes/.env, then frontend .env.local
 function getOpenRouterKey() {
-  try {
-    const envContent = fs.readFileSync(require('os').homedir() + '/.hermes/.env', 'utf8');
-    const match = envContent.match(/OPENROUTER_API_KEY=(.+)/);
-    return match ? match[1].trim() : null;
-  } catch {
-    return null;
+  if (process.env.OPENROUTER_API_KEY) return process.env.OPENROUTER_API_KEY.trim();
+  const candidates = [
+    require('os').homedir() + '/.hermes/.env',
+    require('path').join(__dirname, '..', '.env.local'),
+  ];
+  for (const f of candidates) {
+    try {
+      const envContent = fs.readFileSync(f, 'utf8');
+      const match = envContent.match(/OPENROUTER_API_KEY=(.+)/);
+      if (match) return match[1].trim();
+    } catch {}
   }
+  return null;
 }
 const OPENROUTER_API_KEY = getOpenRouterKey();
 
@@ -112,20 +118,25 @@ function getApiKey() {
 async function generateEmbedding(text) {
   return new Promise((resolve, reject) => {
     const prov = process.env.EMBEDDING_PROVIDER || PROVIDER;
+    // Resolve config at CALL time: the --provider= CLI flag sets
+    // process.env.EMBEDDING_PROVIDER inside main(), AFTER the module-level
+    // `config` const was already resolved. Using the stale `config` sent an
+    // OpenRouter key + body to api.openai.com (bug found 2026-11-11).
+    const cfg = PROVIDER_CONFIG[prov] || config;
     const apiKey = getApiKey();
 
     let requestBody;
     if (prov === 'minimax') {
       // MiniMax: texts array + type:"db" field
-      requestBody = { model: config.model, texts: [text], type: 'db' };
+      requestBody = { model: cfg.model, texts: [text], type: 'db' };
     } else if (prov === 'openrouter') {
       // OpenRouter: OpenAI-compatible with optional encoding_format
-      requestBody = { model: config.model, input: text, encoding_format: 'float' };
+      requestBody = { model: cfg.model, input: text, encoding_format: 'float' };
       // Remove dimensions - OpenRouter doesn't support it
       delete requestBody.dimensions;
     } else {
       // OpenAI / Z.ai
-      requestBody = { input: text, model: config.model, dimensions: config.dimensions };
+      requestBody = { input: text, model: cfg.model, dimensions: cfg.dimensions };
     }
 
     const data = JSON.stringify(requestBody);
@@ -142,9 +153,9 @@ async function generateEmbedding(text) {
     }
 
     const options = {
-      hostname: config.hostname,
+      hostname: cfg.hostname,
       port: 443,
-      path: config.path,
+      path: cfg.path,
       method: 'POST',
       headers
     };
@@ -170,8 +181,8 @@ async function generateEmbedding(text) {
             const emb = response.data?.[0]?.embedding;
             if (!emb) reject(new Error(`No embedding in response: ${body}`));
             else {
-              // Truncate to config.dimensions if needed (e.g., Qwen returns 4096, DB is vector(1024))
-              const targetDims = config.dimensions;
+              // Truncate to cfg.dimensions if needed (e.g., Qwen returns 4096, DB is vector(1024))
+              const targetDims = cfg.dimensions;
               const resolved_emb = emb.length === targetDims ? emb : emb.slice(0, targetDims);
               resolve(resolved_emb);
             }
