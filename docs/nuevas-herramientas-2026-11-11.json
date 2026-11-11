@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "fecha": "2026-11-11",
+    "origen": "Tradedoubler (afiliaciones aceptadas)",
+    "estado": "INSERTADO (pendiente verificar)",
+    "pendiente": [
+      "affiliate_url (deeplinks Tradedoubler)",
+      "embedding (generar tras insertar)"
+    ],
+    "deeplinks_tradedoubler": {
+      "sitio": "Agentia Tools - 3497309",
+      "fecha": "2026-11-11"
+    }
+  },
+  "tools": [
+    {
+      "name": "AI-ChatPro",
+      "slug": "ai-chatpro",
+      "tagline": "Multiple AI models (ChatGPT, Claude, Gemini, Midjourney…) in one subscription",
+      "tagline_es": "Varios modelos de IA (ChatGPT, Claude, Gemini, Midjourney…) en una sola suscripción",
+      "description": "AI-ChatPro brings together the leading text and image AI models —ChatGPT, Claude, Gemini, Mistral, Perplexity, Grok, Midjourney, Flux and more— in a single platform, without paying for each service separately. It includes image generation, conversation history, voice messages and multilingual support, with a limited free plan and a PRO subscription from €14.90/month.",
+      "description_es": "AI-ChatPro reúne en una única plataforma los principales modelos de IA de texto e imagen —ChatGPT, Claude, Gemini, Mistral, Perplexity, Grok, Midjourney, Flux y más— sin pagar cada servicio por separado. Incluye generación de imágenes, historial de conversaciones, mensajes de voz y soporte multilingüe, con plan gratuito limitado y suscripción PRO desde 14,90 €/mes.",
+      "long_description": "Instead of juggling separate accounts and subscriptions for every AI, AI-ChatPro offers one login that unlocks ChatGPT, Claude, Gemini, Mistral, Perplexity and Grok for text, plus image models such as Midjourney, GPT Image, Flux, Leonardo AI and Adobe Firefly. The free tier lets you try the platform with a limited number of messages; the PRO plan unlocks unlimited chat, image generation, voice mode and AI file management across all your devices. Pricing is flexible: €29/month, €59/quarter (about €19/month) or €179/year (€14.90/month), with a 48-hour full-access trial for €0.50. The interface is fully available in Spanish, which makes it especially accessible for Spanish-speaking users.",
+      "long_description_es": "En lugar de gestionar cuentas y suscripciones separadas para cada IA, AI-ChatPro ofrece un único login que desbloquea ChatGPT, Claude, Gemini, Mistral, Perplexity y Grok para texto, además de modelos de imagen como Midjourney, GPT Image, Flux, Leonardo AI o Adobe Firefly. El plan gratuito permite probar la plataforma con un número limitado de mensajes; el plan PRO desbloquea chat ilimitado, generación de imágenes, modo de voz y gestión de archivos con IA en todos tus dispositivos. Los precios son flexibles: 29 €/mes, 59 €/trimestre (unos 19 €/mes) o 179 €/año (14,90 €/mes), con una prueba de acceso total de 48 horas por 0,50 €. La interfaz está completamente disponible en español, lo que la hace especialmente accesible para usuarios hispanohablantes.",
+      "category": "productivity",
+      "pricing_type": "freemium",
+      "price_monthly": 14.9,
+      "price_yearly": 179,
+      "price_details": "Gratis con límite de mensajes. PRO: 29 €/mes (48 h por 0,50 €), trimestral 59 € (19 €/mes) o anual 179 € (14,90 €/mes).",
+      "website_url": "https://ai-chatpro.com/es",
+      "source_url": "https://ai-chatpro.com/es",
+      "affiliate_url": "https://clk.tradedoubler.com/click?p=408409&a=3497309&epi=agentia-ai-chatpro&url=https%3A%2F%2Fai-chatpro.com%2Fes",
+      "api_available": false,
+      "support_spanish": true,
+      "supported_languages": [
+        "es",
+        "en"
+      ],
+      "features": [
+        "Access to multiple text models: ChatGPT, Claude, Gemini, Mistral, Perplexity and Grok",
+        "Image generation with Midjourney, GPT Image, Flux, Leonardo AI or Adobe Firefly",
+        "Unlimited chat on all your devices with a single account",
+        "Conversation history to pick up previous chats",
+        "Voice messages you can record and send to the AI",
+        "Automatic multilingual support"
+      ],
+      "features_es": [
+        "Acceso a múltiples modelos de texto: ChatGPT, Claude, Gemini, Mistral, Perplexity y Grok",
+        "Generación de imágenes con Midjourney, GPT Image, Flux, Leonardo AI o Adobe Firefly",
+        "Chat ilimitado en todos tus dispositivos con una sola cuenta",
+        "Historial de conversaciones para retomar tus chats anteriores",
+        "Grabación y envío de mensajes de voz a la IA",
+        "Soporte multilingüe automático"
+      ],
+      "use_cases": [
+        "Querying different AIs and comparing answers without switching apps",
+        "Generating images for social media and marketing from the same chat",
+        "Writing, translating and summarizing documents in Spanish",
+        "Learning to use AI with ready-made prompt suggestions"
+      ],
+      "use_cases_es": [
+        "Consultar diferentes IA y comparar sus respuestas sin cambiar de aplicación",
+        "Generar imágenes para redes sociales y marketing desde un mismo chat",
+        "Redactar, traducir y resumir documentos en español",
+        "Aprender a usar la IA con sugerencias de prompts listas para usar"
+      ],
+      "pros": [
+        "One subscription cheaper than paying for ChatGPT Plus and Claude Pro separately",
+        "Interface fully available in Spanish, uncommon for this kind of aggregator",
+        "Combines text and image models on the same platform",
+        "Free plan to try before paying"
+      ],
+      "pros_es": [
+        "Una sola suscripción más barata que pagar ChatGPT Plus y Claude Pro por separado",
+        "Interfaz completamente en español, poco habitual en este tipo de agregadores",
+        "Combina modelos de texto e imagen en la misma plataforma",
+        "Plan gratuito para probar antes de pagar"
+      ],
+      "cons": [
+        "The free plan has a very limited number of messages",
+        "Not affiliated with the model developers: support depends on the aggregator",
+        "Pricing options (48h for €0.50, quarterly, annual) can be confusing"
+      ],
+      "cons_es": [
+        "El plan gratuito tiene un número de mensajes muy limitado",
+        "No está afiliado a los desarrolladores de los modelos: el soporte depende del agregador",
+        "La oferta de precios (48 h por 0,50 €, trimestral, anual) puede resultar confusa"
+      ],
+      "best_for_agentia": "Accessing ChatGPT, Claude and image AI models through one affordable Spanish-language subscription",
+      "best_for_es": "Acceder a ChatGPT, Claude y modelos de imagen con una única suscripción económica en español",
+      "target_audience": "Spanish-speaking professionals who want multiple AIs without paying separate subscriptions",
+      "target_audience_es": "Profesionales hispanohablantes que quieren varias IA sin pagar suscripciones separadas",
+      "avg_rating": 0,
+      "review_count": 0,
+      "is_featured": false,
+      "is_popular": false,
+      "verified": true,
+      "logo_url": "/logos/ai-chatpro.png"
+    },
+    {
+      "name": "Musicdibs",
+      "slug": "musicdibs",
+      "tagline": "AI-powered personalized gift songs and music distribution to Spotify and 220+ platforms",
+      "tagline_es": "Canciones personalizadas para regalar y distribución de tu música en Spotify y 220+ plataformas",
+      "description": "Musicdibs is an AI music platform with two main uses: creating personalized gift songs (€24.90 one-time: three lyric proposals and two musical versions delivered in under 30 minutes) and helping independent artists register their work on blockchain and distribute it to Spotify, Apple Music and 220+ streaming platforms while keeping 100% of their royalties.",
+      "description_es": "Musicdibs es una plataforma de música con IA con dos usos principales: crear canciones personalizadas para regalar (24,90 € pago único: tres propuestas de letra y dos versiones musicales entregadas en menos de 30 minutos) y ayudar a artistas independientes a registrar su obra en blockchain y distribuirla en Spotify, Apple Music y más de 220 plataformas conservando el 100 % de los royalties.",
+      "long_description": "Musicdibs turns personal stories into unique songs. You tell the story —who the song is for, what you share, the memories you want turned into music— and their team writes three lyric proposals you can choose from and edit. The chosen lyrics are then produced in two musical versions you can listen to, download and share, with the whole process taking less than 30 minutes. It is designed for birthdays, anniversaries, weddings and special family gifts. Beyond gifts, Musicdibs is also a platform for independent artists: blockchain registration to protect your work and distribution to Spotify, Apple Music and over 220 streaming platforms. Plans range from a Starter tier (€6.90/month) to Artist Pro (€59.90/year) with unlimited distribution and 100% of royalties. Available in Spanish, English and Portuguese.",
+      "long_description_es": "Musicdibs convierte historias personales en canciones únicas. Tú cuentas la historia —para quién es la canción, qué os une y qué recuerdos quieres convertir en música— y su equipo escribe tres propuestas de letra que puedes elegir y editar. La letra elegida se produce en dos versiones musicales que puedes escuchar, descargar y compartir, con todo el proceso en menos de 30 minutos. Está pensado para cumpleaños, aniversarios, bodas y regalos familiares especiales. Más allá de los regalos, Musicdibs es también una plataforma para artistas independientes: registro en blockchain para proteger tu obra y distribución en Spotify, Apple Music y más de 220 plataformas de streaming. Los planes van desde un nivel Starter (6,90 €/mes) hasta Artist Pro (59,90 €/año) con distribución ilimitada y el 100 % de los royalties. Disponible en español, inglés y portugués.",
+      "category": "audio",
+      "pricing_type": "paid",
+      "price_monthly": null,
+      "price_yearly": null,
+      "price_details": "Canción de regalo: 24,90 € pago único. Plataforma: Starter 6,90 €/mes, Creator 19,90 €/año, Artist Pro 59,90 €/año.",
+      "website_url": "https://musicdibs.com",
+      "source_url": "https://musicdibs.com/regala-una-cancion",
+      "affiliate_url": "https://clk.tradedoubler.com/click?p=408719&a=3497309&epi=agentia-musicdibs&url=https%3A%2F%2Fmusicdibs.com%2Fregala-una-cancion",
+      "api_available": false,
+      "support_spanish": true,
+      "supported_languages": [
+        "es",
+        "en",
+        "pt"
+      ],
+      "features": [
+        "Personalized song created from your own story by the Musicdibs team",
+        "Three lyric proposals to choose from and edit",
+        "Two musical versions of each song to download",
+        "Delivery in under 30 minutes",
+        "Blockchain registration to protect your music",
+        "Distribution to Spotify, Apple Music and 220+ platforms with 100% of royalties"
+      ],
+      "features_es": [
+        "Canción personalizada a partir de vuestra historia, creada por el equipo de Musicdibs",
+        "Tres propuestas de letra para elegir y editar",
+        "Dos versiones musicales de cada canción para descargar",
+        "Entrega en menos de 30 minutos",
+        "Registro de obras en blockchain para proteger tu música",
+        "Distribución en Spotify, Apple Music y 220+ plataformas con el 100 % de los royalties"
+      ],
+      "use_cases": [
+        "Gifting a unique song for birthdays, anniversaries or weddings",
+        "Surprising someone special with a song about your shared memories",
+        "Registering and protecting your own songs as an independent artist",
+        "Publishing your own music on Spotify and other streaming platforms"
+      ],
+      "use_cases_es": [
+        "Regalar una canción única en cumpleaños, aniversarios o bodas",
+        "Sorprender a alguien especial con una canción sobre vuestros recuerdos",
+        "Registrar y proteger canciones propias como artista independiente",
+        "Publicar música propia en Spotify y otras plataformas de streaming"
+      ],
+      "pros": [
+        "Emotional and original gift product, hard to find elsewhere",
+        "One-time €24.90 payment for the gift service, no subscription",
+        "Three lyrics and two versions: several options before deciding",
+        "Fast delivery: the song is ready in under 30 minutes",
+        "Great for Spanish speakers: interface in Spanish, English and Portuguese"
+      ],
+      "pros_es": [
+        "Producto de regalo emotivo y original, difícil de encontrar en otras plataformas",
+        "Pago único de 24,90 € sin suscripción para el servicio de regalo",
+        "Tres letras y dos versiones: varias opciones antes de decidir",
+        "Entrega rápida: la canción está lista en menos de 30 minutos",
+        "Perfecta para hispanohablantes: interfaz en español, inglés y portugués"
+      ],
+      "cons": [
+        "The gift song price is per song, not a subscription",
+        "The website examples are illustrative, not real client orders",
+        "Blockchain registration may feel unfamiliar to newcomers"
+      ],
+      "cons_es": [
+        "El precio de la canción de regalo es por canción, no una suscripción",
+        "Los ejemplos de la web son ilustrativos, no encargos reales de clientes",
+        "El registro en blockchain puede resultar novedoso para quien no lo conoce"
+      ],
+      "best_for_agentia": "Turning personal stories into unique gift songs or distributing independent music to Spotify and 220+ platforms",
+      "best_for_es": "Convertir historias personales en canciones de regalo únicas o distribuir música independiente en Spotify y 220+ plataformas",
+      "target_audience": "Anyone looking for an original gift and independent artists who want to protect and distribute their music",
+      "target_audience_es": "Cualquiera que busque un regalo original y artistas independientes que quieran proteger y distribuir su música",
+      "avg_rating": 4.8,
+      "review_count": 1240,
+      "is_featured": false,
+      "is_popular": false,
+      "verified": true,
+      "logo_url": "/logos/musicdibs.png"
+    }
+  ]
+}
