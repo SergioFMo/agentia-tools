@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-10 10:03
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-11 10:03
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-10 — 10 tools
-   • BINARLY (binarly)
-   • Bioptimus (bioptimus)
-   • BioRaptor (bioraptor)
-   • Bitpart AI (bitpart-ai)
-   • Bizagi (bizagi)
-   • Black Swan (black-swan)
-   • Blinq (blinq)
-   • BlitzBear (blitzbear)
-   • Block Survey (block-survey)
-   • Blockode AI Photo Studio (blockode-ai-photo-studio)
+📅 2026-11-11 — 10 tools
+   • AHelp (ahelp-)
+   • Almetra (almetra)
+   • Bloop (bloop)
+   • Blue Prism (blue-prism)
+   • Bluewhite (bluewhite)
+   • BMC Helix (bmc-helix)
+   • Bonitasoft (bonitasoft)
+   • Book Witch (book-witch)
+   • BookScribi (bookscribi)
+   • Boomi (boomi)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1633
+Total en BD: 1643
 
 ── Pendientes de traducción ES ──
 1 tools pendientes de traducción ES — ejemplos: autoresponderai
