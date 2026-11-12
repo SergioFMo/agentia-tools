@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-11 10:03
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-12 10:03
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-11 — 10 tools
-   • AHelp (ahelp-)
-   • Almetra (almetra)
-   • Bloop (bloop)
-   • Blue Prism (blue-prism)
-   • Bluewhite (bluewhite)
-   • BMC Helix (bmc-helix)
-   • Bonitasoft (bonitasoft)
-   • Book Witch (book-witch)
-   • BookScribi (bookscribi)
-   • Boomi (boomi)
+📅 2026-11-12 — 10 tools
+   • Boost.ai (boost-ai)
+   • Boostbot (boostbot)
+   • Borderless AI (borderless-ai)
+   • BotCo.ai (botco-ai)
+   • Botly (botly)
+   • BotX Next-Generation (NG) No-Code AI Platform - The Future of No-Code AI Automation (botx)
+   • Brain.fm (brainfm)
+   • BrainyPDF (brainypdf)
+   • How can Brand24 protect your business reputation? (brand)
+   • BrandBastion (brandbastion)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1643
+Total en BD: 1655
 
 ── Pendientes de traducción ES ──
 1 tools pendientes de traducción ES — ejemplos: autoresponderai
