@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-12 10:03
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-13 10:03
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-12 — 10 tools
-   • Boost.ai (boost-ai)
-   • Boostbot (boostbot)
-   • Borderless AI (borderless-ai)
-   • BotCo.ai (botco-ai)
-   • Botly (botly)
-   • BotX Next-Generation (NG) No-Code AI Platform - The Future of No-Code AI Automation (botx)
-   • Brain.fm (brainfm)
-   • BrainyPDF (brainypdf)
-   • How can Brand24 protect your business reputation? (brand)
-   • BrandBastion (brandbastion)
+📅 2026-11-13 — 10 tools
+   • AMESA (amesa)
+   • Autosheet (autosheet)
+   • Breeze Copilot (breeze-copilot)
+   • Brevian (brevian)
+   • Bria (bria)
+   • Bricklayer AI (bricklayer-ai)
+   • Brightbid (brightbid)
+   • Bringg (bringg)
+   • Briq (briq)
+   • Brix (brix)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1655
+Total en BD: 1665
 
 ── Pendientes de traducción ES ──
 1 tools pendientes de traducción ES — ejemplos: autoresponderai
