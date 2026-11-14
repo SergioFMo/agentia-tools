@@ -1,26 +1,26 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-13 10:03
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-14 10:03
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-13 — 10 tools
-   • AMESA (amesa)
-   • Autosheet (autosheet)
-   • Breeze Copilot (breeze-copilot)
-   • Brevian (brevian)
-   • Bria (bria)
-   • Bricklayer AI (bricklayer-ai)
-   • Brightbid (brightbid)
-   • Bringg (bringg)
-   • Briq (briq)
-   • Brix (brix)
+📅 2026-11-14 — 10 tools
+   • Bubble (bubble)
+   • BVM (bvm)
+   • ByteCap (bytecap)
+   • Cadea (cadea)
+   • How to use CAKTUS AI to get automatic answers to any question (caktus)
+   • CalypsoAI (calypsoai)
+   • Capably (capably)
+   • How to Solve CAPTCHA With CapMonster Cloud Chrome Extension (capmonster-cloud)
+   • Carepatron (carepatron)
+   • Cascading AI (cascading-ai)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1665
+Total en BD: 1675
 
 ── Pendientes de traducción ES ──
-1 tools pendientes de traducción ES — ejemplos: autoresponderai
+✓ Todo traducido
 ℹ 10 tools sin tagline en origen (EN y ES vacíos; no requieren traducción)
