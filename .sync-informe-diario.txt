@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-14 10:03
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-15 10:02
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-14 — 10 tools
-   • Bubble (bubble)
-   • BVM (bvm)
-   • ByteCap (bytecap)
-   • Cadea (cadea)
-   • How to use CAKTUS AI to get automatic answers to any question (caktus)
-   • CalypsoAI (calypsoai)
-   • Capably (capably)
-   • How to Solve CAPTCHA With CapMonster Cloud Chrome Extension (capmonster-cloud)
-   • Carepatron (carepatron)
-   • Cascading AI (cascading-ai)
+📅 2026-11-15 — 10 tools
+   • Catbird (catbirdai)
+   • Causa (causa)
+   • Cebra (cebra)
+   • Celigo (celigo)
+   • Celonis (celonis)
+   • Chaindesk (chaindesk)
+   • ChainGPT (chaingpt)
+   • ChainML (chainml)
+   • Chapple (chapple)
+   • Chat Data (chat-data)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1675
+Total en BD: 1685
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
