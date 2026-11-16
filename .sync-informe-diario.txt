@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-15 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-16 10:03
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-15 — 10 tools
-   • Catbird (catbirdai)
-   • Causa (causa)
-   • Cebra (cebra)
-   • Celigo (celigo)
-   • Celonis (celonis)
-   • Chaindesk (chaindesk)
-   • ChainGPT (chaingpt)
-   • ChainML (chainml)
-   • Chapple (chapple)
-   • Chat Data (chat-data)
+📅 2026-11-16 — 10 tools
+   • Chat | Cohere (chat-for-cohere)
+   • Introducing Chat Whisperer - Revolutionize Your Customer Service with AI (chat-whisperer)
+   • ChatbotGen (chatbotgen)
+   • Chatfuel AI (chatfuel-ai)
+   • ChatMap (chatmap)
+   • ChatNBX (chatnbx)
+   • Chatnode (chatnode)
+   • ChatPDF (chatpdf)
+   • Chatterdocs (chatterdocs)
+   • ChatWithPDF (chatwithpdf)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1685
+Total en BD: 1695
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
