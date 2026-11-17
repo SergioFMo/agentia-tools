@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-16 10:03
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-17 10:12
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-16 — 10 tools
-   • Chat | Cohere (chat-for-cohere)
-   • Introducing Chat Whisperer - Revolutionize Your Customer Service with AI (chat-whisperer)
-   • ChatbotGen (chatbotgen)
-   • Chatfuel AI (chatfuel-ai)
-   • ChatMap (chatmap)
-   • ChatNBX (chatnbx)
-   • Chatnode (chatnode)
-   • ChatPDF (chatpdf)
-   • Chatterdocs (chatterdocs)
-   • ChatWithPDF (chatwithpdf)
+📅 2026-11-17 — 10 tools
+   • Checkfirst (checkfirst)
+   • Checklist.gg (checklistgg)
+   • Chemix (chemix)
+   • Cheq (cheq)
+   • CICube (cicube)
+   • Cimba.AI (cimba-ai)
+   • Circleback Demo (circlebackai)
+   • CitrusX (citrusx)
+   • CitySwift (cityswift)
+   • ClaimScore (claimscore)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1695
+Total en BD: 1705
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
