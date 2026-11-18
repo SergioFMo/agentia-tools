@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-17 10:12
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-18 10:03
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-17 — 10 tools
-   • Checkfirst (checkfirst)
-   • Checklist.gg (checklistgg)
-   • Chemix (chemix)
-   • Cheq (cheq)
-   • CICube (cicube)
-   • Cimba.AI (cimba-ai)
-   • Circleback Demo (circlebackai)
-   • CitrusX (citrusx)
-   • CitySwift (cityswift)
-   • ClaimScore (claimscore)
+📅 2026-11-18 — 10 tools
+   • AngelQ (angelq)
+   • Clare &amp; Me (clare-n-me)
+   • Clarion (clarion)
+   • Clarity AI (clarity-ai)
+   • Clarity (clarity-cybersecurity)
+   • Clear.ml (clear-ml)
+   • Clearword (clearword)
+   • Cleric (cleric)
+   • Clevis (clevis)
+   • Clientell (clientell)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1705
+Total en BD: 1715
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
