@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-18 10:03
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-19 10:10
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-18 — 10 tools
-   • AngelQ (angelq)
-   • Clare &amp; Me (clare-n-me)
-   • Clarion (clarion)
-   • Clarity AI (clarity-ai)
-   • Clarity (clarity-cybersecurity)
-   • Clear.ml (clear-ml)
-   • Clearword (clearword)
-   • Cleric (cleric)
-   • Clevis (clevis)
-   • Clientell (clientell)
+📅 2026-11-19 — 10 tools
+   • AI Test Automation (ai-test-automation)
+   • Climate Policy Radar (climate-policy-radar)
+   • Clueso (clueso)
+   • CM3leon by Meta (cm3leon-by-meta)
+   • Codegen (codegen)
+   • Cofactor AI (cofactor-ai)
+   • Coginiti (coginiti)
+   • CogiX (cogix)
+   • Cognigy (cognigy)
+   • Cognition AI (cognition-ai)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1715
+Total en BD: 1725
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido

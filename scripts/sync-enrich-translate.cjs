@@ -304,9 +304,9 @@ async function updateTool(id, updates) {
         console.warn('    ⚠ Falló best_for EN');
       }
 
-      // 3. Traducir todo al ES
+      // 3. Traducir todo al ES (usar el best_for recién generado, no el antiguo de BD)
       console.log('  🌐 Traduciendo campos ES...');
-      const es = await translateFields(cleaned);
+      const es = await translateFields({ ...cleaned, best_for: bestFor || cleaned.best_for });
       console.log('    ✓ tagline_es:', es.tagline_es?.slice(0, 40) || '(vacío)');
       console.log('    ✓ features_es:', es.features_es?.length || 0, 'items');
       console.log('    ✓ pros_es:', es.pros_es?.length || 0, 'items');
