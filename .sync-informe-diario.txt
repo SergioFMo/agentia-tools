@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-19 10:10
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-20 10:07
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-19 — 10 tools
-   • AI Test Automation (ai-test-automation)
-   • Climate Policy Radar (climate-policy-radar)
-   • Clueso (clueso)
-   • CM3leon by Meta (cm3leon-by-meta)
-   • Codegen (codegen)
-   • Cofactor AI (cofactor-ai)
-   • Coginiti (coginiti)
-   • CogiX (cogix)
-   • Cognigy (cognigy)
-   • Cognition AI (cognition-ai)
+📅 2026-11-20 — 10 tools
+   • Agentic CX designer (agentic-cx-designer)
+   • Blabla (blabla)
+   • Cognitivess (cognitivess)
+   • Cognosys (cognosys)
+   • Cardina (cohere)
+   • Cohesive (cohesive)
+   • Colleen (colleen)
+   • CoLumbo (columbo)
+   • Columns (columns)
+   • Competera (competera)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1725
+Total en BD: 1735
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
