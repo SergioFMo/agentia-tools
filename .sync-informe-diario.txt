@@ -1,5 +1,5 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-20 10:07
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-21 10:02
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
@@ -16,10 +16,21 @@ Ventana: últimos 1 día(s)
    • CoLumbo (columbo)
    • Columns (columns)
    • Competera (competera)
-TOTAL: 10 herramientas actualizadas
+📅 2026-11-21 — 10 tools
+   • Brand Studio (brand-studio)
+   • Composable Prompts (composable-prompts)
+   • Composer (composer)
+   • Conch (conch)
+   • ContentBot (contentbotai)
+   • Contents (contents)
+   • Contify News API (contify-news-api)
+   • Continuas (continuas)
+   • Introducing Convai | The Future of AI Characters in Games and Beyond (convai)
+   • Conversation Intelligence (conversation-intelligence)
+TOTAL: 20 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1735
+Total en BD: 1745
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
