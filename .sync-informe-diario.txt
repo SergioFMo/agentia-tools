@@ -1,36 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-21 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-22 10:07
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-20 — 10 tools
-   • Agentic CX designer (agentic-cx-designer)
-   • Blabla (blabla)
-   • Cognitivess (cognitivess)
-   • Cognosys (cognosys)
-   • Cardina (cohere)
-   • Cohesive (cohesive)
-   • Colleen (colleen)
-   • CoLumbo (columbo)
-   • Columns (columns)
-   • Competera (competera)
-📅 2026-11-21 — 10 tools
-   • Brand Studio (brand-studio)
-   • Composable Prompts (composable-prompts)
-   • Composer (composer)
-   • Conch (conch)
-   • ContentBot (contentbotai)
-   • Contents (contents)
-   • Contify News API (contify-news-api)
-   • Continuas (continuas)
-   • Introducing Convai | The Future of AI Characters in Games and Beyond (convai)
-   • Conversation Intelligence (conversation-intelligence)
-TOTAL: 20 herramientas actualizadas
+📅 2026-11-22 — 10 tools
+   • ConverzAI (converzai)
+   • Copyleaks | AI-Powered Plagiarism Checker (copyleaks)
+   • Copymatic (copymatic)
+   • CopyMonkey (copymonkey)
+   • Copysmith AI Review: Full Demo and Tutorial (copysmith)
+   • Corelight (corelight)
+   • CoverDesignAI (coverdesignai)
+   • Cowriter (cowriter)
+   • Cranium (cranium)
+   • Generate SEO Content Fast with Creaitor.ai (creaitor-ai)
+TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1745
+Total en BD: 1755
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
