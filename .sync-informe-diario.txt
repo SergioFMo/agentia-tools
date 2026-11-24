@@ -1,36 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-23 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-24 10:02
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-22 — 10 tools
-   • ConverzAI (converzai)
-   • Copyleaks | AI-Powered Plagiarism Checker (copyleaks)
-   • Copymatic (copymatic)
-   • CopyMonkey (copymonkey)
-   • Copysmith AI Review: Full Demo and Tutorial (copysmith)
-   • Corelight (corelight)
-   • CoverDesignAI (coverdesignai)
-   • Cowriter (cowriter)
-   • Cranium (cranium)
-   • Generate SEO Content Fast with Creaitor.ai (creaitor-ai)
-📅 2026-11-23 — 10 tools
-   • Creatio (creatio)
-   • Creativio AI (creativio-ai)
-   • Crescendo (crescendo)
-   • Crosby Health (crosby-health)
-   • Crossplag (crossplag)
-   • CrowdStrike (crowdstrike)
-   • Crux (crux)
-   • CrystalSound (crystalsound)
-   • CSM (csm)
-   • CTRify Review ❇️ The Ultimate AI SEO Software [Secret Lifetime Deal] (ctrify)
-TOTAL: 20 herramientas actualizadas
+📅 2026-11-24 — 10 tools
+   • CulturePulse AI (culturepulse-ai)
+   • CustomWritings (customwritings)
+   • Cyclops (cyclops)
+   • Cyclops Security (cyclops-security)
+   • Cyera (cyera)
+   • Cyvl.ai (cyvl-ai)
+   • DALPHA (dalpha)
+   • Dante AI (dante-ai)
+   • Danti (danti)
+   • DapperGPT (dappergpt)
+TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1765
+Total en BD: 1775
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
