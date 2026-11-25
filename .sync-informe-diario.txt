@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-24 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-25 10:02
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-24 — 10 tools
-   • CulturePulse AI (culturepulse-ai)
-   • CustomWritings (customwritings)
-   • Cyclops (cyclops)
-   • Cyclops Security (cyclops-security)
-   • Cyera (cyera)
-   • Cyvl.ai (cyvl-ai)
-   • DALPHA (dalpha)
-   • Dante AI (dante-ai)
-   • Danti (danti)
-   • DapperGPT (dappergpt)
+📅 2026-11-25 — 10 tools
+   • Dart (dart)
+   • Darwin AI (darwin-ai)
+   • Introducing Dashworks (dashworks)
+   • Datamatics (datamatics)
+   • DataRails (datarails)
+   • DataSpan (dataspan)
+   • Datature (datature)
+   • Datavolo (datavolo)
+   • DatologyAI (datologyai)
+   • Deciphr Ai (deciphr-ai)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1775
+Total en BD: 1785
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
