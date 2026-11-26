@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-25 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-26 10:04
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-25 — 10 tools
-   • Dart (dart)
-   • Darwin AI (darwin-ai)
-   • Introducing Dashworks (dashworks)
-   • Datamatics (datamatics)
-   • DataRails (datarails)
-   • DataSpan (dataspan)
-   • Datature (datature)
-   • Datavolo (datavolo)
-   • DatologyAI (datologyai)
-   • Deciphr Ai (deciphr-ai)
+📅 2026-11-26 — 10 tools
+   • Bedrock Data (bedrock-data)
+   • Decktopus AI (decktopus-ai)
+   • Deeligence (deeligence)
+   • Deep Nostalgia - Upload Any Photo and Bring It To Life (deep-nostalgia)
+   • DeepAI (deepai)
+   • Deep Dream Generator (deepdreamgenerator)
+   • Deepgram Aura Text-to-Speech API (deepgram)
+   • DeepKeep (deepkeep)
+   • Deepnote (deepnote)
+   • DeepScribe (deepscribe)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1785
+Total en BD: 1795
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
