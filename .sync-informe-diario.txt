@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-26 10:04
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-27 10:03
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-26 — 10 tools
-   • Bedrock Data (bedrock-data)
-   • Decktopus AI (decktopus-ai)
-   • Deeligence (deeligence)
-   • Deep Nostalgia - Upload Any Photo and Bring It To Life (deep-nostalgia)
-   • DeepAI (deepai)
-   • Deep Dream Generator (deepdreamgenerator)
-   • Deepgram Aura Text-to-Speech API (deepgram)
-   • DeepKeep (deepkeep)
-   • Deepnote (deepnote)
-   • DeepScribe (deepscribe)
+📅 2026-11-27 — 10 tools
+   • Deepshot AI (deepshot-ai)
+   • Definely (definely)
+   • Defog (defog)
+   • Delfino AI (delfino-ai)
+   • DigitalGenius   Customer Service Automation Platform (digitalgenius)
+   • DigitalOwl (digitalowl)
+   • Dili (dili)
+   • Distributional (distributional)
+   • Distyl (distyl)
+   • Documind (documind)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1795
+Total en BD: 1806
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
