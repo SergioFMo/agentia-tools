@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "fecha": "2026-11-27",
+    "origen": "Email de propuesta directa (MangaTranslate Team · Ficory LLC · jixiangtools@gmail.com), vía formulario 'Sobre nosotros' de Agentia Tools",
+    "estado": "INSERTADO (pendiente verificar render)",
+    "verificacion_editorial": {
+      "web": "https://www.mangatranslate.com/es/ responde 200, JSON-LD Organization/Brand 'Ficory LLC' coincide con el email",
+      "creditos_gratuitos": "Confirmado en FAQ JSON-LD: 5 créditos/día sin login, compartidos por IP pública",
+      "extension_chrome": "Confirmado: chromewebstore.google.com/detail/manga-translator/lalcidikgkhicibmghdbbpdhpelpdbdn — v3.2.7, 72 usuarios, 4.5★ (8 reseñas), actualizada 26-nov-2026, 'Created by the owner of the listed website'",
+      "extension_firefox": "Confirmado: addons.mozilla.org/addon/manga-translate — v3.2.1, autor 'Ficory', support_url mangatranslate.com, 7 usuarios",
+      "discrepancia_textcover": "El email menciona 'TextCover Studio' pero ese nombre NO aparece en la web: el editor integrado se llama 'MangaTranslate Studio'. No se ha verificado ningún producto llamado TextCover (textcover.com está aparcado en HugeDomains)",
+      "github": "El JSON-LD enlaza github.com/JiXiangTools/manga_translator → 404 (repo inexistente o privado)",
+      "recomendacion_prueba": "Sí — la herramienta funciona sin registro; probar con viñeta propia y revisar resultado manualmente antes de cualquier valoración de calidad"
+    },
+    "pendiente": [
+      "embedding (generar cuando OpenRouter tenga créditos — solo qwen3-embedding-8b es compatible)",
+      "deploy a producción (sitemap estático: la página entra en el sitemap en el próximo build)"
+    ]
+  },
+  "tools": [
+    {
+      "name": "MangaTranslate",
+      "slug": "mangatranslate",
+      "tagline": "AI manga translator that detects speech bubbles, erases text and preserves the page layout",
+      "tagline_es": "Traductor de manga con IA: detecta los bocadillos, borra el texto y conserva la maquetación",
+      "description": "MangaTranslate is an online AI manga translator operated by Ficory LLC. Upload manga, manhwa or manhua pages and the system detects the speech bubbles, recognizes the text, translates it and rebuilds the lettering while preserving the page layout. It works without registration (5 free daily credits shared per IP), accepts images, PDF and ZIP/TAR batches, and includes an in-browser editor, official Chrome and Firefox extensions to translate while you read, and an API for teams.",
+      "description_es": "MangaTranslate es un traductor de manga con IA online operado por Ficory LLC. Sube páginas de manga, manhwa o manhua y el sistema detecta los bocadillos, reconoce el texto, lo traduce y recomponga el rotulado conservando la maquetación de la página. Funciona sin registro (5 créditos diarios gratuitos compartidos por IP), admite lotes de imágenes, PDF y ZIP/TAR, e incluye un editor en el navegador, extensiones oficiales para Chrome y Firefox para traducir mientras lees, y una API para equipos.",
+      "long_description": "MangaTranslate consolidates the whole comic-translation pipeline in one web flow: upload, text recognition, translation, lettering and export. It offers three recognition models (Manga, Ultra and EagleEye) with automatic language fallback, multiple translation backends (Auto, GPT, DeepSeek and Grok) and 16 lettering styles matched to the tone of each scene, from expressive comic fonts to calligraphic and brush styles. Batch jobs accept JPG, PNG, WebP, AVIF, PDF, ZIP and TAR files up to 15 MB per page, with optional email notification for batches of more than 20 images and ZIP/PDF export. Translated pages open in the built-in editor (MangaTranslate Studio) to correct dialogues, move text boxes and adjust fonts and composition. The browser extensions (Chrome and Firefox) detect and collect manga images while you read online and send them for translation. Pricing is credit-based: 5 free daily credits without registration, credit packs from $4.99 (1,100 credits) and subscriptions ($12.90/month for 3,200 credits or $129.90/year for 41,700 credits). The interface is fully available in Spanish and 15 other languages, and an API is documented for team workflows.",
+      "long_description_es": "MangaTranslate consolida todo el flujo de traducción de cómics en una sola herramienta web: subida, reconocimiento de texto, traducción, rotulado y exportación. Ofrece tres modelos de reconocimiento (Manga, Ultra y EagleEye) con reintento automático de idioma, varios motores de traducción (Automático, GPT, DeepSeek y Grok) y 16 estilos de rotulado adaptados al tono de cada escena, desde fuentes de cómic expresivas hasta estilos caligráficos y de pincel. Los lotes admiten JPG, PNG, WebP, AVIF, PDF, ZIP y TAR de hasta 15 MB por página, con aviso por correo opcional para lotes de más de 20 imágenes y exportación a ZIP o PDF. Las páginas traducidas se abren en el editor integrado (MangaTranslate Studio) para corregir diálogos, mover cuadros de texto y ajustar fuentes y composición. Las extensiones de navegador (Chrome y Firefox) detectan y recopilan imágenes de manga mientras lees en línea y las envían a traducción. El precio es por créditos: 5 créditos diarios gratuitos sin registro, paquetes desde 4,99 $ (1.100 créditos) y suscripciones (12,90 $/mes por 3.200 créditos o 129,90 $/año por 41.700 créditos). La interfaz está completamente disponible en español y en otros 15 idiomas, y existe una API documentada para flujos de equipo.",
+      "category": "productivity",
+      "pricing_type": "freemium",
+      "price_monthly": 12.9,
+      "price_yearly": 129.9,
+      "price_details": "5 créditos gratis al día sin registro. Paquetes: 1.100 créditos $4,99 · 4.600 $19,90 · 28.700 $99,90. Suscripción mensual 3.200 créditos $12,90/mes o anual 41.700 créditos $129,90/año.",
+      "website_url": "https://www.mangatranslate.com/es/",
+      "source_url": "https://www.mangatranslate.com/es/",
+      "docs_url": "https://www.mangatranslate.com/es/api-examples/",
+      "api_available": true,
+      "api_docs_url": "https://www.mangatranslate.com/es/api-examples/",
+      "support_spanish": true,
+      "supported_languages": ["es", "en", "zh", "ja", "ko", "ar", "bn", "de", "fr", "hi", "ms", "pt", "ru", "tr"],
+      "features": [
+        "Automatic speech-bubble detection with page layout preservation",
+        "Three recognition models (Manga, Ultra, EagleEye) with automatic language fallback",
+        "Translation backends: Auto, GPT, DeepSeek and Grok",
+        "16 lettering styles matched to the scene tone (comic, calligraphic, brush, classic...)",
+        "Batch upload of JPG, PNG, WebP, AVIF, PDF, ZIP and TAR files up to 15 MB per page",
+        "Built-in editor (MangaTranslate Studio) to correct text, move bubbles and adjust composition",
+        "Official Chrome (v3.2.7) and Firefox (v3.2.1) extensions to translate while reading online",
+        "5 free daily credits without registration, shared per public IP",
+        "API for automated and team workflows",
+        "Export results as ZIP or PDF"
+      ],
+      "features_es": [
+        "Detección automática de bocadillos conservando la maquetación de la página",
+        "Tres modelos de reconocimiento (Manga, Ultra, EagleEye) con reintento automático de idioma",
+        "Motores de traducción: Automático, GPT, DeepSeek y Grok",
+        "16 estilos de rotulado adaptados al tono de la escena (cómic, caligráfico, pincel, clásico...)",
+        "Subida por lotes de JPG, PNG, WebP, AVIF, PDF, ZIP y TAR de hasta 15 MB por página",
+        "Editor integrado (MangaTranslate Studio) para corregir texto, mover bocadillos y ajustar la composición",
+        "Extensiones oficiales para Chrome (v3.2.7) y Firefox (v3.2.1) para traducir mientras lees en línea",
+        "5 créditos diarios gratuitos sin registro, compartidos por IP pública",
+        "API para flujos automatizados y de equipo",
+        "Exportación de resultados en ZIP o PDF"
+      ],
+      "use_cases": [
+        "Translating manga, manhwa or manhua chapters to Spanish for personal reading",
+        "Pre-translating and typesetting chapters before manual review in scanlation workflows",
+        "Batch-translating comic archives (PDF/ZIP) for reading groups or study purposes",
+        "Translating doujinshi or comics with no official translation available"
+      ],
+      "use_cases_es": [
+        "Traducir capítulos de manga, manhwa o manhua al español para lectura personal",
+        "Pre-traducir y rotular capítulos antes de la revisión manual en flujos de scanlation",
+        "Traducir por lotes archivos de cómics (PDF/ZIP) para grupos de lectura o estudio",
+        "Traducir doujinshi o cómics sin traducción oficial disponible"
+      ],
+      "pros": [
+        "Free trial without registration: 5 daily credits, no account needed",
+        "Interface fully available in Spanish and 15 other languages",
+        "Built-in editor to correct dialogues, reposition text boxes and adjust fonts",
+        "Batch support for images, PDF, ZIP and TAR with ZIP/PDF export",
+        "Official Chrome and Firefox extensions to translate while reading online",
+        "API available for teams and automation"
+      ],
+      "pros_es": [
+        "Prueba gratuita sin registro: 5 créditos diarios sin necesidad de cuenta",
+        "Interfaz completamente disponible en español y en otros 15 idiomas",
+        "Editor integrado para corregir diálogos, recolocar cuadros de texto y ajustar fuentes",
+        "Soporte por lotes de imágenes, PDF, ZIP y TAR con exportación a ZIP/PDF",
+        "Extensiones oficiales para Chrome y Firefox para traducir mientras lees en línea",
+        "API disponible para equipos y automatización"
+      ],
+      "cons": [
+        "Free credits are capped at 5 per day and shared per IP address",
+        "Browser extensions are very new: few users and almost no reviews yet",
+        "Recognition quality depends on selecting the right source language; a mismatch slows processing",
+        "Premium models consume 2 credits per page instead of 1",
+        "The advertised 99% accuracy is a marketing claim; manual review of results is recommended"
+      ],
+      "cons_es": [
+        "Los créditos gratuitos están limitados a 5 al día y se comparten por dirección IP",
+        "Las extensiones de navegador son muy nuevas: pocos usuarios y casi sin reseñas",
+        "La calidad del reconocimiento depende de elegir bien el idioma de origen; si no coincide, el procesamiento se ralentiza",
+        "Los modelos premium consumen 2 créditos por página en vez de 1",
+        "El 99% de precisión anunciado es una afirmación comercial; se recomienda revisar manualmente los resultados"
+      ],
+      "best_for_agentia": "Reading manga and manhwa in your own language without waiting for official translations",
+      "best_for_es": "Leer manga y manhwa en tu propio idioma sin esperar traducciones oficiales",
+      "target_audience": "Manga and manhwa readers, scanlation teams and small comic translation groups",
+      "target_audience_es": "Lectores de manga y manhwa, equipos de scanlation y pequeños grupos de traducción de cómics",
+      "avg_rating": 0,
+      "review_count": 0,
+      "is_featured": false,
+      "is_popular": false,
+      "verified": true,
+      "logo_url": "/logos/mangatranslate.png"
+    }
+  ]
+}
