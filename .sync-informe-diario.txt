@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-27 10:03
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-28 10:02
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-27 — 10 tools
-   • Deepshot AI (deepshot-ai)
-   • Definely (definely)
-   • Defog (defog)
-   • Delfino AI (delfino-ai)
-   • DigitalGenius   Customer Service Automation Platform (digitalgenius)
-   • DigitalOwl (digitalowl)
-   • Dili (dili)
-   • Distributional (distributional)
-   • Distyl (distyl)
-   • Documind (documind)
+📅 2026-11-28 — 10 tools
+   • Docuo (docuo)
+   • DomainsGPT (domainsgpt)
+   • DoNotPay.com CEO Browder on World’s First Robot Lawyer (donotpay)
+   • Doppel (doppel)
+   • Dosu (dosu)
+   • DOT Compliance (dot-compliance)
+   • Customization the form that suits your liking! (dotbrand)
+   • Dr. Gupta (dr-gupta-ai)
+   • Draftwise (draftwise)
+   • Dreamwave AI Headshot Generator (dreamwave-ai-headshot-generator)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1806
+Total en BD: 1816
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
