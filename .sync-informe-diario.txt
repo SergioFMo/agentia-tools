@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-28 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-29 10:03
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-28 — 10 tools
-   • Docuo (docuo)
-   • DomainsGPT (domainsgpt)
-   • DoNotPay.com CEO Browder on World’s First Robot Lawyer (donotpay)
-   • Doppel (doppel)
-   • Dosu (dosu)
-   • DOT Compliance (dot-compliance)
-   • Customization the form that suits your liking! (dotbrand)
-   • Dr. Gupta (dr-gupta-ai)
-   • Draftwise (draftwise)
-   • Dreamwave AI Headshot Generator (dreamwave-ai-headshot-generator)
+📅 2026-11-29 — 10 tools
+   • Dropchat (dropchat)
+   • Dropzone (dropzone)
+   • DrugCard (drugcard)
+   • Dubly.AI (dublyai)
+   • Dubpro.ai (dubpro-ai)
+   • Duckie (duckie)
+   • Duolingo Max (duolingo-max)
+   • Dynamo (dynamo)
+   • Create Stunning Images and Design with Dzine AI (dzine)
+   • E2open (e2open)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1816
+Total en BD: 1826
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
