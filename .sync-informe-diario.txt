@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-29 10:03
+ AGENTIA TOOLS — INFORME DIARIO: 2026-11-30 10:02
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-29 — 10 tools
-   • Dropchat (dropchat)
-   • Dropzone (dropzone)
-   • DrugCard (drugcard)
-   • Dubly.AI (dublyai)
-   • Dubpro.ai (dubpro-ai)
-   • Duckie (duckie)
-   • Duolingo Max (duolingo-max)
-   • Dynamo (dynamo)
-   • Create Stunning Images and Design with Dzine AI (dzine)
-   • E2open (e2open)
+📅 2026-11-30 — 10 tools
+   • Ecommerce Booster (ecommerce-booster-or-semrush)
+   • EditAI (editai)
+   • Eesel App (eesel-app)
+   • Eightify (eightify)
+   • Elara Spatial (elara-spatial)
+   • Elastic (elastic)
+   • Write a Research Proposal in 2 Days with Elicit (elicit)
+   • Ello (ello)
+   • Elv.ai (elv-ai)
+   • Embedditor (embedditor)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1826
+Total en BD: 1836
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
