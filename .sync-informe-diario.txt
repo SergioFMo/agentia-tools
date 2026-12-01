@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-11-30 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-12-01 10:02
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-11-30 — 10 tools
-   • Ecommerce Booster (ecommerce-booster-or-semrush)
-   • EditAI (editai)
-   • Eesel App (eesel-app)
-   • Eightify (eightify)
-   • Elara Spatial (elara-spatial)
-   • Elastic (elastic)
-   • Write a Research Proposal in 2 Days with Elicit (elicit)
-   • Ello (ello)
-   • Elv.ai (elv-ai)
-   • Embedditor (embedditor)
+📅 2026-12-01 — 10 tools
+   • Embra (embra)
+   • EnCharge AI (encharge-ai)
+   • Endgame (endgame)
+   • Endimension (endimension)
+   • Enginy (enginy)
+   • Enkrypt AI (enkrypt-ai)
+   • Ensis (ensis)
+   • Entail (entail)
+   • Entry Point (entry-point)
+   • Enzzo (enzzo)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1836
+Total en BD: 1846
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
