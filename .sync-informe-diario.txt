@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-12-01 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-12-02 10:02
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-12-01 — 10 tools
-   • Embra (embra)
-   • EnCharge AI (encharge-ai)
-   • Endgame (endgame)
-   • Endimension (endimension)
-   • Enginy (enginy)
-   • Enkrypt AI (enkrypt-ai)
-   • Ensis (ensis)
-   • Entail (entail)
-   • Entry Point (entry-point)
-   • Enzzo (enzzo)
+📅 2026-12-02 — 10 tools
+   • Bretton (bretton)
+   • Equally AI (equally-ai)
+   • Best Background Remover Website - 3 Tools Tested (erasebg)
+   • Espressive (espressive)
+   • Espresso AI (espresso-ai)
+   • Essence App (essence-app)
+   • Euno (euno)
+   • [Evercopy] Novartis Demo (evercopy)
+   • Evergrowth (evergrowth)
+   • Exists (exists)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1846
+Total en BD: 1856
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
