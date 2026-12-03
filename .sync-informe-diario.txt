@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-12-02 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-12-03 10:02
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-12-02 — 10 tools
-   • Bretton (bretton)
-   • Equally AI (equally-ai)
-   • Best Background Remover Website - 3 Tools Tested (erasebg)
-   • Espressive (espressive)
-   • Espresso AI (espresso-ai)
-   • Essence App (essence-app)
-   • Euno (euno)
-   • [Evercopy] Novartis Demo (evercopy)
-   • Evergrowth (evergrowth)
-   • Exists (exists)
+📅 2026-12-03 — 10 tools
+   • Real, Live GPT-3 Apps You Can Use (alethia-ai)
+   • Devin Desktop (devin-desktop)
+   • Exoname (exoname)
+   • Ezra AI (ezra-ai)
+   • F5 AI Guardrails (f5-ai-guardrails)
+   • Face26 (face26)
+   • FaceMod (facemod)
+   • Fairgen (fairgen)
+   • Fame Clips (fame-clips)
+   • Fibery Ai (fibery-ai)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1856
+Total en BD: 1866
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
