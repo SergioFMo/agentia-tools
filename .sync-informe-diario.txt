@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-12-03 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-12-04 10:02
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-12-03 — 10 tools
-   • Real, Live GPT-3 Apps You Can Use (alethia-ai)
-   • Devin Desktop (devin-desktop)
-   • Exoname (exoname)
-   • Ezra AI (ezra-ai)
-   • F5 AI Guardrails (f5-ai-guardrails)
-   • Face26 (face26)
-   • FaceMod (facemod)
-   • Fairgen (fairgen)
-   • Fame Clips (fame-clips)
-   • Fibery Ai (fibery-ai)
+📅 2026-12-04 — 10 tools
+   • Cartesia (cartesia)
+   • Cline (cline)
+   • Clustie (clustie)
+   • Dots (dots)
+   • Fieldguide (fieldguide)
+   • FiftyOne (fiftyone)
+   • Figma AI (figma-ai)
+   • FileGPT (filegpt)
+   • Findmine (findmine)
+   • FinePixel (finepixel)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1866
+Total en BD: 1876
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
