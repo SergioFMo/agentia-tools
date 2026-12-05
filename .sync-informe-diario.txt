@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-12-04 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-12-05 10:02
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-12-04 — 10 tools
-   • Cartesia (cartesia)
-   • Cline (cline)
-   • Clustie (clustie)
-   • Dots (dots)
-   • Fieldguide (fieldguide)
-   • FiftyOne (fiftyone)
-   • Figma AI (figma-ai)
-   • FileGPT (filegpt)
-   • Findmine (findmine)
-   • FinePixel (finepixel)
+📅 2026-12-05 — 10 tools
+   • Fineshare (fineshare)
+   • Fini (fini)
+   • Finpilot (finpilot)
+   • Fireflies.ai (fireflies-ai)
+   • Firsthand (firsthand)
+   • FlexAI (flexai)
+   • Flexor (flexor)
+   • Flokzu (flokzu)
+   • FloQast (floqast)
+   • Flowable (flowable)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1876
+Total en BD: 1886
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
