@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-12-06 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-12-07 10:02
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-12-06 — 10 tools
-   • Flowpoint (flowpoint)
-   • Fluent (fluent)
-   • Folderr (folderr)
-   • FoodiePrep (foodieprep)
-   • ForeFront AI (forefront-ai)
-   • Fork (fork)
-   • Forms.app (formsapp)
-   • FormsFlow (formsflow)
-   • Formula Generator (formula-generator)
-   • Formulas HQ (formulas-hq)
+📅 2026-12-07 — 10 tools
+   • Fortra (fortra)
+   • Foundational (foundational)
+   • Free AI (not a) Therapist (free-ai-not-a-therapist)
+   • Frontnow (frontnow)
+   • FumeDev (fumedev)
+   • FundGuard (fundguard)
+   • FuseBase AI (fusebase-ai)
+   • Fynk (fynk)
+   • G2Q Computing (g2q-computing)
+   • Galaxy Kids (galaxy-kids)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1896
+Total en BD: 1906
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
