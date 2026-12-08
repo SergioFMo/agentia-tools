@@ -1104,6 +1104,8 @@ export async function POST(request: NextRequest) {
         });
 
         let matchedTools: any[] | null = (tools as any[]) || null;
+        const rpcSource = error ? 'fallback' : 'rpc';
+        const rpcError = error ? error.message : null;
 
         // Fallback: the RPC is broken when `search_path = ''` is applied to a
         // function referencing an unqualified `tools` (42P01). Instead of waiting
@@ -1113,6 +1115,17 @@ export async function POST(request: NextRequest) {
           if (error) console.error('[recommend] RPC vector search failed, using in-process fallback:', error.message);
           matchedTools = await fallbackVectorSearch(queryEmbedding, limit);
         }
+
+        // Diagnóstico: permite ver en producción con qué vector y contra qué
+        // fuente se calcularon los resultados.
+        (globalThis as any).__vecDebug = {
+          source: rpcSource,
+          rpcError,
+          dims: queryEmbedding?.length ?? 0,
+          first3: Array.isArray(queryEmbedding) ? queryEmbedding.slice(0, 3).map((x: any) => Number(x?.toFixed?.(5) ?? x)) : null,
+          matched: matchedTools?.length ?? 0,
+          sims: (matchedTools || []).slice(0, 5).map((t: any) => Number(Number(t?.similarity ?? 0).toFixed(4)))
+        };
         if (matchedTools && matchedTools.length > 0) {
           const toolIds = matchedTools.map((t: { id: string }) => t.id);
 
@@ -1195,7 +1208,9 @@ export async function POST(request: NextRequest) {
       tools: searchResults,
       count: searchResults.length,
       query,
-      searchMethod
+      searchMethod,
+      // Diagnóstico opt-in: ?debug=1
+      ...(body.debug ? { debug: (globalThis as any).__vecDebug ?? null } : {})
     });
 
   } catch (err: any) {
