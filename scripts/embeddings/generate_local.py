@@ -10,7 +10,7 @@ Modelo: BAAI/bge-m3 → 1024 dims nativo (coincide exactamente con la columna
 vector(1024) de Supabase) y multilingüe (ES+EN en el mismo vector).
 
 Uso:
-  /tmp/agentia-embed/.venv/bin/python /tmp/agentia-embed/generate_local.py --regenerate
+  ~/.local/share/agentia-embeddings/.venv/bin/python scripts/embeddings/generate_local.py --regenerate
   ... --only-missing
   ... --limit 20
 """
