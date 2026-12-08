@@ -1101,16 +1101,33 @@ export async function POST(request: NextRequest) {
         const queryEmbedding = await generateEmbedding(query, locale);
 
         const { data: tools, error } = await supabase.rpc('search_tools_by_embedding', {
-          query_embedding: queryEmbedding,
+          p_query_embedding: queryEmbedding,
           // bge-m3 con textos cortos da similitudes de ~0.50-0.70. Con 0.65
           // muchas consultas legítimas se quedaban sin resultados.
-          match_threshold: 0.45,
-          match_count: Math.max(limit * 3, 15)
+          p_match_threshold: 0.35,
+          p_match_count: Math.max(limit * 3, 15)
         });
 
         let matchedTools: any[] | null = (tools as any[]) || null;
-        const rpcSource = error ? 'fallback' : 'rpc';
-        const rpcError = error ? error.message : null;
+        let rpcSource = error ? 'fallback' : 'rpc';
+        let rpcError = error ? error.message : null;
+
+        // Si la RPC falla por un cambio en los nombres de los parámetros
+        // (p. ej. la función viva usa `query_embedding` en vez de
+        // `p_query_embedding`), se reintenta con los nombres legacy para no
+        // depender de una migración aplicada en un momento concreto.
+        if (error && /parameter|function .* does not exist|schema cache/i.test(error.message)) {
+          const legacy = await supabase.rpc('search_tools_by_embedding', {
+            query_embedding: queryEmbedding,
+            match_threshold: 0.35,
+            match_count: Math.max(limit * 3, 15)
+          });
+          if (!legacy.error && legacy.data && legacy.data.length > 0) {
+            matchedTools = legacy.data as any[];
+            (rpcSource as any) = 'rpc';
+            (rpcError as any) = null;
+          }
+        }
 
         // Fallback: the RPC is broken when `search_path = ''` is applied to a
         // function referencing an unqualified `tools` (42P01). Instead of waiting

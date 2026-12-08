@@ -1,41 +1,66 @@
 -- =============================================================================
--- FIX de las funciones de búsqueda vectorial (migración 012) — v2 SIN ÍNDICE
+-- Agentia Tools — migración 013: UNA sola función de búsqueda vectorial
 -- Fecha: 2026-12-08
 --
--- ⚠️ SITUACIÓN ACTUAL: los DROP FUNCTION de la v1 SÍ se ejecutaron antes de que
---   fallara el CREATE INDEX (error 54000: memory required is 41 MB,
---   maintenance_work_mem = 32 MB). Las funciones de búsqueda ya NO EXISTEN:
---   el catálogo expone solo `increment_upvotes`.
---   Por tanto, este script es OBLIGATORIO, no opcional: sin él, la RPC no
---   existe y el Recomendador no tiene búsqueda vectorial.
+-- PROBLEMA QUE RESUELVE:
+--   En la base de datos conviven VARIOS overloads de
+--   public.search_tools_by_embedding y public.match_recommend:
+--     · supabase/schema.sql          -> vector(1536), devuelve 8 columnas
+--     · supabase/migrations/005_*    -> vector(1024), PL/pgSQL, y con la
+--                                        comparación INVERTIDA:
+--        AND (t.embedding <=> query_embedding) < match_threshold
+--        (<=> es DISTANCIA: 0 = idéntico; pero se compara contra un umbral
+--         que es SIMILITUD: 1 = idéntico. El filtro queda sin sentido.)
+--     · supabase/012_fix_search_*    -> vector(1024), SQL, SET search_path
 --
--- CAUSA RAÍZ del 42P01 original:
---   la migración `supabase/011_security_increment_vote.sql` (línea 23) aplicó
---   `SET search_path = ''` a `search_tools_by_embedding`, que referencia
---   `FROM tools` SIN CUALIFICAR. Con el search_path vacío, PostgreSQL no
---   puede resolver la tabla -> 42P01: relation "tools" does not exist.
+--   PostgREST expone una sola de ellas (la que coincide con el formato del
+--   argumento `public.vector`). Esa versión ve un SUBCONJUNTO del catálogo y
+--   por eso, para algunas consultas, devolvía solo 3 filas (p.ej. "herramienta
+--   para crear imágenes con IA" en vez de las 15 mejores).
 --
--- DECISIÓN: sin índice vectorial.
---   Con 1.935 vectores, un seq scan + sort tarda unos pocos milisegundos.
---   El índice IVFFlat es una optimización, NO un requisito funcional. Y en el
---   plan de Supabase no se puede construir (memoria insuficiente).
---   Si en el futuro el catálogo crece a decenas de miles de fichas, entonces
---   sí compensa intentar el índice (ver sección 4 al final).
+-- SOLUCIÓN:
+--   1) DROP dinámico de TODOS los overloads existentes de las dos funciones
+--      (iterando pg_proc, sin depender de adivinar las firmas).
+--   2) Crear UNA única función, sin ambigüedad:
+--        · firma única  -> vector(1024)  (la dimensión real de los datos)
+--        · nombres de parámetro distintos (p_*) para que PostgREST no
+--          pueda resolver a un overload equivocado
+--        · comparación CORRECTA: similitud >= umbral
+--        · SET search_path = public, pg_temp  (evita el 42P01)
+--   3) Sin índice vectorial: con 1.935 filas un seq scan tarda milisegundos.
+--      (El plan de Supabase no tiene memoria para construir IVFFlat:
+--       "memory required is 41 MB, maintenance_work_mem is 32 MB".)
 --
 -- Ejecutar desde: Supabase Dashboard → SQL Editor → New Query → Run
 --   -> TODO en una sola ejecución (un solo Run).
 -- =============================================================================
 
-DROP FUNCTION IF EXISTS public.search_tools_by_embedding(vector, double precision, integer);
-DROP FUNCTION IF EXISTS public.match_recommend(vector, double precision, integer);
+-- ----------------------------------------------------------------------------
+-- 1) Eliminar TODOS los overloads de las dos funciones
+-- ----------------------------------------------------------------------------
+DO $$
+DECLARE
+    r record;
+BEGIN
+    FOR r IN
+        SELECT p.oid::regprocedure AS sig
+        FROM pg_proc p
+        JOIN pg_namespace n ON n.oid = p.pronamespace
+        WHERE n.nspname = 'public'
+          AND p.proname IN ('search_tools_by_embedding', 'match_recommend')
+    LOOP
+        EXECUTE format('DROP FUNCTION IF EXISTS %s CASCADE', r.sig);
+        RAISE NOTICE 'eliminada: %', r.sig;
+    END LOOP;
+END $$;
 
 -- ----------------------------------------------------------------------------
--- 1) Función principal
+-- 2) Función principal (única)
 -- ----------------------------------------------------------------------------
 CREATE OR REPLACE FUNCTION public.search_tools_by_embedding(
-    query_embedding vector(1024),
-    match_threshold float DEFAULT 0.5,
-    match_count int DEFAULT 10
+    p_query_embedding vector(1024),
+    p_match_threshold double precision DEFAULT 0.35,
+    p_match_count integer DEFAULT 20
 )
 RETURNS TABLE(id uuid, similarity float)
 LANGUAGE sql
@@ -44,21 +69,21 @@ SET search_path = public, pg_temp
 AS $$
     SELECT
         t.id,
-        1 - (t.embedding <=> query_embedding) AS similarity
+        (1 - (t.embedding <=> p_query_embedding))::float AS similarity
     FROM public.tools t
     WHERE t.embedding IS NOT NULL
-      AND (1 - (t.embedding <=> query_embedding)) >= match_threshold
-    ORDER BY t.embedding <=> query_embedding
-    LIMIT match_count;
+      AND (1 - (t.embedding <=> p_query_embedding)) >= p_match_threshold
+    ORDER BY t.embedding <=> p_query_embedding
+    LIMIT p_match_count;
 $$;
 
 -- ----------------------------------------------------------------------------
--- 2) Alias retrocompatible
+-- 3) Alias retrocompatible (misma lógica, nombres de parámetro coherentes)
 -- ----------------------------------------------------------------------------
 CREATE OR REPLACE FUNCTION public.match_recommend(
-    query_embedding vector(1024),
-    match_threshold float DEFAULT 0.5,
-    match_count int DEFAULT 10
+    p_query_embedding vector(1024),
+    p_match_threshold double precision DEFAULT 0.35,
+    p_match_count integer DEFAULT 20
 )
 RETURNS TABLE(id uuid, similarity float)
 LANGUAGE sql
@@ -67,47 +92,34 @@ SET search_path = public, pg_temp
 AS $$
     SELECT
         t.id,
-        1 - (t.embedding <=> query_embedding) AS similarity
+        (1 - (t.embedding <=> p_query_embedding))::float AS similarity
     FROM public.tools t
     WHERE t.embedding IS NOT NULL
-      AND (1 - (t.embedding <=> query_embedding)) >= match_threshold
-    ORDER BY t.embedding <=> query_embedding
-    LIMIT match_count;
+      AND (1 - (t.embedding <=> p_query_embedding)) >= p_match_threshold
+    ORDER BY t.embedding <=> p_query_embedding
+    LIMIT p_match_count;
 $$;
 
 -- ----------------------------------------------------------------------------
--- 3) Permisos
+-- 4) Permisos
 -- ----------------------------------------------------------------------------
 GRANT EXECUTE ON FUNCTION public.search_tools_by_embedding(vector, double precision, integer) TO anon, authenticated, service_role;
 GRANT EXECUTE ON FUNCTION public.match_recommend(vector, double precision, integer) TO anon, authenticated, service_role;
 
 -- ----------------------------------------------------------------------------
--- 4) ÍNDICE (opcional, solo si el catálogo crece mucho)
+-- 5) VERIFICAR
 -- ----------------------------------------------------------------------------
--- Con >50.000 fichas, esto empieza a merecer la pena. Requisitos:
---   1) Ejecutar como una sentencia SUELTA (el SET debe estar en la misma
---      sesión, así que va justo antes).
---   2) Requerirá memoria: en plan estándar de Supabase, 41 MB no caben.
---      Opciones: HNSW (menor memoria), lists=32, o un plan con más RAM.
+-- ¿Cuántos overloads quedan? Debe ser 1 de cada uno.
+-- SELECT p.proname, pg_get_function_identity_arguments(p.oid) AS args,
+--        pg_get_function_result(p.oid) AS returns
+-- FROM pg_proc p JOIN pg_namespace n ON n.oid = p.pronamespace
+-- WHERE n.nspname = 'public'
+--   AND p.proname IN ('search_tools_by_embedding','match_recommend');
 --
--- SET maintenance_work_mem = '256MB';
--- CREATE INDEX IF NOT EXISTS idx_tools_embedding_ivfflat
---   ON public.tools USING ivfflat (embedding vector_cosine_ops)
---   WITH (lists = 32);
---
--- Alternativa con menos memoria:
--- CREATE INDEX IF NOT EXISTS idx_tools_embedding_hnsw
---   ON public.tools USING hnsw (embedding vector_cosine_ops);
-
--- ----------------------------------------------------------------------------
--- 5) VERIFICAR (debe devolver 5 filas con nombres reales)
--- ----------------------------------------------------------------------------
+-- ¿Devuelve las 15 mejores? (debe devolver 15 filas)
 -- SELECT * FROM public.search_tools_by_embedding(
 --   (SELECT embedding FROM public.tools WHERE embedding IS NOT NULL LIMIT 1),
---   0.0, 5);
-
--- ----------------------------------------------------------------------------
--- 6) DIAGNÓSTICO
--- ----------------------------------------------------------------------------
--- ¿Existen las funciones?
--- SELECT proname FROM pg_proc WHERE proname IN ('search_tools_by_embedding','match_recommend');
+--   0.0, 15);
+--
+-- ¿Cuántas fichas hay en total?
+-- SELECT count(*) FROM public.tools WHERE embedding IS NOT NULL;   -- 1935
