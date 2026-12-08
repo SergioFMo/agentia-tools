@@ -14,7 +14,7 @@ KEY = re.search(r'SUPABASE_SERVICE_ROLE_KEY=["\']?([^"\'\n]+)', src).group(1).st
 
 # deeplink Tradedoubler (formato p=<pid>&a=<aid>&epi=<epi>&url=<urlencoded>)
 AFFILIATE_URL = (
-    "https://clk.tradedoubler.com/click?p=408719&a=3497309&epi=agentia-kelbado"
+    "https://clk.tradedoubler.com/click?p=409120&a=3497309&epi=agentia-kelbado"
     "&url=https%3A%2F%2Fkelbado.eu%2F"
 )
 
