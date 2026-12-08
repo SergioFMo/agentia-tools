@@ -67,7 +67,7 @@ TOOL = {
         "verificarlo, asignar grupos a mano desde el panel y luego compilar el informe de "
         "finalización en una hoja de cálculo. Kelbado lo reduce a un único mensaje de chat. "
         "Adjuntas tu manual, las instrucciones de seguridad o tu política de uso de IA, y el "
-        "programa, escribe las lecciones y los tests con cada dato citado "
+        "programa y escribe las lecciones y los tests con cada dato citado "
         "de tu documento; cualquier bloque se puede editar dentro de la conversación. Después "
         "el curso se asigna a un equipo con un plazo y ves quién lo ha completado en tiempo "
         "real, con certificados al finalizar.\n\n"
