@@ -75,6 +75,15 @@ const PROVIDER_CONFIG = {
     hostname: 'openrouter.ai',
     path: '/api/v1/embeddings'
   },
+  // FREE tier: works with 0 OpenRouter credits (verified 2026-12-08).
+  // Rate-limited, but ideal for the ~200 missing embeddings.
+  openrouter_free: {
+    model: 'nvidia/nemotron-3.5-embed-1b:free',
+    dimensions: 1024,
+    url: 'https://openrouter.ai/api/v1/embeddings',
+    hostname: 'openrouter.ai',
+    path: '/api/v1/embeddings'
+  },
   zai: {
     model: 'glm-4.7-flash',
     dimensions: 1024,
@@ -107,8 +116,15 @@ function getApiKey() {
   const prov = process.env.EMBEDDING_PROVIDER || PROVIDER;
   if (prov === 'zai') return ZAI_API_KEY;
   if (prov === 'minimax') return getMiniMaxKey();
-  if (prov === 'openrouter') return getOpenRouterKey();
+  if (prov === 'openrouter' || prov === 'openrouter_free') return getOpenRouterKey();
   return OPENAI_API_KEY;
+}
+
+/** Resolve the provider config at CALL time (the --provider= CLI flag is parsed
+ *  in main(), after the module-level `config` const was already resolved). */
+function getConfig() {
+  const prov = process.env.EMBEDDING_PROVIDER || PROVIDER;
+  return PROVIDER_CONFIG[prov] || config;
 }
 
 /**
@@ -122,18 +138,17 @@ async function generateEmbedding(text) {
     // process.env.EMBEDDING_PROVIDER inside main(), AFTER the module-level
     // `config` const was already resolved. Using the stale `config` sent an
     // OpenRouter key + body to api.openai.com (bug found 2026-11-11).
-    const cfg = PROVIDER_CONFIG[prov] || config;
+    const cfg = getConfig();
     const apiKey = getApiKey();
 
     let requestBody;
     if (prov === 'minimax') {
       // MiniMax: texts array + type:"db" field
       requestBody = { model: cfg.model, texts: [text], type: 'db' };
-    } else if (prov === 'openrouter') {
-      // OpenRouter: OpenAI-compatible with optional encoding_format
-      requestBody = { model: cfg.model, input: text, encoding_format: 'float' };
-      // Remove dimensions - OpenRouter doesn't support it
-      delete requestBody.dimensions;
+    } else if (prov === 'openrouter' || prov === 'openrouter_free') {
+      // OpenRouter: OpenAI-compatible. `dimensions` IS supported (verified 2026-12-08):
+      // requesting it returns exactly that many dims instead of the model's native size.
+      requestBody = { model: cfg.model, input: text, encoding_format: 'float', dimensions: cfg.dimensions };
     } else {
       // OpenAI / Z.ai
       requestBody = { input: text, model: cfg.model, dimensions: cfg.dimensions };
@@ -279,17 +294,21 @@ function createSearchTextEnglish(tool) {
  */
 async function updateToolEmbedding(toolId, embedding) {
   try {
+    const cfg = getConfig();
     const { data, error } = await supabase
       .from('tools')
       .update({
         embedding,
-        embedding_model: config.model,
+        embedding_model: cfg.model,
         updated_at: new Date().toISOString()
       })
       .eq('id', toolId)
-      .select('id, name')
-      .single();
+      .select('id, name');
 
+    // NOTE: no `.single()` here — with RLS enabled the updated row may not be
+    // visible to the anon role, and `.single()` throws "Cannot coerce the
+    // result to a single JSON object" even when the UPDATE succeeded (bug
+    // found 2026-12-08). A PostgREST 204 means the write went through.
     if (error) throw error;
     return { success: true, data };
   } catch (err) {
@@ -543,6 +562,12 @@ async function main() {
   console.log('');
   console.log('   # MiniMax provider (reads from ~/.hermes/.env)');
   console.log('   node scripts/generate-embeddings.cjs --provider=minimax');
+  console.log('');
+  console.log('   # OpenRouter (paid) — qwen3-embedding-8b @ 1024 dims');
+  console.log('   node scripts/generate-embeddings.cjs --provider=openrouter');
+  console.log('');
+  console.log('   # OpenRouter FREE tier — nvidia/nemotron-3.5-embed-1b:free (works with 0 credits)');
+  console.log('   node scripts/generate-embeddings.cjs --provider=openrouter_free');
   console.log('');
   console.log('   # Options');
   console.log('   --regenerate    Regenerate all embeddings (skip existing)');

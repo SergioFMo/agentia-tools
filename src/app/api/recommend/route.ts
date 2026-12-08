@@ -226,6 +226,14 @@ async function rerankWithZai(query: string, results: any[], locale: string): Pro
 const OPENROUTER_API_KEY = getOpenRouterKey();
 const EMBEDDING_MODEL = 'qwen/qwen3-embedding-8b';
 
+// The vectors stored in `tools.embedding` are generated with BAAI/bge-m3 (1024 dims)
+// — see scripts/embeddings/generate_local.py. A query MUST be embedded with the same
+// model or the cosine similarity is meaningless. The local embedding service
+// (agentia-embed/embed_server.py) exposes an OpenAI-compatible endpoint for that.
+const EMBEDDING_API_BASE = process.env.EMBEDDING_API_BASE_URL || '';
+const EMBEDDING_API_KEY = process.env.EMBEDDING_API_KEY || '';
+const EMBEDDING_API_MODEL = process.env.EMBEDDING_API_MODEL || 'BAAI/bge-m3';
+
 // =====================================================
 // RATE LIMITING (Fase 1.D)
 // =====================================================
@@ -475,8 +483,101 @@ function getSpanishMappings(query: string): string[] {
   return [...new Set(mappings)];
 }
 
+/**
+ * Búsqueda vectorial en proceso (fallback de la RPC `search_tools_by_embedding`).
+ *
+ * Motivo: la RPC quedó rota con `search_path = ''` aplicado sobre una función
+ * que referencia `tools` sin cualificar -> PostgreSQL devuelve 42P01
+ * ("relation tools does not exist"). Este fallback calcula la similitud coseno
+ * sobre los vectores almacenados, sin necesidad de DDL.
+ *
+ * Nota: lee `id` + `embedding` de `tools` vía PostgREST y compara en memoria.
+ */
+async function fallbackVectorSearch(queryEmbedding: number[], matchCount: number) {
+  try {
+    const { data, error } = await supabase
+      .from('tools')
+      .select('id, embedding')
+      .not('embedding', 'is', null)
+      .limit(2000);
+
+    if (error || !data || data.length === 0) {
+      if (error) console.error('[recommend] fallback vector search failed:', error.message);
+      return [];
+    }
+
+    const q = queryEmbedding;
+    const qNorm = Math.sqrt(q.reduce((s, x) => s + x * x, 0)) || 1;
+
+    const scored = (data as any[]).map((row) => {
+      let emb = row.embedding;
+      if (typeof emb === 'string') {
+        try { emb = JSON.parse(emb); } catch { return null; }
+      }
+      if (!Array.isArray(emb) || emb.length === 0) return null;
+      if (emb.length !== q.length) return null;
+
+      let dot = 0, n = 0;
+      for (let i = 0; i < emb.length; i++) {
+        dot += emb[i] * q[i];
+        n += emb[i] * emb[i];
+      }
+      const cosine = dot / ((Math.sqrt(n) || 1) * qNorm);
+      return { id: row.id, similarity: cosine };
+    }).filter(Boolean) as { id: string; similarity: number }[];
+
+    scored.sort((a, b) => b.similarity - a.similarity);
+    return scored.slice(0, matchCount);
+  } catch (e: any) {
+    console.error('[recommend] fallback vector search exception:', e?.message);
+    return [];
+  }
+}
+
 function generateEmbeddingRaw(text: string): Promise<number[]> {
   return new Promise((resolve, reject) => {
+    // Priority 1: local/self-hosted embedding service (same model as the stored
+    // vectors, no third-party quota, works with 0 OpenRouter credits).
+    if (EMBEDDING_API_BASE) {
+      const localPayload = JSON.stringify({
+        model: EMBEDDING_API_MODEL,
+        input: text,
+        encoding_format: 'float',
+        dimensions: 1024
+      });
+      const localUrl = `${EMBEDDING_API_BASE.replace(/\/$/, '')}/api/v1/embeddings`;
+      const localReq = require('https').request(localUrl, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          ...(EMBEDDING_API_KEY ? { 'Authorization': `Bearer ${EMBEDDING_API_KEY}` } : {})
+        }
+      }, (res: any) => {
+        let body = '';
+        res.on('data', (c: any) => body += c);
+        res.on('end', () => {
+          try {
+            const parsed = JSON.parse(body);
+            if (parsed.error) {
+              console.error('[embeddings] local service error:', parsed.error);
+              reject(new Error(parsed.error.message || 'local embedding failed'));
+            } else {
+              const emb = parsed.data?.[0]?.embedding;
+              if (!emb) reject(new Error('No embedding in local response'));
+              else resolve(emb.length === 1024 ? emb : emb.slice(0, 1024));
+            }
+          } catch (e) {
+            reject(new Error(`Failed to parse local response: ${body.slice(0, 200)}`));
+          }
+        });
+      });
+      localReq.on('error', reject);
+      localReq.write(localPayload);
+      localReq.end();
+      return;
+    }
+
+    // Priority 2: OpenRouter fallback (requires credits on the account).
     if (!OPENROUTER_API_KEY) {
       reject(new Error('OPENROUTER_API_KEY not configured'));
       return;
@@ -485,7 +586,8 @@ function generateEmbeddingRaw(text: string): Promise<number[]> {
     const data = JSON.stringify({
       model: EMBEDDING_MODEL,
       input: text,
-      encoding_format: 'float'
+      encoding_format: 'float',
+      dimensions: 1024
     });
 
     const options = {
@@ -959,8 +1061,10 @@ export async function POST(request: NextRequest) {
     let searchResults: any[] = [];
     let searchMethod: 'vector' | 'text' = 'vector';
 
-    // 4. Try vector search si hay key
-    if (OPENROUTER_API_KEY && OPENROUTER_API_KEY !== '***' && OPENROUTER_API_KEY.length > 10) {
+    // 4. Try vector search si hay key O servicio local de embeddings
+    const hasEmbeddingProvider = (EMBEDDING_API_BASE && EMBEDDING_API_BASE.length > 0) ||
+      (OPENROUTER_API_KEY && OPENROUTER_API_KEY !== '***' && OPENROUTER_API_KEY.length > 10);
+    if (hasEmbeddingProvider) {
       try {
         const queryEmbedding = await generateEmbedding(query, locale);
 
@@ -970,8 +1074,19 @@ export async function POST(request: NextRequest) {
           match_count: limit
         });
 
-        if (!error && tools && tools.length > 0) {
-          const toolIds = tools.map((t: { id: string }) => t.id);
+        let matchedTools: any[] | null = (tools as any[]) || null;
+
+        // Fallback: the RPC is broken when `search_path = ''` is applied to a
+        // function referencing an unqualified `tools` (42P01). Instead of waiting
+        // for the SQL fix, compute the cosine similarity in-process over the
+        // stored vectors. Same math, no DDL required.
+        if (error || !matchedTools || matchedTools.length === 0) {
+          if (error) console.error('[recommend] RPC vector search failed, using in-process fallback:', error.message);
+          matchedTools = await fallbackVectorSearch(queryEmbedding, limit);
+        }
+
+        if (matchedTools && matchedTools.length > 0) {
+          const toolIds = matchedTools.map((t: { id: string }) => t.id);
 
           const { data: fullTools } = await supabase
             .from('tools')
@@ -989,7 +1104,9 @@ export async function POST(request: NextRequest) {
             .in('id', toolIds);
 
           searchResults = toolIds.map((id: string) => {
-            const similarity = tools.find((t: { id: string }) => t.id === id)?.similarity || 0;
+            // Use `matchedTools` (RPC result OR in-process fallback) so the
+            // similarity is not silently 0 when the RPC is unavailable.
+            const similarity = matchedTools?.find((t: { id: string }) => t.id === id)?.similarity || 0;
             const tool = fullTools?.find(t => t.id === id);
             if (!tool) return null;
             // similarity viene como cosine similarity (0..1). Lo pasamos tal cual como score.
