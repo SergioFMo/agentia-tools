@@ -1112,6 +1112,18 @@ export async function POST(request: NextRequest) {
         let rpcSource = error ? 'fallback' : 'rpc';
         let rpcError = error ? error.message : null;
 
+        // La RPC con un indice ivfflat (probes=1) puede devolver un subconjunto
+        // pequeño y con un ranking degradado. Si llegan menos resultados de los
+        // pedidos, se complementan con el calculo vectorial en proceso (exacto).
+        if (!error && matchedTools && matchedTools.length < Math.max(3, limit)) {
+          const fb = await fallbackVectorSearch(queryEmbedding, limit);
+          if (fb && fb.length > matchedTools.length) {
+            matchedTools = fb as any[];
+            rpcSource = 'rpc+fallback';
+            rpcError = null;
+          }
+        }
+
         // Si la RPC falla por un cambio en los nombres de los parámetros
         // (p. ej. la función viva usa `query_embedding` en vez de
         // `p_query_embedding`), se reintenta con los nombres legacy para no
