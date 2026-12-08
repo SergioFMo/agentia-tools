@@ -17,7 +17,7 @@ Desde el frontend (Vercel) se llama con EMBEDDING_API_BASE_URL apuntando a este
 servicio via Tailscale. Alternativa autoalojada: desplegar el mismo script en
 Fly.io / Railway / un VPS y apuntar allí.
 """
-import argparse, json, time
+import argparse, json, os, secrets, time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 from sentence_transformers import SentenceTransformer
@@ -25,6 +25,30 @@ from sentence_transformers import SentenceTransformer
 MODEL_NAME = "BAAI/bge-m3"
 TARGET_DIMS = 1024
 _model = None
+
+# Token de API. Si no existe el fichero, el servidor arranca SIN protección
+# (útil en local) pero avisa por stderr.
+TOKEN_FILE = os.path.expanduser(
+    os.environ.get("EMBED_TOKEN_FILE", "~/.local/share/agentia-embeddings/token.txt"))
+
+
+def load_token():
+    try:
+        with open(TOKEN_FILE) as fh:
+            tok = fh.read().strip()
+        return tok or None
+    except FileNotFoundError:
+        return None
+
+
+TOKEN = load_token()
+
+
+def token_matches(candidate: str) -> bool:
+    """Comparación en tiempo constante para no filtrar el token por timing."""
+    if not TOKEN or not candidate:
+        return False
+    return secrets.compare_digest(candidate, TOKEN)
 
 
 def get_model():
@@ -49,6 +73,26 @@ class Handler(BaseHTTPRequestHandler):
     def do_OPTIONS(self):
         self._json(204, {})
 
+    def _authorized(self) -> bool:
+        """Valida el header Authorization: Bearer <token>.
+
+        Acepta también `x-api-key` por compatibilidad con clientes de embeddings
+        que no usan Authorization.
+        """
+        if not TOKEN:
+            return True  # sin token configurado -> endpoint abierto (modo local)
+        auth = self.headers.get("Authorization", "")
+        candidate = ""
+        if auth.lower().startswith("bearer "):
+            candidate = auth[7:].strip()
+        if not candidate:
+            candidate = self.headers.get("x-api-key", "").strip()
+        return token_matches(candidate)
+
+    def _unauthorized(self):
+        self._json(401, {"error": {"message": "invalid or missing API key",
+                                   "type": "invalid_request_error"}})
+
     def do_GET(self):
         if self.path.rstrip("/") in ("/health", ""):
             self._json(200, {"status": "ok", "model": MODEL_NAME, "dims": TARGET_DIMS})
@@ -58,6 +102,9 @@ class Handler(BaseHTTPRequestHandler):
     def do_POST(self):
         if not self.path.startswith("/api/v1/embeddings"):
             self._json(404, {"error": "not found"})
+            return
+        if not self._authorized():
+            self._unauthorized()
             return
         try:
             length = int(self.headers.get("Content-Length", 0))
@@ -94,7 +141,19 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--port", type=int, default=8931)
     ap.add_argument("--host", default="0.0.0.0")
+    ap.add_argument("--no-auth", action="store_true",
+                    help="desactiva la autenticacion (solo para uso local)")
     args = ap.parse_args()
+
+    global TOKEN
+    if args.no_auth:
+        TOKEN = None
+        print("[embed-server] AUTENTICACION DESACTIVADA (--no-auth)", flush=True)
+    elif TOKEN:
+        print(f"[embed-server] autenticacion por token activa ({TOKEN_FILE})", flush=True)
+    else:
+        print(f"[embed-server] AVISO: no hay token en {TOKEN_FILE} -> endpoint ABIERTO",
+              flush=True)
 
     print(f"[embed-server] arrancando en {args.host}:{args.port} (modelo {MODEL_NAME})", flush=True)
     get_model()
