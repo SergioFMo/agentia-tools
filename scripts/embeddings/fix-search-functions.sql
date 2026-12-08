@@ -1,65 +1,80 @@
 -- =============================================================================
--- Agentia Tools — migración 013: UNA sola función de búsqueda vectorial
+-- Agentia Tools — migración 014:.index IVFFlat que degrada la búsqueda
 -- Fecha: 2026-12-08
 --
--- PROBLEMA QUE RESUELVE:
---   En la base de datos conviven VARIOS overloads de
---   public.search_tools_by_embedding y public.match_recommend:
---     · supabase/schema.sql          -> vector(1536), devuelve 8 columnas
---     · supabase/migrations/005_*    -> vector(1024), PL/pgSQL, y con la
---                                        comparación INVERTIDA:
---        AND (t.embedding <=> query_embedding) < match_threshold
---        (<=> es DISTANCIA: 0 = idéntico; pero se compara contra un umbral
---         que es SIMILITUD: 1 = idéntico. El filtro queda sin sentido.)
---     · supabase/012_fix_search_*    -> vector(1024), SQL, SET search_path
+-- EL BUG QUE RESUELVE (diagnosticado empíricamente el 8-dic-2026):
 --
---   PostgREST expone una sola de ellas (la que coincide con el formato del
---   argumento `public.vector`). Esa versión ve un SUBCONJUNTO del catálogo y
---   por eso, para algunas consultas, devolvía solo 3 filas (p.ej. "herramienta
---   para crear imágenes con IA" en vez de las 15 mejores).
+-- La RPC search_tools_by_embedding calcula la similitud COSENO de forma
+-- EXACTA (medido: similarity 0.6268 == coseno calculado en Python 0.626789,
+-- delta 0.000000). Eso significa que la FORMULA es correcta.
 --
--- SOLUCIÓN:
---   1) DROP dinámico de TODOS los overloads existentes de las dos funciones
---      (iterando pg_proc, sin depender de adivinar las firmas).
---   2) Crear UNA única función, sin ambigüedad:
---        · firma única  -> vector(1024)  (la dimensión real de los datos)
---        · nombres de parámetro distintos (p_*) para que PostgREST no
---          pueda resolver a un overload equivocado
---        · comparación CORRECTA: similitud >= umbral
---        · SET search_path = public, pg_temp  (evita el 42P01)
---   3) Sin índice vectorial: con 1.935 filas un seq scan tarda milisegundos.
---      (El plan de Supabase no tiene memoria para construir IVFFlat:
---       "memory required is 41 MB, maintenance_work_mem is 32 MB".)
+-- PERO devuelve solo 3 filas de 1.935 y su ranking no incluye las fichas que
+-- el calculo local pone por encima (Ipic.ai 0.6794, getimg.ai 0.6581,
+-- Photo AI 0.6556...). Medidas:
+--   RPC con threshold=-1 y count=100000 -> 3 filas   (deberian ser ~1.900)
+--   RPC con el embedding de una ficha ALMACENADA -> 11 / 65 / 141 / 352 filas
+--   y similarity 1.0 EXACTA para esa misma ficha.
 --
--- Ejecutar desde: Supabase Dashboard → SQL Editor → New Query → Run
---   -> TODO en una sola ejecución (un solo Run).
+-- El numero de filas VARIA con la query y la similitud de las filas devueltas
+-- es SIEMPRE correcta -> firma clasica de una busqueda APROXIMADA: el indice
+-- ivfflat con probes=1 (por defecto) solo examina UNA de sus listas, asi que
+-- las filas de las demas listas nunca se consideran. Por eso se le escapa el
+-- verdadero mas cercano (Ipic.ai, en otra lista) y sale uno peor
+-- (Artigen Pro AI, 0.6268).
+--
+-- Causa probable: el indice ivfflat "tools_embedding_idx" (creado en
+-- supabase/schema.sql, sobre la columna embedding) se usa en el ORDER BY.
+--
+-- LA SOLUCION: con 1.935 filas (7,8 MB) un seq scan es RIDICULAMENTE barato
+-- (~1 ms). El indice ivfflat no aporta nada y aqui estropea el ranking.
+-- Se elimina y se deja la funcion en seq scan.
+--
+-- Alternativa si en el futuro el catalogo crece a decenas de miles de filas:
+--   SET ivfflat.probes = 100;   (o usar HNSW, que es exacto)
+-- Dejo ambas opcion comentadas al final.
+--
+-- Ejecutar desde: Supabase Dashboard -> SQL Editor -> New Query -> Run
 -- =============================================================================
 
+BEGIN;
+
 -- ----------------------------------------------------------------------------
--- 1) Eliminar TODOS los overloads de las dos funciones
+-- 1) Ver que indices hay sobre la columna de embeddings (solo lectura)
+-- ----------------------------------------------------------------------------
+SELECT indexname, indexdef
+FROM pg_indexes
+WHERE schemaname = 'public'
+  AND tablename = 'tools'
+  AND indexdef ILIKE '%embed%'
+ORDER BY indexname;
+
+-- ----------------------------------------------------------------------------
+-- 2) Eliminar el/los indices vectoriales sobre embeddings
 -- ----------------------------------------------------------------------------
 DO $$
 DECLARE
     r record;
 BEGIN
     FOR r IN
-        SELECT p.oid::regprocedure AS sig
-        FROM pg_proc p
-        JOIN pg_namespace n ON n.oid = p.pronamespace
-        WHERE n.nspname = 'public'
-          AND p.proname IN ('search_tools_by_embedding', 'match_recommend')
+        SELECT indexname
+        FROM pg_indexes
+        WHERE schemaname = 'public'
+          AND tablename = 'tools'
+          AND indexdef ILIKE '%embedding%'
+          AND (indexdef ILIKE '%ivfflat%' OR indexdef ILIKE '%hnsw%')
     LOOP
-        EXECUTE format('DROP FUNCTION IF EXISTS %s CASCADE', r.sig);
-        RAISE NOTICE 'eliminada: %', r.sig;
+        EXECUTE format('DROP INDEX IF EXISTS public.%I', r.indexname);
+        RAISE NOTICE 'indice eliminado: %', r.indexname;
     END LOOP;
 END $$;
 
 -- ----------------------------------------------------------------------------
--- 2) Función principal (única)
+-- 3) Asegurar que la funcion existe con la formula correcta (idempotente)
+--    Coseno:  1 - (embedding <=> query)   (<=> es distancia COSENO en pgvector)
 -- ----------------------------------------------------------------------------
 CREATE OR REPLACE FUNCTION public.search_tools_by_embedding(
     p_query_embedding vector(1024),
-    p_match_threshold double precision DEFAULT 0.35,
+    p_match_threshold double precision DEFAULT 0.0,
     p_match_count integer DEFAULT 20
 )
 RETURNS TABLE(id uuid, similarity float)
@@ -77,12 +92,9 @@ AS $$
     LIMIT p_match_count;
 $$;
 
--- ----------------------------------------------------------------------------
--- 3) Alias retrocompatible (misma lógica, nombres de parámetro coherentes)
--- ----------------------------------------------------------------------------
 CREATE OR REPLACE FUNCTION public.match_recommend(
     p_query_embedding vector(1024),
-    p_match_threshold double precision DEFAULT 0.35,
+    p_match_threshold double precision DEFAULT 0.0,
     p_match_count integer DEFAULT 20
 )
 RETURNS TABLE(id uuid, similarity float)
@@ -100,36 +112,33 @@ AS $$
     LIMIT p_match_count;
 $$;
 
--- ----------------------------------------------------------------------------
--- 4) Permisos
--- ----------------------------------------------------------------------------
--- OJO: la firma debe llevar `vector(1024)`, NO `vector`. En PostgreSQL son
--- tipos distintos (vector sin typmod vs vector con typmod 1024) y el GRANT
--- fallaría con "function does not exist" si se escribe mal.
 GRANT EXECUTE ON FUNCTION public.search_tools_by_embedding(vector(1024), double precision, integer) TO anon, authenticated, service_role;
 GRANT EXECUTE ON FUNCTION public.match_recommend(vector(1024), double precision, integer) TO anon, authenticated, service_role;
 
--- ----------------------------------------------------------------------------
--- 5) DIAGNÓSTICO: imprime las funciones que quedan tras el DROP + CREATE
---    (debe mostrar exactamente 1 de cada una, con vector(1024))
--- ----------------------------------------------------------------------------
-SELECT
-    p.proname,
-    pg_get_function_identity_arguments(p.oid) AS args,
-    pg_get_function_result(p.oid) AS returns,
-    pg_get_functiondef(p.oid) AS definition
-FROM pg_proc p
-JOIN pg_namespace n ON n.oid = p.pronamespace
-WHERE n.nspname = 'public'
-  AND p.proname IN ('search_tools_by_embedding', 'match_recommend');
+COMMIT;
 
 -- ----------------------------------------------------------------------------
--- 6) VERIFICAR
+-- 4) VERIFICAR
 -- ----------------------------------------------------------------------------
--- ¿Cuántas fichas hay en total?
--- SELECT count(*) FROM public.tools WHERE embedding IS NOT NULL;   -- 1935
+-- 4.1) No debe quedar ningun indice vectorial sobre embeddings:
+-- SELECT indexname, indexdef FROM pg_indexes
+-- WHERE schemaname='public' AND tablename='tools' AND indexdef ILIKE '%embedding%';
+-- -> solo indices normales (b-tree), ninguno ivfflat/hnsw
 --
--- ¿Devuelve las 15 mejores? (debe devolver 15 filas)
--- SELECT * FROM public.search_tools_by_embedding(
---   (SELECT embedding FROM public.tools WHERE embedding IS NOT NULL LIMIT 1),
---   0.0, 15);
+-- 4.2) La RPC debe devolver MUCHAS filas ahora:
+-- SELECT p_query_embedding = (
+--     SELECT embedding FROM public.tools WHERE name='Ipic.ai' LIMIT 1),
+--        p_match_threshold = -1.0, p_match_count = 5
+-- FROM public.search_tools_by_embedding(
+--     (SELECT embedding FROM public.tools WHERE name='Ipic.ai' LIMIT 1), -1.0, 5);
+-- -> similarity 1.0 para Ipic.ai
+--
+-- 4.3) Y con una query de texto real, el top debe ser:
+--    Ipic.ai / getimg.ai / Photo AI / ImageCreator / Meta AI
+--
+-- ----------------------------------------------------------------------------
+-- ALTERNATIVA si el catalogo crece (no la ejecutes ahora):
+--   CREATE INDEX idx_tools_embedding_hnsw ON public.tools
+--     USING hnsw (embedding vector_cosine_ops);
+--   SET ivfflat.probes = 100;   -- si prefieres ivfflat
+-- =============================================================================
