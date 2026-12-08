@@ -114,7 +114,17 @@ class Handler(BaseHTTPRequestHandler):
             if isinstance(texts, str):
                 texts = [texts]
             if not texts:
-                self._json(400, {"error": "input required"})
+                self._json(400, {"error": {"message": "input required",
+                                           "type": "invalid_request_error"}})
+                return
+            # Un input vacío (o solo espacios) generaría el embedding de la
+            # cadena "", que es SEMANTICAMENTE VACÍO pero numéricamente
+            # válido: el cliente recibiría un vector y no sabría que la query
+            # real no se procesó. Se rechaza explícitamente para que el fallo
+            # sea ruidoso.
+            if all((not isinstance(t, str)) or not t.strip() for t in texts):
+                self._json(400, {"error": {"message": "input must not be empty",
+                                           "type": "invalid_request_error"}})
                 return
 
             model = get_model()

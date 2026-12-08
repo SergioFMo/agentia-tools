@@ -573,6 +573,11 @@ function generateEmbeddingRaw(text: string): Promise<number[]> {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
+          // OBLIGATORIO: sin Content-Length explícito, Node usa
+          // Transfer-Encoding: chunked y el servidor lee 0 bytes -> input
+          // vacío -> el embedding corresponde a la cadena "" y todas las
+          // consultas devuelven los mismos resultados.
+          'Content-Length': Buffer.byteLength(localPayload),
           ...(EMBEDDING_API_KEY ? { 'Authorization': `Bearer ${EMBEDDING_API_KEY}` } : {})
         }
       }, (res: any) => {
