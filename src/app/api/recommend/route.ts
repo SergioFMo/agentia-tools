@@ -495,21 +495,33 @@ function getSpanishMappings(query: string): string[] {
  */
 async function fallbackVectorSearch(queryEmbedding: number[], matchCount: number) {
   try {
-    const { data, error } = await supabase
-      .from('tools')
-      .select('id, embedding')
-      .not('embedding', 'is', null)
-      .limit(2000);
+    // PAGINACIÓN OBLIGATORIA: PostgREST corta en 1.000 filas por defecto.
+    // Sin paginar, el catálogo completo (1.935 fichas x 1.024 dims ≈ 12,8 MB)
+    // provocaba FUNCTION_INVOCATION_TIMEOUT en Vercel.
+    const PAGE = 500;
+    const rows: any[] = [];
+    for (let start = 0; start < 4000; start += PAGE) {
+      const { data, error } = await supabase
+        .from('tools')
+        .select('id, embedding')
+        .not('embedding', 'is', null)
+        .range(start, start + PAGE - 1);
 
-    if (error || !data || data.length === 0) {
-      if (error) console.error('[recommend] fallback vector search failed:', error.message);
-      return [];
+      if (error) {
+        console.error('[recommend] fallback vector search failed:', error.message);
+        break;
+      }
+      if (!data || data.length === 0) break;
+      rows.push(...data);
+      if (data.length < PAGE) break;
     }
+
+    if (rows.length === 0) return [];
 
     const q = queryEmbedding;
     const qNorm = Math.sqrt(q.reduce((s, x) => s + x * x, 0)) || 1;
 
-    const scored = (data as any[]).map((row) => {
+    const scored = rows.map((row) => {
       let emb = row.embedding;
       if (typeof emb === 'string') {
         try { emb = JSON.parse(emb); } catch { return null; }
@@ -1015,6 +1027,10 @@ function formatTool({ tool, score, maxScore = 100, matchReasons }: { tool: any; 
   };
 }
 
+// Vercel Hobby limita a 10s por defecto; la búsqueda vectorial (RPC + fallback
+// en proceso sobre 1.935 vectores) necesita margen.
+export const maxDuration = 60;
+
 export async function POST(request: NextRequest) {
   const startTime = Date.now();
   let logStatus = 'ok';
@@ -1084,7 +1100,6 @@ export async function POST(request: NextRequest) {
           if (error) console.error('[recommend] RPC vector search failed, using in-process fallback:', error.message);
           matchedTools = await fallbackVectorSearch(queryEmbedding, limit);
         }
-
         if (matchedTools && matchedTools.length > 0) {
           const toolIds = matchedTools.map((t: { id: string }) => t.id);
 

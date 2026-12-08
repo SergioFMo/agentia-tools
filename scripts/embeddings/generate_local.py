@@ -41,19 +41,45 @@ KEYS = load_keys()
 SKEY = KEYS["SUPABASE_SERVICE_ROLE_KEY"]
 
 
-def api(method, path, body=None, params=""):
+def api(method, path, body=None, params="", headers_extra=None):
     url = f"{SUPABASE_URL}/rest/v1/{path}{params}"
     data = json.dumps(body).encode() if body is not None else None
     headers = {
         "apikey": SKEY, "Authorization": f"Bearer {SKEY}",
         "Content-Type": "application/json"
     }
+    if headers_extra:
+        headers.update(headers_extra)
     if method != "GET":
         headers["Prefer"] = "return=representation"
     req = urllib.request.Request(url, data=data, method=method, headers=headers)
     with urllib.request.urlopen(req, timeout=120) as r:
         raw = r.read().decode()
         return json.loads(raw) if raw.strip() else None
+
+
+PAGE = 1000
+
+
+def fetch_all(path, params="", page=PAGE):
+    """Descarga TODAS las filas usando paginación por rangos.
+
+    PostgREST (Supabase REST) corta la respuesta en 1.000 filas por defecto
+    cuando no se envía el header `Range`. Sin esto, el catálogo se truncaba
+    en 1.000 de 1.935 herramientas y quedaban 935 sin embedding.
+    """
+    out = []
+    start = 0
+    while True:
+        chunk = api("GET", path, params=params, headers_extra={"Range": f"{start}-{start + page - 1}"})
+        if not chunk:
+            break
+        out.extend(chunk)
+        if len(chunk) < page:
+            break
+        start += page
+        print(f"   … {len(out)} descargadas", flush=True)
+    return out
 
 
 def join_arr(arr, sep=", "):
@@ -107,10 +133,10 @@ def main():
     print(f"✅ Modelo cargado en {time.time()-t0:.1f}s")
 
     if args.regenerate:
-        tools = api("GET", "tools", params=f"?select={FIELDS}")
+        tools = fetch_all("tools", params=f"?select={FIELDS}")
         print("\n🔄 Modo: REGENERAR todos")
     else:
-        tools = api("GET", "tools", params=f"?select={FIELDS}&embedding=is.null")
+        tools = fetch_all("tools", params=f"?select={FIELDS}&embedding=is.null")
         print("\n🔄 Modo: solo los que FALTAN")
 
     if args.limit:
