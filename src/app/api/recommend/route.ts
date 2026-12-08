@@ -1097,8 +1097,10 @@ export async function POST(request: NextRequest) {
 
         const { data: tools, error } = await supabase.rpc('search_tools_by_embedding', {
           query_embedding: queryEmbedding,
-          match_threshold: 0.65,
-          match_count: limit
+          // bge-m3 con textos cortos da similitudes de ~0.50-0.70. Con 0.65
+          // muchas consultas legítimas se quedaban sin resultados.
+          match_threshold: 0.45,
+          match_count: Math.max(limit * 3, 15)
         });
 
         let matchedTools: any[] | null = (tools as any[]) || null;
