@@ -1,33 +1,39 @@
--- ============================================================================
--- Agentia Tools — FIX de las funciones de búsqueda vectorial (v2, con índice)
+-- =============================================================================
+-- FIX de las funciones de búsqueda vectorial + índice IVFFlat
 -- Fecha: 2026-12-08
 --
--- PROBLEMA 1 (42P01): con `search_path = ''` (migración 011) la referencia sin
---   cualificar `FROM tools` no resuelve y la RPC falla con:
---   42P01: relation "tools" does not exist
+-- CAUSA RAÍZ del error 42P01:
+--   la migración `supabase/011_security_increment_vote.sql` (línea 23) aplicó
+--   `SET search_path = ''` a `search_tools_by_embedding`, que referencia
+--   `FROM tools` SIN CUALIFICAR. Con el search_path vacío, PostgreSQL no
+--   puede resolver la tabla -> 42P01: relation "tools" does not exist.
 --
--- PROBLEMA 2 (FUNCTION_INVOCATION_TIMEOUT): sin índice vectorial, el fallback
---   en proceso descarga 1.935 x 1.024 dims ≈ 12,8 MB por request y Vercel
---   revienta el tiempo límite. Con el índice IVFFlat, la búsqueda en BD es
---   un ORDER BY <=> sobre el índice: milisegundos y sin transferencia masiva.
+-- CONSECUENCIA en producción:
+--   la RPC falla -> el runtime cae al fallback en proceso -> descarga
+--   1.935 x 1.024 dims (~12,8 MB) -> FUNCTION_INVOCATION_TIMEOUT en Vercel.
 --
--- Ejecutar en: Supabase Dashboard → SQL Editor → New Query → Run
--- ============================================================================
+-- SOLUCIÓN:
+--   1. Cualificar la tabla como `public.tools`.
+--   2. Fijar `search_path = public, pg_temp` (seguro y funcional).
+--   3. Crear el índice IVFFlat para que la búsqueda sea de milisegundos.
+--
+-- Ejecutar desde: Supabase Dashboard → SQL Editor → New Query → Run
+-- =============================================================================
 
 DROP FUNCTION IF EXISTS public.search_tools_by_embedding(vector, double precision, integer);
 DROP FUNCTION IF EXISTS public.match_recommend(vector, double precision, integer);
 
--- ---------------------------------------------------------------------------
--- 1) Índice vectorial (IVFFlat). 1.935 vectores -> lists=64 es un buen reparto.
---    Cosine distance para bge-m3 (ya normalizados).
--- ---------------------------------------------------------------------------
+-- ----------------------------------------------------------------------------
+-- 1) Índice vectorial. 1.935 vectores -> lists=64 es un reparto razonable.
+--    Cosine distance: bge-m3 ya devuelve vectores normalizados.
+-- ----------------------------------------------------------------------------
 CREATE INDEX IF NOT EXISTS idx_tools_embedding_ivfflat
   ON public.tools USING ivfflat (embedding vector_cosine_ops)
   WITH (lists = 64);
 
--- ---------------------------------------------------------------------------
--- 2) Función principal: búsqueda por similitud coseno
--- ---------------------------------------------------------------------------
+-- ----------------------------------------------------------------------------
+-- 2) Función principal
+-- ----------------------------------------------------------------------------
 CREATE OR REPLACE FUNCTION public.search_tools_by_embedding(
     query_embedding vector(1024),
     match_threshold float DEFAULT 0.5,
@@ -48,9 +54,9 @@ AS $$
     LIMIT match_count;
 $$;
 
--- ---------------------------------------------------------------------------
+-- ----------------------------------------------------------------------------
 -- 3) Alias retrocompatible
--- ---------------------------------------------------------------------------
+-- ----------------------------------------------------------------------------
 CREATE OR REPLACE FUNCTION public.match_recommend(
     query_embedding vector(1024),
     match_threshold float DEFAULT 0.5,
@@ -71,15 +77,15 @@ AS $$
     LIMIT match_count;
 $$;
 
--- ---------------------------------------------------------------------------
+-- ----------------------------------------------------------------------------
 -- 4) Permisos
--- ---------------------------------------------------------------------------
+-- ----------------------------------------------------------------------------
 GRANT EXECUTE ON FUNCTION public.search_tools_by_embedding(vector, double precision, integer) TO anon, authenticated, service_role;
 GRANT EXECUTE ON FUNCTION public.match_recommend(vector, double precision, integer) TO anon, authenticated, service_role;
 
--- ---------------------------------------------------------------------------
+-- ----------------------------------------------------------------------------
 -- 5) VERIFICAR (debe devolver filas en milisegundos)
--- ---------------------------------------------------------------------------
+-- ----------------------------------------------------------------------------
 -- SELECT * FROM public.search_tools_by_embedding(
 --   (SELECT embedding FROM public.tools WHERE embedding IS NOT NULL LIMIT 1),
 --   0.0, 5);

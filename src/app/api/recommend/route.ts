@@ -495,12 +495,23 @@ function getSpanishMappings(query: string): string[] {
  */
 async function fallbackVectorSearch(queryEmbedding: number[], matchCount: number) {
   try {
-    // PAGINACIÓN OBLIGATORIA: PostgREST corta en 1.000 filas por defecto.
-    // Sin paginar, el catálogo completo (1.935 fichas x 1.024 dims ≈ 12,8 MB)
-    // provocaba FUNCTION_INVOCATION_TIMEOUT en Vercel.
+    // PAGINACIÓN + LÍMITE DE TIEMPO: PostgREST corta en 1.000 filas por
+    // defecto, y el catálogo completo (1.935 fichas x 1.024 dims ≈ 12,8 MB)
+    // provoca FUNCTION_INVOCATION_TIMEOUT en Vercel.
+    //
+    // Sin el índice IVFFlat, esta ruta es un plan B caro. El plan A es la RPC
+    // `search_tools_by_embedding` (ver scripts/embeddings/fix-search-functions.sql).
     const PAGE = 500;
-    const rows: any[] = [];
-    for (let start = 0; start < 4000; start += PAGE) {
+    const MAX_PAGES = 4;          // 2.000 fichas como máximo
+    const DEADLINE_MS = 8000;     // corte de seguridad: mejor una búsqueda
+    const rows: any[] = [];       // parcial que texto que un 504
+    const t0 = Date.now();
+
+    for (let start = 0; start < MAX_PAGES * PAGE; start += PAGE) {
+      if (Date.now() - t0 > DEADLINE_MS) {
+        console.warn('[recommend] fallback: deadline alcanzado, búsqueda parcial');
+        break;
+      }
       const { data, error } = await supabase
         .from('tools')
         .select('id, embedding')
