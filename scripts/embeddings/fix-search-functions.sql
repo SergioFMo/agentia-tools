@@ -103,23 +103,33 @@ $$;
 -- ----------------------------------------------------------------------------
 -- 4) Permisos
 -- ----------------------------------------------------------------------------
-GRANT EXECUTE ON FUNCTION public.search_tools_by_embedding(vector, double precision, integer) TO anon, authenticated, service_role;
-GRANT EXECUTE ON FUNCTION public.match_recommend(vector, double precision, integer) TO anon, authenticated, service_role;
+-- OJO: la firma debe llevar `vector(1024)`, NO `vector`. En PostgreSQL son
+-- tipos distintos (vector sin typmod vs vector con typmod 1024) y el GRANT
+-- fallaría con "function does not exist" si se escribe mal.
+GRANT EXECUTE ON FUNCTION public.search_tools_by_embedding(vector(1024), double precision, integer) TO anon, authenticated, service_role;
+GRANT EXECUTE ON FUNCTION public.match_recommend(vector(1024), double precision, integer) TO anon, authenticated, service_role;
 
 -- ----------------------------------------------------------------------------
--- 5) VERIFICAR
+-- 5) DIAGNÓSTICO: imprime las funciones que quedan tras el DROP + CREATE
+--    (debe mostrar exactamente 1 de cada una, con vector(1024))
 -- ----------------------------------------------------------------------------
--- ¿Cuántos overloads quedan? Debe ser 1 de cada uno.
--- SELECT p.proname, pg_get_function_identity_arguments(p.oid) AS args,
---        pg_get_function_result(p.oid) AS returns
--- FROM pg_proc p JOIN pg_namespace n ON n.oid = p.pronamespace
--- WHERE n.nspname = 'public'
---   AND p.proname IN ('search_tools_by_embedding','match_recommend');
+SELECT
+    p.proname,
+    pg_get_function_identity_arguments(p.oid) AS args,
+    pg_get_function_result(p.oid) AS returns,
+    pg_get_functiondef(p.oid) AS definition
+FROM pg_proc p
+JOIN pg_namespace n ON n.oid = p.pronamespace
+WHERE n.nspname = 'public'
+  AND p.proname IN ('search_tools_by_embedding', 'match_recommend');
+
+-- ----------------------------------------------------------------------------
+-- 6) VERIFICAR
+-- ----------------------------------------------------------------------------
+-- ¿Cuántas fichas hay en total?
+-- SELECT count(*) FROM public.tools WHERE embedding IS NOT NULL;   -- 1935
 --
 -- ¿Devuelve las 15 mejores? (debe devolver 15 filas)
 -- SELECT * FROM public.search_tools_by_embedding(
 --   (SELECT embedding FROM public.tools WHERE embedding IS NOT NULL LIMIT 1),
 --   0.0, 15);
---
--- ¿Cuántas fichas hay en total?
--- SELECT count(*) FROM public.tools WHERE embedding IS NOT NULL;   -- 1935
