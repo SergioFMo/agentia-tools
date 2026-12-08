@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-12-07 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-12-08 10:03
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-12-07 — 10 tools
-   • Fortra (fortra)
-   • Foundational (foundational)
-   • Free AI (not a) Therapist (free-ai-not-a-therapist)
-   • Frontnow (frontnow)
-   • FumeDev (fumedev)
-   • FundGuard (fundguard)
-   • FuseBase AI (fusebase-ai)
-   • Fynk (fynk)
-   • G2Q Computing (g2q-computing)
-   • Galaxy Kids (galaxy-kids)
+📅 2026-12-08 — 10 tools
+   • Gan.ai (ganai)
+   • Gather AI (gather-ai)
+   • Gatik (gatik)
+   • Gatsbi (gatsbi)
+   • GC AI (gc-ai)
+   • GEES : Shaping a New All-in-one Design Era with AI (gees)
+   • Master the NEW Gemini Notebook (gemini-notebook)
+   • Geminus (geminus)
+   • 🔥🔥 genei in 2 minutes - 10x your research 🔥🔥 (genei)
+   • Generated Photos (generated-photos)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1906
+Total en BD: 1916
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
