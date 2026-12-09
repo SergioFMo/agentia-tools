@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-12-08 10:03
+ AGENTIA TOOLS — INFORME DIARIO: 2026-12-09 10:02
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-12-08 — 10 tools
-   • Gan.ai (ganai)
-   • Gather AI (gather-ai)
-   • Gatik (gatik)
-   • Gatsbi (gatsbi)
-   • GC AI (gc-ai)
-   • GEES : Shaping a New All-in-one Design Era with AI (gees)
-   • Master the NEW Gemini Notebook (gemini-notebook)
-   • Geminus (geminus)
-   • 🔥🔥 genei in 2 minutes - 10x your research 🔥🔥 (genei)
-   • Generated Photos (generated-photos)
+📅 2026-12-09 — 10 tools
+   • Alex (alex)
+   • Genhead (genhead)
+   • Geniea (geniea)
+   • Genie (genieio)
+   • Get100X (get100x)
+   • Introducing GGWP: The First AI Powered Anti-Toxicity Platform for Games (ggwp)
+   • Ginzi (ginzi)
+   • Gizzmo (gizzmo-ai)
+   • Gladia (gladia)
+   • Glasp App Review: PKM Web Clipper (glasp)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1916
+Total en BD: 1946
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
