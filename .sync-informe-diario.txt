@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-12-09 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-12-10 10:03
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-12-09 — 10 tools
-   • Alex (alex)
-   • Genhead (genhead)
-   • Geniea (geniea)
-   • Genie (genieio)
-   • Get100X (get100x)
-   • Introducing GGWP: The First AI Powered Anti-Toxicity Platform for Games (ggwp)
-   • Ginzi (ginzi)
-   • Gizzmo (gizzmo-ai)
-   • Gladia (gladia)
-   • Glasp App Review: PKM Web Clipper (glasp)
+📅 2026-12-10 — 10 tools
+   • Glass It Price Tracker (glass-it-price-tracker)
+   • Glia (glia)
+   • Goodcall (goodcall)
+   • GoodFriend AI (goodfriend-ai)
+   • Goodmeetings Product Hunt Intro Video (goodmeetings)
+   • Gooey.AI (gooeyai)
+   • Google Cloud Speech to Text (google-cloud-speech-to-text)
+   • Google Cloud Text-to-Speech (google-cloud-text-to-speech)
+   • Google SGE (google-sge)
+   • Google Veo (google-veo)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1946
+Total en BD: 1956
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
