@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-12-10 10:03
+ AGENTIA TOOLS — INFORME DIARIO: 2026-12-11 10:02
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-12-10 — 10 tools
-   • Glass It Price Tracker (glass-it-price-tracker)
-   • Glia (glia)
-   • Goodcall (goodcall)
-   • GoodFriend AI (goodfriend-ai)
-   • Goodmeetings Product Hunt Intro Video (goodmeetings)
-   • Gooey.AI (gooeyai)
-   • Google Cloud Speech to Text (google-cloud-speech-to-text)
-   • Google Cloud Text-to-Speech (google-cloud-text-to-speech)
-   • Google SGE (google-sge)
-   • Google Veo (google-veo)
+📅 2026-12-11 — 10 tools
+   • GoReply (goreply)
+   • Gorgias (gorgias)
+   • GoSearch | Search across work apps with multimodal-AI enterprise search (gosearch)
+   • GoZen Content AI (gozen-content-ai)
+   • GPT Mate (gpt-mate)
+   • GPT Stylist (gpt-stylist)
+   • GPTAgent (gptagent)
+   • GPTChat for Slack (gptchat-for-slack)
+   • GPTGO - Chrome Extension (gptgo-chrome)
+   • Gradient AI (gradient-ai)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1956
+Total en BD: 1966
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
