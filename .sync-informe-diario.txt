@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-12-11 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-12-12 10:02
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-12-11 — 10 tools
-   • GoReply (goreply)
-   • Gorgias (gorgias)
-   • GoSearch | Search across work apps with multimodal-AI enterprise search (gosearch)
-   • GoZen Content AI (gozen-content-ai)
-   • GPT Mate (gpt-mate)
-   • GPT Stylist (gpt-stylist)
-   • GPTAgent (gptagent)
-   • GPTChat for Slack (gptchat-for-slack)
-   • GPTGO - Chrome Extension (gptgo-chrome)
-   • Gradient AI (gradient-ai)
+📅 2026-12-12 — 10 tools
+   • ABC AI Agents (abc-ai-agents)
+   • Rendernet - Narrator Feature (affogato-ai)
+   • Gradient Labs (gradient-labs)
+   • Gridly (gridly)
+   • Gridspace (gridspace)
+   • Grok Bot (grok-bot)
+   • Grok Build (grok-build)
+   • Groq (groq)
+   • Guardrails (guardrails)
+   • HairstyleAI (hairstyleai)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1966
+Total en BD: 1976
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
