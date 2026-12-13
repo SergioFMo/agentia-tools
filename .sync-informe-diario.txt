@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-12-12 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-12-13 10:02
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-12-12 — 10 tools
-   • ABC AI Agents (abc-ai-agents)
-   • Rendernet - Narrator Feature (affogato-ai)
-   • Gradient Labs (gradient-labs)
-   • Gridly (gridly)
-   • Gridspace (gridspace)
-   • Grok Bot (grok-bot)
-   • Grok Build (grok-build)
-   • Groq (groq)
-   • Guardrails (guardrails)
-   • HairstyleAI (hairstyleai)
+📅 2026-12-13 — 10 tools
+   • Halcyon (halcyon)
+   • HappySRT (happysrt)
+   • Headshot Pro (headshot-pro)
+   • Health Harbor (health-harbor)
+   • Healthforce (healthforce)
+   • HealthSage AI (healthsage-ai)
+   • Hebbia (hebbia)
+   • Heex (heex)
+   • Helika (helika)
+   • Helper (helper)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1976
+Total en BD: 1986
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
