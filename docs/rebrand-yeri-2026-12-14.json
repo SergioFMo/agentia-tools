@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "fecha": "2026-12-14",
+    "origen": "Solicitud de rebrand por email de Yeri AI (xp@yeri.ai), verificada 2026-12-12",
+    "estado": "ACTUALIZADO (pendiente verificar SSR tras deploy)",
+    "verificacion_editorial": {
+      "reclamacion": "StableDiffusionWeb.com rebrandeó a Yeri AI el 2026-11-25 (Black Technology LTD, no afiliado a Stability AI); 301 permanente full-site",
+      "comprobaciones": {
+        "301_raiz": "https://stablediffusionweb.com/ → https://yeri.ai/ (HTTP/2 301, Cloudflare) — confirmado",
+        "301_path_profundo": "/pricing → yeri.ai/pricing (redirect 1:1 full-site, solo lo hace el dueño legítimo) — confirmado",
+        "whois_dominio_viejo": "creado 2022-09-13, NO caducado (pagado hasta 2027-09-13, updated 2026-08-14) → no es snipe",
+        "whois_dominio_nuevo": "yeri.ai creado 2026-04-19 (7 meses antes del anuncio) → rebrand planificado",
+        "registrar": "ambos Namecheap, certificados Let's Encrypt al uso → mismo equipo",
+        "pagina_rebrand": "https://yeri.ai/rebrand existe (es): mismo texto que el email, mismo equipo (Black Technology LTD), desmarque de Stability AI, xp@yeri.ai. Cloudflare bloquea curl → verificada con navegador real",
+        "wayback": "pre-rebrand SDW era 'Stable Diffusion Online' single-model; yeri.ai ya servía la plataforma multimodelo en abril-2026 → migración progresiva real",
+        "veredicto": "REBRAND LEGÍTIMO"
+      },
+      "discrepancias": []
+    },
+    "pendiente": [
+      "verificar ficha SSR en producción tras deploy (logo + contenido)",
+      "créditos Pro de prueba ofrecidos por Yeri: decisión de Sergio (no aceptados)"
+    ]
+  },
+  "tools": [
+    {
+      "slug": "stable-diffusion-web",
+      "name": "Yeri AI",
+      "nombre_anterior": "Stable Diffusion Web",
+      "website_url": "https://yeri.ai/",
+      "website_url_anterior": "https://stablediffusionweb.com",
+      "rebrand": {
+        "fecha_anuncio": "2026-11-25",
+        "operador": "Black Technology LTD",
+        "dominio_anterior_redirige": "HTTP 301 full-site 1:1",
+        "cuentas_y_creditos": "se mantienen sin cambios",
+        "oficial": "https://yeri.ai/rebrand",
+        "media_kit_logos": "https://yeri.ai/brand/yeri-s2/icon-512.png"
+      },
+      "logo_url": "/logos/stable-diffusion-web.png",
+      "logo_origen": "icon-512.png del media kit oficial, redimensionado a 128x128 (sips), slug conservado",
+      "category": "productivity",
+      "pricing_type": "freemium",
+      "api_available": false,
+      "support_spanish": true,
+      "verified": false,
+      "source_url": "https://www.futurepedia.io/tool/stable-diffusion-web",
+      "affiliate_url": null,
+      "embedding_model": "local/BAAI/bge-m3",
+      "cambio_aplicado": "name, website_url, tagline(_es), description(_es), long_description(_es), features(_es), pros(_es), cons(_es), use_cases(_es), target_audience(_es), best_for(_es,_agentia), support_spanish — contenido reescrito por Agentia (el producto cambió de herramienta SDXL única a estudio multimodelo con 20+ modelos de imagen y vídeo)"
+    }
+  ]
+}
