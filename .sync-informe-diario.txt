@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-12-13 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-12-14 10:03
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-12-13 — 10 tools
-   • Halcyon (halcyon)
-   • HappySRT (happysrt)
-   • Headshot Pro (headshot-pro)
-   • Health Harbor (health-harbor)
-   • Healthforce (healthforce)
-   • HealthSage AI (healthsage-ai)
-   • Hebbia (hebbia)
-   • Heex (heex)
-   • Helika (helika)
-   • Helper (helper)
+📅 2026-12-14 — 10 tools
+   • Google Flow Music (google-flow-music)
+   • Helpfull (helpfull)
+   • Hemingway Editor (hemingway-editor)
+   • HeroGuide (heroguide)
+   • Heyday (heyday)
+   • Hi3D (hi3d)
+   • Hidden Door Trailer (short version) (hidden-door)
+   • Highperformr.ai (highperformr-ai)
+   • Hilo (hilo)
+   • Introducing Hire Mia, Your New AI-Marketing Assistant (hire-mia)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 1986
+Total en BD: 1996
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
