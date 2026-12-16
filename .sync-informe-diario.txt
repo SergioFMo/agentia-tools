@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-12-15 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-12-16 10:02
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-12-15 — 10 tools
-   • Axel (axel)
-   • HireAra (hireara)
-   • HitPaw VikPea (hitpaw-vikpea)
-   • Holistic AI (holistic-ai)
-   • Homeworkify.im (homeworkify)
-   • Hona AI (hona-ai)
-   • HoppyCopy (hoppycopy)
-   • Horizon AI Template (horizon-ai-template)
-   • Huddles (huddles)
-   • Hugging Face (hugging-face)
+📅 2026-12-16 — 10 tools
+   • A first look at Microsoft’s new Bing, powered by upgraded ChatGPT AI (bing)
+   • Charismatic (charismatic)
+   • HuLoop Automation (huloop-automation)
+   • Humains (humains)
+   • Hybridity (hybridity)
+   • Hyperscience (hyperscience)
+   • Hyro (hyro)
+   • iApply (iapply)
+   • iAsk.AI (iaskai)
+   • IBM BPM (ibm-bpm)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 2006
+Total en BD: 2016
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
