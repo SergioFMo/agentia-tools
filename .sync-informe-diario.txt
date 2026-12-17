@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-12-16 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-12-17 10:02
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-12-16 — 10 tools
-   • A first look at Microsoft’s new Bing, powered by upgraded ChatGPT AI (bing)
-   • Charismatic (charismatic)
-   • HuLoop Automation (huloop-automation)
-   • Humains (humains)
-   • Hybridity (hybridity)
-   • Hyperscience (hyperscience)
-   • Hyro (hyro)
-   • iApply (iapply)
-   • iAsk.AI (iaskai)
-   • IBM BPM (ibm-bpm)
+📅 2026-12-17 — 10 tools
+   • AISquared (aisquared)
+   • Covalynt (covalynt)
+   • IBM Watson Studio (ibm-watson-studio)
+   • IBM watsonx (ibm-watsonx)
+   • iCustoms (icustoms)
+   • ✅Your Great Business Ideas Now Possible using IdeaBuddy 🔥 LIFETIMEDEAL !!! (ideabuddy)
+   • Ideamap (ideamap)
+   • Idesigns (idesigns)
+   • IDfy (idfy)
+   • IELTSWritingPro (ieltswritingpro)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 2016
+Total en BD: 2026
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
