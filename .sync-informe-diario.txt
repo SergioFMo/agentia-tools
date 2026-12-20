@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-12-19 10:03
+ AGENTIA TOOLS — INFORME DIARIO: 2026-12-20 10:02
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-12-19 — 10 tools
-   • Cotality (cotality)
-   • IFTTT (ifttt)
-   • Illumex (illumex)
-   • Imagen AI (imagen-ai-)
-   • Imagine (imagine)
-   • Imagine Anything (imagine-anything)
-   • ImagineArt (imagineart)
-   • Imbue: Building the future of AI (imbue)
-   • Immersive Fox (immersive-fox)
-   • Immunai (immunai)
+📅 2026-12-20 — 10 tools
+   • Impact AI (impact-ai)
+   • Impro (impro)
+   • Impulse AI (impulse-ai)
+   • In-House Health (in-house-health)
+   • Induced (induced)
+   • Infer (infer)
+   • Inference.ai (inference-ai)
+   • Infield (infield)
+   • Infinitus Systems (infinitus-systems)
+   • Inhabitr (inhabitr)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 2036
+Total en BD: 2046
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
