@@ -51,3 +51,4 @@ next-env.d.ts
 *.log
 .sync-report.json
 .sync-new-batch.json
+.open-next/
