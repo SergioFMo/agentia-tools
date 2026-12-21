@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-12-20 10:02
+ AGENTIA TOOLS — INFORME DIARIO: 2026-12-21 10:03
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-12-20 — 10 tools
-   • Impact AI (impact-ai)
-   • Impro (impro)
-   • Impulse AI (impulse-ai)
-   • In-House Health (in-house-health)
-   • Induced (induced)
-   • Infer (infer)
-   • Inference.ai (inference-ai)
-   • Infield (infield)
-   • Infinitus Systems (infinitus-systems)
-   • Inhabitr (inhabitr)
+📅 2026-12-21 — 10 tools
+   • InHEART (inheart)
+   • Inngest (inngest)
+   • InsightHealth (insighthealth)
+   • Inspera Originality (inspera-originality)
+   • InSummary (insummary)
+   • Integrately (integrately)
+   • IntellibizzAI (intellibizzai)
+   • IntelloSync (intellosync)
+   • Interloom (interloom)
+   • Interviewer.AI (interviewer-ai)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 2046
+Total en BD: 2056
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
