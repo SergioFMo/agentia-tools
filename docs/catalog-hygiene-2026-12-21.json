@@ -1,0 +1,126 @@
+{
+ "analized": 2056,
+ "candidates": [
+  {
+   "id": "1012b201-a189-4fe8-a473-2f53372cc0d5",
+   "slug": "elicit",
+   "name": "Write a Research Proposal in 2 Days with Elicit",
+   "source_url": "https://www.futurepedia.io/tool/elicit",
+   "strong": [],
+   "weak": [
+    "name-review",
+    "clickbait"
+   ]
+  },
+  {
+   "id": "101a5ba3-b366-414f-bcc8-a2f0ae07aae3",
+   "slug": "scalenut",
+   "name": "Scalenut Review: Most Powerful All In One AI Copywriter?! (+ Black Friday Deal🔥)",
+   "source_url": "https://www.futurepedia.io/tool/scalenut",
+   "strong": [],
+   "weak": [
+    "name-review",
+    "blackfriday",
+    "clickbait",
+    "emoji-deal",
+    "interrobang"
+   ]
+  },
+  {
+   "id": "2fb23802-1960-4b06-904b-6108350261b0",
+   "slug": "erasebg",
+   "name": "Best Background Remover Website - 3 Tools Tested",
+   "source_url": "https://www.futurepedia.io/tool/erasebg",
+   "strong": [
+    "youtube-url"
+   ],
+   "weak": []
+  },
+  {
+   "id": "4c5d8a18-4574-43e3-a5d6-7e54b769beaf",
+   "slug": "ctrify",
+   "name": "CTRify Review ❇️ The Ultimate AI SEO Software [Secret Lifetime Deal]",
+   "source_url": "https://www.futurepedia.io/tool/ctrify",
+   "strong": [],
+   "weak": [
+    "name-review",
+    "clickbait",
+    "emoji-deal"
+   ]
+  },
+  {
+   "id": "8d6b8ca9-d50d-42d8-aba4-d674d512f4e3",
+   "slug": "claude-code",
+   "name": "Claude Chat vs Cowork vs Code: Which One Should You Use?",
+   "source_url": "https://www.futurepedia.io/tool/claude-code",
+   "strong": [
+    "desc-chapters"
+   ],
+   "weak": [
+    "name-vs",
+    "duration",
+    "clickbait"
+   ]
+  },
+  {
+   "id": "99b3d3a8-d6c2-4ad9-9546-98537a0596a4",
+   "slug": "brand",
+   "name": "How can Brand24 protect your business reputation?",
+   "source_url": "https://www.futurepedia.io/tool/brand",
+   "strong": [
+    "youtube-url"
+   ],
+   "weak": [
+    "clickbait"
+   ]
+  },
+  {
+   "id": "bd6430bc-a7d4-40d5-9d47-8e1e087458a0",
+   "slug": "copysmith",
+   "name": "Copysmith AI Review: Full Demo and Tutorial",
+   "source_url": "https://www.futurepedia.io/tool/copysmith",
+   "strong": [],
+   "weak": [
+    "name-review",
+    "clickbait"
+   ]
+  },
+  {
+   "id": "ccee7713-887d-485f-a5c6-491bb9335d45",
+   "slug": "anyword",
+   "name": "Anyword Review: AI Content Demo and Copywriting Tutorial",
+   "source_url": "https://www.futurepedia.io/tool/anyword",
+   "strong": [],
+   "weak": [
+    "name-review",
+    "clickbait"
+   ]
+  },
+  {
+   "id": "da9784f9-c9fa-47ad-90c9-7212596e9c0c",
+   "slug": "ideabuddy",
+   "name": "✅Your Great Business Ideas Now Possible using IdeaBuddy 🔥 LIFETIMEDEAL !!!",
+   "source_url": "https://www.futurepedia.io/tool/ideabuddy",
+   "strong": [
+    "youtube-url"
+   ],
+   "weak": [
+    "emoji-deal"
+   ]
+  },
+  {
+   "id": "e75641e4-e99f-4898-8c18-90be6207fab8",
+   "slug": "claude-cowork",
+   "name": "Claude Chat vs Cowork vs Code: Which One Should You Use?",
+   "source_url": "https://www.futurepedia.io/tool/claude-cowork",
+   "strong": [
+    "desc-chapters"
+   ],
+   "weak": [
+    "name-vs",
+    "duration",
+    "clickbait"
+   ]
+  }
+ ]
+}
