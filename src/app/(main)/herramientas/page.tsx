@@ -25,23 +25,20 @@ async function getTools() {
     process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
   );
 
-  const { data: batch1 } = await supabase
-    .from('tools')
-    .select(TOOL_COLUMNS)
-    .order('is_featured', { ascending: false })
-    .order('avg_rating', { ascending: false })
-    .range(0, 999);
+  let tools: any[] = [];
+  const BATCH = 1000;
+  const MAX_BATCHES = 10; // seguridad: hasta 10.000 tools
 
-  let tools: any[] = batch1 || [];
-
-  if (tools.length >= 1000) {
-    const { data: batch2 } = await supabase
+  for (let i = 0; i < MAX_BATCHES; i++) {
+    const { data: batch } = await supabase
       .from('tools')
       .select(TOOL_COLUMNS)
       .order('is_featured', { ascending: false })
       .order('avg_rating', { ascending: false })
-      .range(1000, 1999);
-    if (batch2) tools = [...tools, ...batch2];
+      .range(i * BATCH, (i + 1) * BATCH - 1);
+    if (!batch || batch.length === 0) break;
+    tools = [...tools, ...batch];
+    if (batch.length < BATCH) break; // lote parcial: fin del catálogo
   }
 
   return tools;
