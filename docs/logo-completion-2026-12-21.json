@@ -10,11 +10,13 @@
  ],
  "completados_favicon": [
   "hilo",
-  "health-harbor"
+  "health-harbor",
+  "ginzi",
+  "hitpaw-vikpea",
+  "gridspace"
  ],
  "fallidos": [
   "gradient-labs",
-  "ginzi",
   "highperformr-ai",
   "inhabitr",
   "gradient-ai",
@@ -25,8 +27,6 @@
   "infinitus-systems",
   "iapply",
   "horizon-ai-template",
-  "hitpaw-vikpea",
-  "gridspace",
   "intellibizzai"
  ]
 }
