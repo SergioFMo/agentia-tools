@@ -1,0 +1,32 @@
+{
+ "completados_cdn": [
+  "homeworkify",
+  "hyperscience",
+  "hebbia",
+  "imagine-anything",
+  "illumex",
+  "gptchat-for-slack",
+  "idesigns"
+ ],
+ "completados_favicon": [
+  "hilo",
+  "health-harbor"
+ ],
+ "fallidos": [
+  "gradient-labs",
+  "ginzi",
+  "highperformr-ai",
+  "inhabitr",
+  "gradient-ai",
+  "heyday",
+  "induced",
+  "gizzmo-ai",
+  "halcyon",
+  "infinitus-systems",
+  "iapply",
+  "horizon-ai-template",
+  "hitpaw-vikpea",
+  "gridspace",
+  "intellibizzai"
+ ]
+}
