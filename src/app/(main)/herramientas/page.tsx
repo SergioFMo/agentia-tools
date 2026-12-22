@@ -1,5 +1,4 @@
 import { createClient } from '@supabase/supabase-js';
-import Link from 'next/link';
 import { cookies } from 'next/headers';
 import FilterBar from './filter-bar';
 import ToolList from './tool-list';
@@ -7,6 +6,20 @@ import ToolList from './tool-list';
 export const dynamic = 'force-dynamic';
 
 const TOOL_COLUMNS = 'id,slug,name,tagline,tagline_es,logo_url,pricing_type,upvotes,is_featured,category';
+
+/** Row shape returned by the `TOOL_COLUMNS` projection above. */
+interface ListingTool {
+  id: string;
+  slug: string;
+  name: string;
+  tagline: string | null;
+  tagline_es: string | null;
+  logo_url: string | null;
+  pricing_type: string;
+  upvotes: number | null;
+  is_featured: boolean | null;
+  category: string | null;
+}
 
 async function getLocale(): Promise<'es' | 'en'> {
   try {
@@ -25,7 +38,7 @@ async function getTools() {
     process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
   );
 
-  let tools: any[] = [];
+  let tools: ListingTool[] = [];
   const BATCH = 1000;
   const MAX_BATCHES = 10; // seguridad: hasta 10.000 tools
 
@@ -35,6 +48,11 @@ async function getTools() {
       .select(TOOL_COLUMNS)
       .order('is_featured', { ascending: false })
       .order('avg_rating', { ascending: false })
+      // `id` is the primary key and therefore unique: adding it as the final
+      // sort key makes the ordering *total*, so a row cannot change position
+      // between two pages. Without it, rows sharing the same rating were
+      // returned twice and others were skipped entirely.
+      .order('id', { ascending: true })
       .range(i * BATCH, (i + 1) * BATCH - 1);
     if (!batch || batch.length === 0) break;
     tools = [...tools, ...batch];
@@ -44,7 +62,7 @@ async function getTools() {
   return tools;
 }
 
-function sortTools(tools: any[], sortBy: string) {
+function sortTools(tools: ListingTool[], sortBy: string) {
   if (sortBy === 'rating') {
     return [...tools].sort((a, b) => (b.upvotes ?? 0) - (a.upvotes ?? 0));
   }
@@ -75,19 +93,6 @@ export default async function HerramientasPage({
     noResults: isEs ? 'No se encontraron herramientas.' : 'No tools found.',
   };
 
-  // Etiquetas de pricing según idioma
-  const pricingLabel = (p: string) => {
-    const map: Record<string, [string, string]> = {
-      free: ['Gratis', 'Free'],
-      freemium: ['Freemium', 'Freemium'],
-      paid: ['De pago', 'Paid'],
-      contact: ['Consultar', 'Contact'],
-      'open-source': ['Código abierto', 'Open Source'],
-    };
-    const pair = map[p];
-    return pair ? (isEs ? pair[0] : pair[1]) : p;
-  };
-
   // Filter server-side
   let filtered = tools;
 
@@ -96,7 +101,7 @@ export default async function HerramientasPage({
     filtered = filtered.filter(
       (t) =>
         t.name.toLowerCase().includes(lower) ||
-        (t.tagline_es || t.tagline).toLowerCase().includes(lower) ||
+        (t.tagline_es || t.tagline || '').toLowerCase().includes(lower) ||
         (t.tagline || '').toLowerCase().includes(lower)
     );
   }

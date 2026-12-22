@@ -2,6 +2,9 @@ import { NextRequest, NextResponse } from 'next/server';
 import { createClient } from '@supabase/supabase-js';
 import * as fs from 'fs';
 import * as path from 'path';
+import https from 'https';
+import type { IncomingMessage } from 'http';
+import type { ToolRecord, ScoredTool } from '@/lib/types/tools';
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL!,
@@ -33,128 +36,21 @@ function getOpenRouterKey(): string | null {
 }
 
 // Z.ai Configuration (for re-ranking AND translation)
-const Z_AI_API_KEY = process.env.Z_AI_API_KEY || '***REMOVED***';
+//
+// The key is read from the environment ONLY. It used to have a hardcoded
+// fallback literal, which meant the secret was committed to git and shipped
+// to the public mirror's history. Never inline a credential here again:
+// if `Z_AI_API_KEY` is missing, the re-ranker simply degrades to the raw
+// vector ranking, which is a better outcome than leaking a key.
+const Z_AI_API_KEY = process.env.Z_AI_API_KEY || '';
 const Z_AI_ENDPOINT = 'https://api.z.ai/api/paas/v4/chat/completions';
 const Z_AI_MODEL = 'glm-4.7-flash';
-
-/**
- * Translate text to target locale using Z.ai
- * Used as fallback when description_es / features_es are empty in DB
- */
-async function translateWithZai(text: string, targetLocale: string): Promise<string> {
-  if (!text || text.trim().length === 0) return text;
-  if (targetLocale !== 'es') return text; // Only translate TO Spanish
-
-  const systemPrompt = 'Traduce el siguiente texto al español de forma natural y profesional. Solo devuelve la traducción, sin explicaciones ni comentarios.';
-  const userPrompt = `Traduce este texto al español:\n\n${text}`;
-
-  return new Promise((resolve) => {
-    const data = JSON.stringify({
-      model: Z_AI_MODEL,
-      messages: [
-        { role: 'system', content: systemPrompt },
-        { role: 'user', content: userPrompt }
-      ],
-      temperature: 0.3,
-      max_tokens: 2048
-    });
-
-    const options = {
-      hostname: 'api.z.ai',
-      port: 443,
-      path: Z_AI_ENDPOINT.replace('https://api.z.ai', ''),
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'Authorization': `Bearer ${Z_AI_API_KEY}`,
-        'Content-Length': Buffer.byteLength(data)
-      }
-    };
-
-    const req = require('https').request(options, (res: any) => {
-      let body = '';
-      res.on('data', (chunk: any) => body += chunk);
-      res.on('end', () => {
-        try {
-          const response = JSON.parse(body);
-          const translation = response.choices?.[0]?.message?.content?.trim() || text;
-          resolve(translation);
-        } catch {
-          resolve(text); // Keep original on error
-        }
-      });
-    });
-
-    req.on('error', () => resolve(text));
-    req.write(data);
-    req.end();
-  });
-}
-
-/**
- * Translate array of strings (features, pros, cons, use_cases) to Spanish
- */
-async function translateArrayWithZai(items: string[], targetLocale: string): Promise<string[]> {
-  if (!items || items.length === 0) return items;
-  if (targetLocale !== 'es') return items;
-
-  const systemPrompt = 'Traduce cada línea al español. Devuelve SOLO las traducciones, una por línea, sin números ni explicaciones.';
-  const input = items.join('\n');
-
-  return new Promise((resolve) => {
-    const data = JSON.stringify({
-      model: Z_AI_MODEL,
-      messages: [
-        { role: 'system', content: systemPrompt },
-        { role: 'user', content: `Traduce estas ${items.length} líneas al español:\n${input}` }
-      ],
-      temperature: 0.3,
-      max_tokens: 2048
-    });
-
-    const options = {
-      hostname: 'api.z.ai',
-      port: 443,
-      path: Z_AI_ENDPOINT.replace('https://api.z.ai', ''),
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'Authorization': `Bearer ${Z_AI_API_KEY}`,
-        'Content-Length': Buffer.byteLength(data)
-      }
-    };
-
-    const req = require('https').request(options, (res: any) => {
-      let body = '';
-      res.on('data', (chunk: any) => body += chunk);
-      res.on('end', () => {
-        try {
-          const response = JSON.parse(body);
-          const translations = response.choices?.[0]?.message?.content?.trim() || input;
-          const lines = translations.split('\n').filter((l: string) => l.trim().length > 0);
-          // Ensure we return same count
-          if (lines.length >= items.length) {
-            resolve(lines.slice(0, items.length));
-          } else {
-            resolve([...lines, ...items.slice(lines.length)]);
-          }
-        } catch {
-          resolve(items);
-        }
-      });
-    });
-
-    req.on('error', () => resolve(items));
-    req.write(data);
-    req.end();
-  });
-}
 
 /**
  * Re-rank results using Z.ai chat model
  * Takes vector search results and re-orders by relevance using LLM
  */
-async function rerankWithZai(query: string, results: any[], locale: string): Promise<any[]> {
+async function rerankWithZai(query: string, results: ToolRecord[], locale: string): Promise<ToolRecord[]> {
   if (results.length === 0) return results;
 
   const topResults = results.slice(0, 10); // Re-rank top 10 max
@@ -192,9 +88,9 @@ async function rerankWithZai(query: string, results: any[], locale: string): Pro
       }
     };
 
-    const req = require('https').request(options, (res: any) => {
+    const req = https.request(options, (res: IncomingMessage) => {
       let body = '';
-      res.on('data', (chunk: any) => body += chunk);
+      res.on('data', (chunk: Buffer | string) => { body += chunk; });
       res.on('end', () => {
         try {
           const response = JSON.parse(body);
@@ -205,7 +101,7 @@ async function rerankWithZai(query: string, results: any[], locale: string): Pro
           if (rankedOrder.length > 0) {
             const reranked = rankedOrder.map((idx: number) => topResults[idx]).filter(Boolean);
             // Add remaining results that weren't in the ranking
-            const rankedIds = new Set(reranked.map((r: any) => r.id));
+            const rankedIds = new Set(reranked.map((r: ToolRecord) => r.id));
             const remaining = topResults.filter(r => !rankedIds.has(r.id));
             resolve([...reranked, ...remaining]);
           } else {
@@ -233,6 +129,8 @@ const EMBEDDING_MODEL = 'qwen/qwen3-embedding-8b';
 const EMBEDDING_API_BASE = process.env.EMBEDDING_API_BASE_URL || '';
 const EMBEDDING_API_KEY = process.env.EMBEDDING_API_KEY || '';
 const EMBEDDING_API_MODEL = process.env.EMBEDDING_API_MODEL || 'BAAI/bge-m3';
+/** Dimension of the stored vectors — the hard contract with the catalogue. */
+const EMBEDDING_DIMENSIONS = 1024;
 
 // =====================================================
 // RATE LIMITING (Fase 1.D)
@@ -268,14 +166,16 @@ async function retry<T>(fn: () => Promise<T>, opts: RetryOptions = {}): Promise<
   const maxAttempts = opts.maxAttempts ?? 3;
   const baseDelay = opts.baseDelayMs ?? 500;
   const maxDelay = opts.maxDelayMs ?? 5000;
-  let lastError: any;
+  let lastError: unknown;
   for (let attempt = 1; attempt <= maxAttempts; attempt++) {
     try {
       return await fn();
-    } catch (e: any) {
+    } catch (e: unknown) {
       lastError = e;
-      const transient = e.code === 'ECONNRESET' || e.code === 'ETIMEDOUT' ||
-                       /Missing Authentication|401|429|5\d\d/.test(e.message || '');
+      const errCode = (e as NodeJS.ErrnoException | undefined)?.code;
+      const errMessage = e instanceof Error ? e.message : '';
+      const transient = errCode === 'ECONNRESET' || errCode === 'ETIMEDOUT' ||
+                       /Missing Authentication|401|429|5\d\d/.test(errMessage);
       if (!transient || attempt === maxAttempts) throw e;
       // Exponential backoff con jitter
       const delay = Math.min(maxDelay, baseDelay * Math.pow(2, attempt - 1)) + Math.random() * 200;
@@ -325,7 +225,7 @@ function setCachedEmbedding(query: string, locale: string, emb: number[]): void 
 // Cache full response (query, locale, limit) → {tools, searchMethod}
 // TTL = 5 minutos. Mismo query → mismo resultado en ese intervalo.
 const RESPONSE_CACHE_TTL_MS = 5 * 60 * 1000;
-type CachedResponse = { tools: any[]; count: number; searchMethod: 'vector' | 'text'; ts: number };
+type CachedResponse = { tools: ScoredTool[]; count: number; searchMethod: 'vector' | 'text'; ts: number };
 const responseCache = new Map<string, CachedResponse>();
 
 function getCachedResponse(query: string, locale: string, limit: number): CachedResponse | null {
@@ -349,7 +249,7 @@ function setCachedResponse(query: string, locale: string, limit: number, value: 
  * Algunos tools tienen features_es como JSON stringificado por bugs del script
  * de traducción masiva. Normaliza a array de strings.
  */
-function toArr(v: any): string[] {
+function toArr(v: unknown): string[] {
   if (Array.isArray(v)) return v.filter(x => typeof x === 'string');
   if (v == null) return [];
   if (typeof v === 'string') {
@@ -504,7 +404,7 @@ async function fallbackVectorSearch(queryEmbedding: number[], matchCount: number
     const PAGE = 500;
     const MAX_PAGES = 4;          // 2.000 fichas como máximo
     const DEADLINE_MS = 8000;     // corte de seguridad: mejor una búsqueda
-    const rows: any[] = [];       // parcial que texto que un 504
+    const rows: ToolRecord[] = []; // parcial que texto que un 504
     const t0 = Date.now();
 
     for (let start = 0; start < MAX_PAGES * PAGE; start += PAGE) {
@@ -551,8 +451,8 @@ async function fallbackVectorSearch(queryEmbedding: number[], matchCount: number
 
     scored.sort((a, b) => b.similarity - a.similarity);
     return scored.slice(0, matchCount);
-  } catch (e: any) {
-    console.error('[recommend] fallback vector search exception:', e?.message);
+  } catch (e: unknown) {
+    console.error('[recommend] fallback vector search exception:', e instanceof Error ? e.message : e);
     return [];
   }
 }
@@ -569,7 +469,7 @@ function generateEmbeddingRaw(text: string): Promise<number[]> {
         dimensions: 1024
       });
       const localUrl = `${EMBEDDING_API_BASE.replace(/\/$/, '')}/api/v1/embeddings`;
-      const localReq = require('https').request(localUrl, {
+      const localReq = https.request(localUrl, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -580,9 +480,9 @@ function generateEmbeddingRaw(text: string): Promise<number[]> {
           'Content-Length': Buffer.byteLength(localPayload),
           ...(EMBEDDING_API_KEY ? { 'Authorization': `Bearer ${EMBEDDING_API_KEY}` } : {})
         }
-      }, (res: any) => {
+      }, (res: IncomingMessage) => {
         let body = '';
-        res.on('data', (c: any) => body += c);
+        res.on('data', (c: Buffer | string) => { body += c; });
         res.on('end', () => {
           try {
             const parsed = JSON.parse(body);
@@ -591,10 +491,27 @@ function generateEmbeddingRaw(text: string): Promise<number[]> {
               reject(new Error(parsed.error.message || 'local embedding failed'));
             } else {
               const emb = parsed.data?.[0]?.embedding;
-              if (!emb) reject(new Error('No embedding in local response'));
-              else resolve(emb.length === 1024 ? emb : emb.slice(0, 1024));
+              if (!emb) {
+                reject(new Error('No embedding in local response'));
+                return;
+              }
+              // The dimension is a hard contract: the stored vectors are
+              // 1024-dim, so a vector of any other size cannot be compared
+              // against them. `slice` used to silently accept a shorter
+              // vector (e.g. 768 dims) and produce a meaningless cosine
+              // similarity — reject it and let the caller fall back to the
+              // next provider instead.
+              if (!Array.isArray(emb) || emb.length !== EMBEDDING_DIMENSIONS) {
+                reject(
+                  new Error(
+                    `Invalid embedding dimension: expected ${EMBEDDING_DIMENSIONS}, got ${Array.isArray(emb) ? emb.length : typeof emb}`
+                  )
+                );
+                return;
+              }
+              resolve(emb as number[]);
             }
-          } catch (e) {
+          } catch {
             reject(new Error(`Failed to parse local response: ${body.slice(0, 200)}`));
           }
         });
@@ -631,19 +548,22 @@ function generateEmbeddingRaw(text: string): Promise<number[]> {
       }
     };
 
-    const req = require('https').request(options, (res: any) => {
+    const req = https.request(options, (res: IncomingMessage) => {
       let body = '';
-      res.on('data', (chunk: any) => body += chunk);
+      res.on('data', (chunk: Buffer | string) => { body += chunk; });
       res.on('end', () => {
         try {
           const response = JSON.parse(body);
           if (response.error) reject(new Error(response.error.message));
           else {
             const emb = response.data[0].embedding;
-            // Truncate to 1024 (Qwen returns 4096 but DB is vector(1024))
+            // Qwen3-Embedding is trained with Matryoshka Representation
+            // Learning, so truncating to the first 1,024 dimensions yields a
+            // valid embedding of that size — unlike BGE-M3, where the local
+            // branch rejects a mismatched dimension instead of truncating.
             resolve(emb.length === 1024 ? emb : emb.slice(0, 1024));
           }
-        } catch (e) {
+        } catch {
           reject(new Error(`Failed to parse response: ${body.slice(0, 200)}`));
         }
       });
@@ -674,7 +594,7 @@ async function generateEmbedding(text: string, locale = 'es'): Promise<number[]>
  * Advanced text-based search with language detection and Spanish->English mapping.
  * Used when embeddings are not available or as fallback.
  */
-async function textSearch(query: string, limit: number, locale: string): Promise<{ tools: any[]; method: 'text' }> {
+async function textSearch(query: string, limit: number, locale: string): Promise<{ tools: ScoredTool[]; method: 'text' }> {
   // Normalize and clean the query
   const normalizedQuery = normalizeQuery(query);
   const queryIsSpanish = isSpanishQuery(query);
@@ -757,7 +677,7 @@ async function textSearch(query: string, limit: number, locale: string): Promise
 /**
  * Advanced scoring with language-aware field weighting
  */
-function advancedScoreTools(tools: any[], originalQuery: string, normalizedQuery: string, isSpanish: boolean, englishMappings: string[]) {
+function advancedScoreTools(tools: ToolRecord[], originalQuery: string, normalizedQuery: string, isSpanish: boolean, englishMappings: string[]) {
   // Get search terms from original query
   const searchTerms = originalQuery.toLowerCase().split(/\s+/).filter(w => w.length > 2);
   const normalizedTerms = normalizedQuery.split(/\s+/).filter(w => w.length > 2);
@@ -792,7 +712,7 @@ function advancedScoreTools(tools: any[], originalQuery: string, normalizedQuery
   };
 
   const lowerQ = originalQuery.toLowerCase();
-  const pricingIntent = Object.entries(QUERY_INTENT_PRICING).find(([_, kws]) => kws.some(k => lowerQ.includes(k)))?.[0];
+  const pricingIntent = Object.entries(QUERY_INTENT_PRICING).find(([, kws]) => kws.some(k => lowerQ.includes(k)))?.[0];
   const categoryIntents: string[] = [];
   for (const [cat, kws] of Object.entries(QUERY_INTENT_CATEGORY)) {
     if (kws.some(k => lowerQ.includes(k))) categoryIntents.push(cat);
@@ -802,7 +722,7 @@ function advancedScoreTools(tools: any[], originalQuery: string, normalizedQuery
   const GENERIC_TAGLINE_PATTERNS = /^(text generation with ai|image creation with ai|video production with ai|intelligent chatbots with ai|creative design with ai|ai[-\s]powered)/i;
 
   return tools.map(tool => {
-    const name = tool.name.toLowerCase();
+    const name = (tool.name || '').toLowerCase();
     const tagline = (tool.tagline || '').toLowerCase();
     const taglineOriginal = (tool.tagline || '');
     const description = (tool.description || '').toLowerCase();
@@ -863,8 +783,9 @@ function advancedScoreTools(tools: any[], originalQuery: string, normalizedQuery
 
     // Featured and rating bonuses
     if (tool.is_featured) score += 8;
-    if (tool.avg_rating >= 4.5) score += 5;
-    else if (tool.avg_rating >= 4.0) score += 2;
+    const rating = tool.avg_rating ?? 0;
+    if (rating >= 4.5) score += 5;
+    else if (rating >= 4.0) score += 2;
 
     // Penalty for tools with placeholder/garbage descriptions
     if (descriptionAgentia.startsWith('placeholder') || descriptionAgentia.includes('undefined')) {
@@ -879,7 +800,7 @@ function advancedScoreTools(tools: any[], originalQuery: string, normalizedQuery
   });
 }
 
-function looksLikeRealSpanish(text: string) {
+function looksLikeRealSpanish(text: string | null | undefined) {
   if (!text || typeof text !== 'string') return false;
   const trimmed = text.trim();
   // Must have accents and not be English-garbled
@@ -893,7 +814,7 @@ function looksLikeRealSpanish(text: string) {
  * Fase 3.A: Genera razones legibles por las que un tool fue recomendado.
  * Devuelve 1-3 razones cortas que el frontend puede mostrar al usuario.
  */
-function generateMatchReasons(tool: any, isVector: boolean, score: number, locale: string): string[] {
+function generateMatchReasons(tool: ToolRecord, isVector: boolean, score: number, locale: string): string[] {
   const reasons: string[] = [];
   const isEs = locale === 'es';
 
@@ -951,12 +872,12 @@ function generateMatchReasons(tool: any, isVector: boolean, score: number, local
   return reasons.slice(0, 3);
 }
 
-function formatTool({ tool, score, maxScore = 100, matchReasons }: { tool: any; score: number; maxScore?: number; matchReasons?: string[] }, locale: string) {
+function formatTool({ tool, score, maxScore = 100, matchReasons }: { tool: ToolRecord; score: number; maxScore?: number; matchReasons?: string[] }, locale: string) {
   const isSpanish = locale === 'es';
 
   // For Spanish: use description_es ONLY if it has real Spanish (accents + no EN patterns)
   // Otherwise fall back to description_agentia (clean AI-generated EN descriptions)
-  const getDescription = (t: any) => {
+  const getDescription = (t: ToolRecord) => {
     if (isSpanish) {
       if (looksLikeRealSpanish(t.description_es)) return t.description_es;
       return t.description_agentia || t.description || '';
@@ -965,7 +886,7 @@ function formatTool({ tool, score, maxScore = 100, matchReasons }: { tool: any; 
   };
   // Helper: defensiva contra campos que llegan como string en lugar de array.
   // Usa la función `toArr` del módulo (definida arriba).
-  const getFeatures = (t: any): string[] => {
+  const getFeatures = (t: ToolRecord): string[] => {
     if (isSpanish) {
       const esFeatures = toArr(t.features_es);
       if (esFeatures.length > 0 && looksLikeRealSpanish(esFeatures.join(' '))) {
@@ -975,7 +896,7 @@ function formatTool({ tool, score, maxScore = 100, matchReasons }: { tool: any; 
     }
     return toArr(t.features_agentia || t.features);
   };
-  const getPros = (t: any) => {
+  const getPros = (t: ToolRecord) => {
     if (isSpanish) {
       const esPros = toArr(t.pros_es);
       if (esPros.length > 0 && looksLikeRealSpanish(esPros.join(' '))) return esPros;
@@ -983,7 +904,7 @@ function formatTool({ tool, score, maxScore = 100, matchReasons }: { tool: any; 
     }
     return toArr(t.pros_agentia || t.pros);
   };
-  const getCons = (t: any) => {
+  const getCons = (t: ToolRecord) => {
     if (isSpanish) {
       const esCons = toArr(t.cons_es);
       if (esCons.length > 0 && looksLikeRealSpanish(esCons.join(' '))) return esCons;
@@ -991,7 +912,7 @@ function formatTool({ tool, score, maxScore = 100, matchReasons }: { tool: any; 
     }
     return toArr(t.cons_agentia || t.cons);
   };
-  const getTagline = (t: any) => {
+  const getTagline = (t: ToolRecord) => {
     if (isSpanish) {
       if (looksLikeRealSpanish(t.tagline_es || '')) return t.tagline_es;
       return t.tagline || t.name;
@@ -999,7 +920,7 @@ function formatTool({ tool, score, maxScore = 100, matchReasons }: { tool: any; 
     return t.tagline || t.name;
   };
 
-  const getBestFor = (t: any) => {
+  const getBestFor = (t: ToolRecord) => {
     if (isSpanish) {
       if (looksLikeRealSpanish(t.best_for_es || '')) return t.best_for_es;
       if (looksLikeRealSpanish(t.best_for_agentia || '')) return t.best_for_agentia;
@@ -1090,7 +1011,7 @@ export async function POST(request: NextRequest) {
       });
     }
 
-    let searchResults: any[] = [];
+    let searchResults: ToolRecord[] = [];
     let searchMethod: 'vector' | 'text' = 'vector';
 
     // 4. Try vector search si hay key O servicio local de embeddings
@@ -1108,7 +1029,7 @@ export async function POST(request: NextRequest) {
           p_match_count: Math.max(limit * 3, 15)
         });
 
-        let matchedTools: any[] | null = (tools as any[]) || null;
+        let matchedTools: ToolRecord[] | null = (tools as unknown as ToolRecord[]) || null;
         let rpcSource = error ? 'fallback' : 'rpc';
         let rpcError = error ? error.message : null;
 
@@ -1118,7 +1039,7 @@ export async function POST(request: NextRequest) {
         if (!error && matchedTools && matchedTools.length < Math.max(3, limit)) {
           const fb = await fallbackVectorSearch(queryEmbedding, limit);
           if (fb && fb.length > matchedTools.length) {
-            matchedTools = fb as any[];
+            matchedTools = fb as unknown as ToolRecord[];
             rpcSource = 'rpc+fallback';
             rpcError = null;
           }
@@ -1135,9 +1056,9 @@ export async function POST(request: NextRequest) {
             match_count: Math.max(limit * 3, 15)
           });
           if (!legacy.error && legacy.data && legacy.data.length > 0) {
-            matchedTools = legacy.data as any[];
-            (rpcSource as any) = 'rpc';
-            (rpcError as any) = null;
+            matchedTools = legacy.data as unknown as ToolRecord[];
+            rpcSource = 'rpc';
+            rpcError = null;
           }
         }
 
@@ -1152,13 +1073,13 @@ export async function POST(request: NextRequest) {
 
         // Diagnóstico: permite ver en producción con qué vector y contra qué
         // fuente se calcularon los resultados.
-        (globalThis as any).__vecDebug = {
+        (globalThis as unknown as { __vecDebug?: unknown }).__vecDebug = {
           source: rpcSource,
           rpcError,
           dims: queryEmbedding?.length ?? 0,
-          first3: Array.isArray(queryEmbedding) ? queryEmbedding.slice(0, 3).map((x: any) => Number(x?.toFixed?.(5) ?? x)) : null,
+          first3: Array.isArray(queryEmbedding) ? queryEmbedding.slice(0, 3).map((x: number) => Number(x?.toFixed?.(5) ?? x)) : null,
           matched: matchedTools?.length ?? 0,
-          sims: (matchedTools || []).slice(0, 5).map((t: any) => Number(Number(t?.similarity ?? 0).toFixed(4)))
+          sims: (matchedTools || []).slice(0, 5).map((t: ToolRecord) => Number(Number(t?.similarity ?? 0).toFixed(4)))
         };
         if (matchedTools && matchedTools.length > 0) {
           const toolIds = matchedTools.map((t: { id: string }) => t.id);
@@ -1178,7 +1099,7 @@ export async function POST(request: NextRequest) {
             `)
             .in('id', toolIds);
 
-          searchResults = toolIds.map((id: string) => {
+          searchResults = toolIds.map((id: string): ToolRecord | null => {
             // Use `matchedTools` (RPC result OR in-process fallback) so the
             // similarity is not silently 0 when the RPC is unavailable.
             const similarity = matchedTools?.find((t: { id: string }) => t.id === id)?.similarity || 0;
@@ -1191,7 +1112,7 @@ export async function POST(request: NextRequest) {
               maxScore: 1,
               matchReasons: generateMatchReasons(tool, true, similarity, locale)
             }, locale);
-          }).filter(Boolean);
+          }).filter((t): t is ToolRecord => t !== null);
           searchMethod = 'vector';
 
           // Re-rank top results with Z.ai
@@ -1199,13 +1120,14 @@ export async function POST(request: NextRequest) {
             try {
               const reranked = await rerankWithZai(query, searchResults, locale);
               searchResults = reranked;
-            } catch (e) {
-              // Z.ai fallback silencioso
+            } catch {
+              // Z.ai fallback silencioso: se conserva el ranking vectorial.
             }
           }
         }
-      } catch (vectorError: any) {
-        logError = `vector: ${vectorError.message}`;
+      } catch (vectorError: unknown) {
+        const vectorErrorMessage = vectorError instanceof Error ? vectorError.message : String(vectorError);
+        logError = `vector: ${vectorErrorMessage}`;
         // Vector search failed, will fall back to text
       }
     }
@@ -1244,15 +1166,16 @@ export async function POST(request: NextRequest) {
       query,
       searchMethod,
       // Diagnóstico opt-in: ?debug=1
-      ...(body.debug ? { debug: (globalThis as any).__vecDebug ?? null } : {})
+      ...(body.debug ? { debug: (globalThis as unknown as { __vecDebug?: unknown }).__vecDebug ?? null } : {})
     });
 
-  } catch (err: any) {
+  } catch (err: unknown) {
+    const errMessage = err instanceof Error ? err.message : String(err);
     logStatus = 'error';
-    logError = err.message;
-    console.error('[recommend] API error:', err);
+    logError = errMessage;
+    console.error('[recommend] API error:', errMessage);
     return NextResponse.json(
-      { error: 'Internal server error', details: err.message },
+      { error: 'Internal server error', details: errMessage },
       { status: 500 }
     );
   } finally {
@@ -1294,8 +1217,9 @@ export async function GET(request: NextRequest) {
         return NextResponse.json({ error: error.message }, { status: 500 });
       }
       return NextResponse.json({ trending: tools || [], mode: 'trending' });
-    } catch (e: any) {
-      return NextResponse.json({ error: e.message }, { status: 500 });
+    } catch (e: unknown) {
+      const message = e instanceof Error ? e.message : String(e);
+      return NextResponse.json({ error: message }, { status: 500 });
     }
   }
 
