@@ -12,10 +12,19 @@
 
 # testing
 /coverage
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
 
 # next.js
 /.next/
 /out/
+
+# Next.js 16 auto-generates this file on every build (agentRules), so it
+# only ever produces a spurious diff. The project's own agent instructions
+# live in ../AGENTS.md at the repository root.
+/AGENTS.md
 
 # production
 /build
