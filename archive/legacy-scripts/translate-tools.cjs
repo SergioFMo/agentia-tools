@@ -7,7 +7,7 @@ const supabase = createClient(
 );
 
 // Z.ai Configuration
-const Z_AI_API_KEY = '***REMOVED***';
+const Z_AI_API_KEY = process.env.Z_AI_API_KEY || '';
 const Z_AI_ENDPOINT = 'https://api.z.ai/api/paas/v4/chat/completions';
 const Z_AI_MODEL = 'glm-4.7-flash';
 

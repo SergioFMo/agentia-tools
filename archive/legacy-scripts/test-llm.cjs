@@ -17,7 +17,7 @@ async function testZai() {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'Authorization': 'Bearer ***REMOVED***'
+        'Authorization': `Bearer ${process.env.Z_AI_API_KEY}`
       },
       body: JSON.stringify({
         model: 'glm-4-flash',

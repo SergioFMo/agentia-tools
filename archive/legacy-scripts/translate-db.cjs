@@ -13,7 +13,7 @@ const https = require('https');
 const { createClient } = require('@supabase/supabase-js');
 
 // Config
-const Z_AI_KEY = '***REMOVED***';
+const Z_AI_KEY = process.env.Z_AI_API_KEY || '';
 const Z_AI_MODEL = 'glm-4.7-flash';
 const Z_AI_ENDPOINT = '/api/paas/v4/chat/completions'; // Standard endpoint
 const BATCH_SIZE = 3;
