@@ -7,7 +7,14 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "lint:strict": "eslint src --max-warnings 0",
+    "typecheck": "tsc --noEmit",
+    "test": "playwright test",
+    "test:unit": "playwright test --grep @unit",
+    "test:live": "playwright test --grep @live",
+    "test:list": "playwright test --list",
+    "quality": "npm run typecheck && npm run lint:strict && npm run test:unit"
   },
   "dependencies": {
     "@ai-sdk/openai": "^3.0.63",

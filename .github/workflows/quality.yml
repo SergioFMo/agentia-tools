@@ -1,0 +1,55 @@
+name: Quality Gate
+
+# This gate runs BEFORE any deploy. A push that breaks the type check, the
+# lint rules or the regression suite never reaches production: the deploy
+# jobs declare `needs: quality`, so a red gate blocks the rollout.
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+
+concurrency:
+  group: quality-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    name: typecheck + lint + tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      # 1. Types. A type error breaks the build, so it runs first.
+      - name: Typecheck
+        run: npm run typecheck
+
+      # 2. Lint. Scoped to `src/`: the scripts and the frozen archive are
+      #    CommonJS by design and are scoped in eslint.config.mjs.
+      - name: Lint (src, zero warnings)
+        run: npm run lint:strict
+
+      # 3. Regression suite. These tests run offline against the real
+      #    production source (the harness evaluates the shipped functions),
+      #    so they need no server and no secrets.
+      - name: Unit tests (regression suite)
+        run: npm run test:unit
+
+      - name: Upload test report on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7

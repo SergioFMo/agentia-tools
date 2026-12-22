@@ -9,8 +9,15 @@ env:
   VERCEL_PROJECT_ID: prj_yiom2TW9G3sTzuzyfVLij8pdhXXP
 
 jobs:
+  # The quality gate runs first. `needs: quality` below means a push that
+  # breaks the type check, the lint rules or the regression suite never
+  # reaches production.
+  quality:
+    uses: ./.github/workflows/quality.yml
+
   # Producción: cada push a main despliega a agentia-tools.vercel.app
   deploy-production:
+    needs: quality
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
@@ -24,6 +31,7 @@ jobs:
 
   # Preview: cada push a develop genera URL de preview para probar (token verificado 3-sep)
   deploy-preview:
+    needs: quality
     if: github.ref == 'refs/heads/develop'
     runs-on: ubuntu-latest
     steps:
