@@ -8,10 +8,15 @@ on:
     branches: [main, develop]
   pull_request:
     branches: [main, develop]
+  # Reusable: deploy.yml calls this workflow and blocks on it.
+  workflow_call:
 
 concurrency:
+  # Do NOT cancel a running gate: the deploy job waits on it, and cancelling
+  # it would leave the deploy with no result to wait for. A superseded run
+  # is harmless — it just reports on an older commit.
   group: quality-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   quality:
