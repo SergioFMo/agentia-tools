@@ -1,25 +1,25 @@
 ═══════════════════════════════════════════════
- AGENTIA TOOLS — INFORME DIARIO: 2026-12-21 10:03
+ AGENTIA TOOLS — INFORME DIARIO: 2026-12-22 10:03
 ═══════════════════════════════════════════════
 
 ── Herramientas actualizadas hoy ──
 ══════ INFORME DE ACTUALIZACIÓN — Agentia Tools ══════
 Ventana: últimos 1 día(s)
-📅 2026-12-21 — 10 tools
-   • InHEART (inheart)
-   • Inngest (inngest)
-   • InsightHealth (insighthealth)
-   • Inspera Originality (inspera-originality)
-   • InSummary (insummary)
-   • Integrately (integrately)
-   • IntellibizzAI (intellibizzai)
-   • IntelloSync (intellosync)
-   • Interloom (interloom)
-   • Interviewer.AI (interviewer-ai)
+📅 2026-12-22 — 10 tools
+   • Anyword Review: AI Content Demo and Copywriting Tutorial (anyword)
+   • A first look at Microsoft’s new Bing, powered by upgraded ChatGPT AI (bing)
+   • How can Brand24 protect your business reputation? (brand)
+   • Claude Chat vs Cowork vs Code: Which One Should You Use? (claude-code)
+   • Claude Chat vs Cowork vs Code: Which One Should You Use? (claude-cowork)
+   • Copysmith AI Review: Full Demo and Tutorial (copysmith)
+   • CTRify Review ❇️ The Ultimate AI SEO Software [Secret Lifetime Deal] (ctrify)
+   • Write a Research Proposal in 2 Days with Elicit (elicit)
+   • Best Background Remover Website - 3 Tools Tested (erasebg)
+   • ✅Your Great Business Ideas Now Possible using IdeaBuddy 🔥 LIFETIMEDEAL !!! (ideabuddy)
 TOTAL: 10 herramientas actualizadas
 
 ── Estado del catálogo ──
-Total en BD: 2056
+Total en BD: 2055
 
 ── Pendientes de traducción ES ──
 ✓ Todo traducido
