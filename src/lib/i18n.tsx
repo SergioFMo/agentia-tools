@@ -1,5 +1,6 @@
 'use client';
-import { createContext, useContext, useState, useEffect, ReactNode } from 'react';
+import { createContext, useContext, ReactNode } from 'react';
+import { useLanguageValue } from '@/lib/use-local-storage-value';
 import { useRouter } from 'next/navigation';
 
 export type Locale = 'es' | 'en';
@@ -280,32 +281,32 @@ interface LanguageContextType {
 const LanguageContext = createContext<LanguageContextType | null>(null);
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocaleState] = useState<Locale>('es');
-  const [mounted, setMounted] = useState(false);
   const router = useRouter();
 
-  useEffect(() => {
-    setMounted(true);
-    const saved = localStorage.getItem(STORAGE_KEY);
-    if (saved === 'en' || saved === 'es') {
-      setLocaleState(saved);
-    } else {
-      const browserLang = navigator.language.startsWith('en') ? 'en' : 'es';
-      setLocaleState(browserLang);
-    }
-  }, []);
+  // The stored preference is read through `useSyncExternalStore` instead of a
+  // `useEffect` + `setState`: React 19 flags synchronous setState inside an
+  // effect because it cascades an extra render on every mount. The server
+  // snapshot reports "nothing stored", so the first client render matches
+  // the SSR markup and there is no hydration mismatch.
+  const [storedLocale, setStoredLocale] = useLanguageValue<Locale>(STORAGE_KEY);
+
+  // Fall back to the browser language when the user has never chosen one.
+  // The hook returns `null` when nothing is stored, so this fallback is
+  // reachable — with the previous `?? 'es'` default it was dead code and
+  // English browsers were served Spanish.
+  const locale: Locale =
+    storedLocale ??
+    (typeof navigator !== 'undefined' && navigator.language.startsWith('en') ? 'en' : 'es');
 
   const setLocale = (newLocale: Locale) => {
-    setLocaleState(newLocale);
-    localStorage.setItem(STORAGE_KEY, newLocale);
+    setStoredLocale(newLocale);
     document.cookie = `${STORAGE_KEY}=${newLocale};path=/;max-age=31536000`;
-    window.dispatchEvent(new Event('langchange'));
     // Refrescar Server Components (listado /herramientas renderiza según cookie)
     router.refresh();
   };
 
   // Always render with 'es' on server to prevent hydration mismatch
-  const safeLocale = mounted ? locale : 'es';
+  const safeLocale = locale;
   const t = translations[safeLocale];
 
   return (

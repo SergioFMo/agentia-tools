@@ -1,15 +1,16 @@
 'use client';
 
-import { useState, useMemo, useEffect } from 'react';
+import { useState, useMemo, useEffect, useRef } from 'react';
+import Image from 'next/image';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
-import { X, Plus, ArrowRight, Sparkles, ThumbsUp, Zap, Check, Minus, ExternalLink } from 'lucide-react';
+import { X, Plus, ArrowRight, Sparkles, ThumbsUp, Check, Minus, ExternalLink } from 'lucide-react';
 import { useLanguage } from '@/lib/i18n';
-import { CATEGORIES, getCategoryLabel, getCategoryIcon } from '@/lib/categories';
+import { getCategoryLabel, getCategoryIcon } from '@/lib/categories';
 import Link from 'next/link';
-import type { Tool, ToolCategory } from '@/lib/types';
+import type { Tool } from '@/lib/types';
 
 type Lite = { id: string; slug: string; name: string; logo_url?: string };
 
@@ -50,11 +51,14 @@ export default function ComparativasClient() {
     return () => { cancelled = true; };
   }, []);
 
-  // Leer ?ids= de la URL al montar (compartir link) — solo cuando hay tools
-  useEffect(() => {
-    if (typeof window === 'undefined' || !toolsLoaded) return;
+  // Leer ?tools= de la URL al montar (compartir link) — solo cuando hay tools.
+  // Se resuelve durante el render (patrón documentado de React) en lugar de en
+  // un efecto: `setSelectedIds` dentro de un efecto provocaba un render extra.
+  const [urlSelectionResolved, setUrlSelectionResolved] = useState(false);
+  if (toolsLoaded && !urlSelectionResolved) {
+    setUrlSelectionResolved(true);
     const params = new URLSearchParams(window.location.search);
-    const toolsParam = params.get('tools');  // param name from recommendador
+    const toolsParam = params.get('tools'); // param name from recommendador
     if (toolsParam) {
       const parts = toolsParam.split(',').filter(Boolean).slice(0, MAX_COMPARE);
       const ids: string[] = [];
@@ -65,18 +69,25 @@ export default function ComparativasClient() {
       }
       if (ids.length >= MIN_COMPARE) setSelectedIds(ids);
     }
-  }, [availableTools, toolsLoaded]);
+  }
+
+  // Ids whose detail has already been fetched. Kept in a ref because it is a
+  // cache of *what has been requested*, not render state: listing it as an
+  // effect dependency would re-run the effect after every fetch.
+  const loadedIdsRef = useRef<Set<string>>(new Set());
 
   // Cuando cambian los selectedIds, cargar detalle completo de cada tool
   useEffect(() => {
     if (selectedIds.length === 0) {
-      setDetailedTools({});
       return;
     }
-    const toFetch = selectedIds.filter(id => !detailedTools[id]);
+    const toFetch = selectedIds.filter(id => !loadedIdsRef.current.has(id));
     if (toFetch.length === 0) return;
-    setLoading(true);
     (async () => {
+      // `setLoading` is called inside the async IIFE, not synchronously in the
+      // effect body: React 19 rejects a synchronous setState there because it
+      // cascades an extra render.
+      setLoading(true);
       try {
         const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!;
         const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!;
@@ -86,12 +97,17 @@ export default function ComparativasClient() {
         );
         if (res.ok) {
           const data: Tool[] = await res.json();
-          const map: Record<string, Tool> = { ...detailedTools };
-          for (const t of data) map[t.id] = t;
-          setDetailedTools(map);
+          toFetch.forEach(id => loadedIdsRef.current.add(id));
+          // Functional update: avoids reading a stale `detailedTools` snapshot
+          // when two selections resolve concurrently.
+          setDetailedTools(prev => {
+            const map: Record<string, Tool> = { ...prev };
+            for (const t of data) map[t.id] = t;
+            return map;
+          });
         }
       } catch (e) {
-        console.error('Fetch detail error:', e);
+        console.error('Fetch detail error:', e instanceof Error ? e.message : e);
       } finally {
         setLoading(false);
       }
@@ -171,7 +187,7 @@ export default function ComparativasClient() {
                   className="flex items-center gap-2 bg-primary/10 border border-primary/30 rounded-full px-3 py-1.5"
                 >
                   {t.logo_url ? (
-                    <img src={t.logo_url} alt="" className="h-5 w-5 rounded object-contain bg-white" />
+                    <Image src={t.logo_url} alt="" width={20} height={20} className="h-5 w-5 rounded object-contain bg-white" />
                   ) : (
                     <div className="h-5 w-5 rounded bg-primary/20 flex items-center justify-center text-xs font-bold text-primary">
                       {t.name.charAt(0)}
@@ -208,7 +224,7 @@ export default function ComparativasClient() {
                           className="w-full flex items-center gap-2 px-3 py-2 hover:bg-muted text-left"
                         >
                           {s.logo_url ? (
-                            <img src={s.logo_url} alt="" className="h-6 w-6 rounded object-contain bg-white" />
+                            <Image src={s.logo_url} alt="" width={24} height={24} className="h-6 w-6 rounded object-contain bg-white" />
                           ) : (
                             <div className="h-6 w-6 rounded bg-primary/10 flex items-center justify-center text-xs font-bold">
                               {s.name.charAt(0)}
@@ -360,7 +376,7 @@ function ComparisonTable({ tools, loading }: { tools: Tool[]; loading: boolean }
                 <th key={t.id} className="p-4 text-left align-top min-w-[220px]">
                   <Link href={`/herramienta/${t.slug}`} className="flex items-start gap-3 hover:text-accent group">
                     {t.logo_url ? (
-                      <img src={t.logo_url} alt="" className="h-12 w-12 rounded-lg object-contain bg-white border" />
+                      <Image src={t.logo_url} alt="" width={48} height={48} className="h-12 w-12 rounded-lg object-contain bg-white border" />
                     ) : (
                       <div className="h-12 w-12 rounded-lg bg-primary/10 flex items-center justify-center text-xl font-bold text-primary">
                         {t.name.charAt(0)}

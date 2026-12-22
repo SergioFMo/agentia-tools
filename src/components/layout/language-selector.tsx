@@ -1,24 +1,23 @@
 'use client';
-import { useState, useEffect } from 'react';
+import { useLanguageValue } from '@/lib/use-local-storage-value';
 
 const LANG_KEY = 'agentia-lang';
 
 export function useLanguage() {
-  const [lang, setLang] = useState('es');
-  
-  useEffect(() => {
-    const saved = localStorage.getItem(LANG_KEY);
-    if (saved) setLang(saved);
-    else {
-      const browserLang = navigator.language.startsWith('en') ? 'en' : 'es';
-      setLang(browserLang);
-    }
-  }, []);
+  // Read through useSyncExternalStore rather than useEffect + setState:
+  // React 19 rejects synchronous setState inside an effect (cascading render).
+  // The hook returns `null` when nothing is stored, so the browser language
+  // is used as the fallback.
+  const [storedLang, setLang] = useLanguageValue<string>(LANG_KEY);
+  // `navigator` does not exist on the server — the hook is only ever called
+  // from client components, but the guard keeps the module import-safe.
+  const lang =
+    storedLang ??
+    (typeof navigator !== 'undefined' && navigator.language.startsWith('en') ? 'en' : 'es');
 
   const toggleLang = () => {
     const newLang = lang === 'es' ? 'en' : 'es';
     setLang(newLang);
-    localStorage.setItem(LANG_KEY, newLang);
     document.cookie = `agentia-lang=${newLang};path=/;max-age=31536000`;
     // Force re-render by dispatching custom event
     window.dispatchEvent(new Event('langchange'));

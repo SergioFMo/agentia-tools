@@ -37,7 +37,9 @@ export function useTranslatedTool(tool: Tool, locale?: string) {
     description: isSpanish ? (tool.description_es || tool.description) : tool.description || '',
     description_es: tool.description_es || '',
     description_en: tool.description_en || tool.description || '',
-    long_description: isSpanish ? (tool.long_description_es || (tool as any).long_description) : (tool as any).long_description || tool.description || '',
+    long_description: isSpanish
+      ? tool.long_description_es || tool.long_description || ''
+      : tool.long_description || tool.description || '',
     features: isSpanish ? strArr(tool.features_es?.length ? tool.features_es : tool.features) : strArr(tool.features),
     pros: isSpanish ? strArr(tool.pros_es?.length ? tool.pros_es : tool.pros) : strArr(tool.pros),
     cons: isSpanish ? strArr(tool.cons_es?.length ? tool.cons_es : tool.cons) : strArr(tool.cons),
