@@ -1,6 +1,7 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef, useCallback } from 'react';
+import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
@@ -30,9 +31,27 @@ import type { Tool } from '@/lib/types';
 
 // Global type for dynamic recommendations (populated by API calls)
 declare global {
+  /**
+   * Shape returned by `POST /api/recommend`. It is not the same as the `Tool`
+   * row from the database: the API returns a nested `pricing` object, the
+   * flattened bilingual fields and the `match_reasons` list.
+   */
+  interface RecommendationTool extends Partial<Tool> {
+    id: string;
+    name: string;
+    match_reasons?: string[];
+    rating?: number | null;
+    similarity?: number | null;
+    pricing?: {
+      type: string | null;
+      monthly: number | null;
+      yearly: number | null;
+    };
+  }
+
   interface Window {
     __agentiaRecommendations?: Array<{
-      tool: Tool;
+      tool: RecommendationTool;
       score: number;
       reason: string;
     }>;
@@ -114,89 +133,6 @@ const wizardSteps = [
     type: 'text' as const,
     placeholder_es: 'Ej: Quiero automatizar respuestas a clientes en mi tienda online...',
     placeholder_en: 'E.g.: I want to automate customer responses in my online store...',
-  },
-];
-
-// Sample recommendations
-const sampleRecommendations: {
-  tool: Tool;
-  score: number;
-  reason: string;
-}[] = [
-  {
-    tool: {
-      id: '1',
-      name: 'ChatGPT',
-      slug: 'chatgpt',
-      tagline: 'El asistente de IA más popular del mundo',
-      description: 'Perfecto para automatización de soporte y generación de contenido.',
-      category: 'chatbots' as const,
-      pricing_type: 'freemium' as const,
-      price_monthly: 20,
-      website_url: 'https://chat.openai.com',
-      api_available: true,
-      features: ['Conversaciones naturales', 'Código', 'Análisis', 'Traducción'],
-      use_cases: ['Soporte automatizado', 'Chatbots', 'Asistentes'],
-      pros: ['Interfaz intuitiva', 'Altamente versátil', 'API completa'],
-      cons: ['Coste en uso intensivo', 'Limitaciones en tiempo real'],
-      upvotes: 342,
-
-      is_featured: true,
-      created_at: '2024-01-01',
-      updated_at: '2024-01-01',
-    },
-    score: 95,
-    reason: 'Excelente para automatizar soporte con su API de Assistant. Soporta español y tiene opción de fine-tuning.',
-  },
-  {
-    tool: {
-      id: '3',
-      name: 'Claude',
-      slug: 'claude',
-      tagline: 'IA avanzada con enfoque en seguridad y utilidad',
-      description: 'Ideal para análisis complejos y tareas que requieren precisión.',
-      category: 'chatbots' as const,
-      pricing_type: 'freemium' as const,
-      price_monthly: 25,
-      website_url: 'https://claude.ai',
-      api_available: true,
-      features: ['Análisis de documentos', 'Escritura creativa', 'Código', 'Razonamiento'],
-      use_cases: ['Análisis', 'Asistentes', 'Documentos'],
-      pros: ['Contexto largo (200k)', 'Seguridad', 'RGPD compliant'],
-      cons: ['Menos plugins', 'Interfaz menos intuitiva'],
-      upvotes: 2851,
-
-      is_featured: true,
-      created_at: '2024-01-01',
-      updated_at: '2024-01-01',
-    },
-    score: 88,
-    reason: 'Mayor capacidad de contexto (200k tokens) y enfoque en respuestas seguras y útiles. RGPD compliant.',
-  },
-  {
-    tool: {
-      id: '4',
-      name: 'Intercom',
-      slug: 'intercom',
-      tagline: 'Plataforma de atención al cliente con IA',
-      description: 'Solución completa para soporte y automatización de conversaciones.',
-      category: 'chatbots' as const,
-      pricing_type: 'paid' as const,
-      price_monthly: 74,
-      website_url: 'https://intercom.com',
-      api_available: true,
-      features: ['Chatbot Builder', 'Help Center', 'Analytics', 'Integrations'],
-      use_cases: ['Soporte', 'Onboarding', 'Conversational Marketing'],
-      pros: ['Plataforma completa', 'Integraciones', 'Analytics'],
-      cons: ['Precio alto', 'Curva de aprendizaje'],
-      upvotes: 187,
-
-      is_featured: false,
-      created_at: '2024-01-01',
-      updated_at: '2024-01-01',
-    },
-    score: 82,
-    reason: 'Perfecto para empresas con volumen alto de soporte. Integración directa con ChatGPT posible.',
   },
 ];
 
@@ -295,7 +231,9 @@ export default function RecommenderPage() {
   const [filterApiOnly, setFilterApiOnly] = useState(false);
   const [filterMaxPrice, setFilterMaxPrice] = useState<number>(500);
   const [conversationalInput, setConversationalInput] = useState('');
-  const [interpretedQuery, setInterpretedQuery] = useState('');
+  // The "we will search for" hint mirrors the input, so it is derived rather
+  // than stored — storing it required a setState inside an effect.
+  const interpretedQuery = conversationalInput;
   const [autoSubmitEnabled, setAutoSubmitEnabled] = useState(true);
   const [selectedForCompare, setSelectedForCompare] = useState<string[]>([]);
   const [isLoading, setIsLoading] = useState(false);
@@ -350,7 +288,7 @@ export default function RecommenderPage() {
       }
 
       if (data.tools && data.tools.length > 0) {
-        window.__agentiaRecommendations = data.tools.map((tool: any) => ({
+        window.__agentiaRecommendations = data.tools.map((tool: RecommendationTool) => ({
           tool: {
             id: tool.id,
             name: tool.name,
@@ -387,7 +325,7 @@ export default function RecommenderPage() {
     }
   };
 
-  const handleConversationalSubmit = async () => {
+  const handleConversationalSubmit = useCallback(async () => {
     if (!conversationalInput.trim()) return;
     setIsLoading(true);
     try {
@@ -401,7 +339,7 @@ export default function RecommenderPage() {
       const data = await response.json();
 
       if (data.tools && data.tools.length > 0) {
-        window.__agentiaRecommendations = data.tools.map((tool: any) => ({
+        window.__agentiaRecommendations = data.tools.map((tool: RecommendationTool) => ({
           tool: {
             id: tool.id,
             name: tool.name,
@@ -436,13 +374,12 @@ export default function RecommenderPage() {
     } finally {
       setIsLoading(false);
     }
-  };
+  }, [conversationalInput, lang, translations.matchPercent]);
 
   const resetRecommender = () => {
     setWizardStep(0);
     setWizardAnswers({});
     setConversationalInput('');
-    setInterpretedQuery('');
     setShowResults(false);
     setIsLoading(false);
   };
@@ -453,17 +390,27 @@ export default function RecommenderPage() {
   // Cuando el usuario deja de escribir 1.5s, auto-envía la búsqueda.
   // Muestra la query que se enviará al backend para que el usuario vea
   // exactamente cómo se interpreta su texto.
+  // The debounce timer must not be restarted when `isLoading` flips or when
+  // `handleConversationalSubmit` is re-created (it is a new closure on every
+  // render), so those are read through refs instead of being listed as
+  // dependencies. Listing them would reset the 1.5s timer on every render and
+  // the auto-submit would never fire.
+  const submitRef = useRef(handleConversationalSubmit);
+  const isLoadingRef = useRef(isLoading);
+  useEffect(() => {
+    submitRef.current = handleConversationalSubmit;
+    isLoadingRef.current = isLoading;
+  }, [handleConversationalSubmit, isLoading]);
+
   useEffect(() => {
     if (!autoSubmitEnabled) return;
     if (!conversationalInput.trim()) {
-      setInterpretedQuery('');
       return;
     }
-    setInterpretedQuery(conversationalInput); // Mostrar mientras escribe
     const timer = setTimeout(() => {
       // Auto-enviar solo si tiene más de 8 chars y no está loading
-      if (conversationalInput.trim().length >= 8 && !isLoading) {
-        handleConversationalSubmit();
+      if (conversationalInput.trim().length >= 8 && !isLoadingRef.current) {
+        submitRef.current();
       }
     }, 1500);
     return () => clearTimeout(timer);
@@ -474,7 +421,7 @@ export default function RecommenderPage() {
   const recommendations = typeof window !== 'undefined' ? (window.__agentiaRecommendations || []) : [];
 
   // Filtro duro client-side sobre los resultados del embedding
-  const filteredRecommendations = recommendations.filter((rec: any) => {
+  const filteredRecommendations = recommendations.filter((rec: { tool: RecommendationTool }) => {
     if (filterFreeOnly && rec.tool.pricing_type !== 'free' && rec.tool.pricing_type !== 'freemium') return false;
     if (filterApiOnly && !rec.tool.api_available) return false;
     const price = rec.tool.price_monthly || 0;
@@ -483,13 +430,12 @@ export default function RecommenderPage() {
   });
 
   // Dynamic summary calculations from actual recommended tools (based on filtered set)
-  const prices = filteredRecommendations.map((r: any) => r.tool.price_monthly || 0).filter((p: number) => p > 0);
-  const totalMonthly = prices.reduce((s: number, p: number) => s + p, 0);
-  const avgMonthly = prices.length > 0 ? Math.round(totalMonthly / prices.length) : 0;
+  const prices = filteredRecommendations
+    .map((r: { tool: RecommendationTool }) => r.tool.price_monthly || 0)
+    .filter((p: number) => p > 0);
   const minMonthly = prices.length > 0 ? Math.min(...prices) : 0;
   const maxMonthly = prices.length > 0 ? Math.max(...prices) : 0;
   const roiHoursTotal = Math.min(filteredRecommendations.length * 5, 20);
-  const roiHoursPerTool = recommendations.length > 0 ? Math.max(3, Math.round(18 / recommendations.length)) : 0;
   const implDaysMap: Record<number, string> = { 1: '1', 2: '1-2', 3: '1-3', 4: '2-4', 5: '2-5' };
   const implDaysKey = Math.min(filteredRecommendations.length, 5) as keyof typeof implDaysMap;
   const dynImplDays = implDaysMap[implDaysKey] || '1-3';
@@ -630,7 +576,7 @@ export default function RecommenderPage() {
               </Card>
             ) : (
               <div className="space-y-6">
-                {filteredRecommendations.map((rec, index) => {
+                {filteredRecommendations.map((rec) => {
                   const isSelected = selectedForCompare.includes(rec.tool.id);
                   return (
                   <Card key={rec.tool.id} className={`overflow-hidden ${isSelected ? 'ring-2 ring-accent' : ''}`}>
@@ -660,11 +606,11 @@ export default function RecommenderPage() {
                         <div className="flex items-start gap-4">
                           <div className="h-14 w-14 shrink-0">
                             {rec.tool.logo_url ? (
-                              <img
+                              <Image
                                 src={rec.tool.logo_url}
                                 alt={`${rec.tool.name} logo`}
-                                loading="lazy"
-                                decoding="async"
+                                width={56}
+                                height={56}
                                 className="h-14 w-14 rounded-xl object-contain bg-white p-1.5 border"
                                 onError={(e) => {
                                   const img = e.target as HTMLImageElement;
@@ -722,9 +668,9 @@ export default function RecommenderPage() {
                         </h4>
                         <p className="text-muted-foreground mb-4">{rec.reason}</p>
                         {/* Fase 3.A: Match reasons */}
-                        {((rec.tool as any).match_reasons || []).length > 0 && (
+                        {(rec.tool.match_reasons ?? []).length > 0 && (
                           <div className="flex flex-wrap gap-2 mb-4">
-                            {((rec.tool as any).match_reasons as string[]).map((reason: string, i: number) => (
+                            {(rec.tool.match_reasons ?? []).map((reason: string, i: number) => (
                               <span key={i} className="text-xs bg-accent/10 text-accent border border-accent/20 rounded-full px-2 py-1">
                                 ✓ {reason}
                               </span>
@@ -733,7 +679,7 @@ export default function RecommenderPage() {
                         )}
                         <h4 className="font-semibold mb-2">{translations.mainFeatures}</h4>
                         <ul className="grid grid-cols-2 gap-2 mb-4">
-                          {rec.tool.features.slice(0, 4).map((feature: string, i: number) => (
+                          {(rec.tool.features ?? []).slice(0, 4).map((feature: string, i: number) => (
                             <li key={i} className="text-sm flex items-center gap-2">
                               <CheckCircle className="h-3 w-3 text-green-600" />
                               {feature}
@@ -942,7 +888,7 @@ export default function RecommenderPage() {
                     <span className="font-semibold">
                       {lang === 'es' ? '📝 Buscaremos:' : '📝 We will search:'}
                     </span>{' '}
-                    <span className="italic">"{interpretedQuery}"</span>
+                    <span className="italic">&quot;{interpretedQuery}&quot;</span>
                   </div>
                 )}
                 {/* Fase 2.C: Toggle auto-submit */}

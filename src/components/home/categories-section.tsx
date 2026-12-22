@@ -16,15 +16,10 @@ async function getCategoryCounts(): Promise<Record<string, number>> {
       process.env.NEXT_PUBLIC_SUPABASE_URL!,
       process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
     );
-    const { data, error } = await supabase
-      .from('tools')
-      .select('category', { count: 'exact', head: true });
-
-    // Para counts por categoría necesitamos query agregada.
-    // RPC si existe, sino fallback con sample
-    if (error) return {};
-
-    // Traemos todos los category (1338 rows × 1 col = pequeño)
+    // Counts per category need an aggregate query, so we pull the single
+    // `category` column for every row and count in memory — the catalogue is
+    // ~2,000 rows of one column, which is small. A previous `head: true`
+    // count query ran first and its result was never used.
     const { data: rows, error: err2 } = await supabase
       .from('tools')
       .select('category');
@@ -81,11 +76,11 @@ export async function CategoriesSection({ t, locale = 'es' }: CategoriesSectionP
                 <Card className="group cursor-pointer hover:border-accent transition-colors">
                   <CardContent className="p-5 text-center">
                     {cat.icon.endsWith('.svg') ? (
-                      <img
+                      <Image
                         src={cat.icon}
                         alt={locale === 'en' ? cat.en : cat.es}
-                        loading="lazy"
-                        decoding="async"
+                        width={48}
+                        height={48}
                         className="w-12 h-12 mx-auto mb-2 object-contain"
                         style={{ filter: 'drop-shadow(0 2px 8px rgba(99,102,241,0.3))' }}
                       />

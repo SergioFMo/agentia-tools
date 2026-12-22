@@ -67,7 +67,8 @@ export async function POST(req: NextRequest) {
     } else {
       return NextResponse.json({ translation: lines[0] || null });
     }
-  } catch (e: any) {
-    return NextResponse.json({ error: e.message }, { status: 500 });
+  } catch (e: unknown) {
+    const message = e instanceof Error ? e.message : String(e);
+    return NextResponse.json({ error: message }, { status: 500 });
   }
 }

@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { ThumbsUp, ExternalLink, Zap } from 'lucide-react';
@@ -12,10 +13,9 @@ interface ToolCardProps {
   variant?: 'default' | 'compact';
 }
 
-export function ToolCard({ tool, variant = 'default' }: ToolCardProps) {
+export function ToolCard({ tool }: ToolCardProps) {
   const { locale } = useLanguage();
   const hasApi = tool.api_available;
-  const isFeatured = tool.is_featured;
 
   // Localized tagline
   const tagline = locale === 'es' && tool.tagline_es
@@ -47,11 +47,11 @@ export function ToolCard({ tool, variant = 'default' }: ToolCardProps) {
           <div className="flex items-start justify-between mb-3">
             {/* Logo */}
             {tool.logo_url ? (
-              <img
+              <Image
                 src={tool.logo_url}
                 alt={`${tool.name} logo`}
-                loading="lazy"
-                decoding="async"
+                width={48}
+                height={48}
                 className="h-12 w-12 rounded-lg object-contain"
                 onError={(e) => {
                   const img = e.target as HTMLImageElement;

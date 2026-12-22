@@ -69,7 +69,7 @@ export default function PrivacyPage() {
             <h2 className="text-xl font-semibold mb-3">Cambios en esta política</h2>
             <p className="text-muted-foreground">
               Esta política puede actualizarse ocasionalmente. Cualquier cambio se publicará 
-              en esta misma página con una fecha de "última actualización" actualizada.
+              en esta misma página con una fecha de &quot;última actualización&quot; actualizada.
             </p>
           </section>
         </div>

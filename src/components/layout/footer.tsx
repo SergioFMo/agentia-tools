@@ -2,7 +2,6 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
-import { Sparkles } from 'lucide-react';
 import { useLanguage } from '@/lib/i18n';
 import { NewsletterForm } from '@/components/newsletter-form';
 

@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useRef, useEffect, useDeferredValue } from 'react';
+import Image from 'next/image';
 
 interface Tool {
   id: string;
@@ -99,10 +100,15 @@ export default function HerramientasClient({ initialTools }: Props) {
   filtered = sortTools(filtered, sortBy);
   const visible = filtered.slice(0, visibleCount);
 
-  // Al cambiar filtros/orden, volver al primer bloque.
-  useEffect(() => {
+  // Al cambiar filtros/orden, volver al primer bloque. Se ajusta durante el
+  // render (patrón documentado de React) en vez de en un efecto: un efecto
+  // provocaría un render extra con el conteo viejo visible.
+  const filterKey = `${deferredQuery}|${pricing}|${category}|${sortBy}`;
+  const [lastFilterKey, setLastFilterKey] = useState(filterKey);
+  if (lastFilterKey !== filterKey) {
+    setLastFilterKey(filterKey);
     setVisibleCount(PAGE_SIZE);
-  }, [deferredQuery, pricing, category, sortBy]);
+  }
 
   // Sentinel infinito: cuando el centinela entra en viewport, +1 bloque.
   useEffect(() => {
@@ -181,13 +187,11 @@ export default function HerramientasClient({ initialTools }: Props) {
               className="border rounded-lg p-4 hover:shadow-md hover:border-accent/50 transition flex items-center gap-3"
             >
               {tool.logo_url ? (
-                <img
+                <Image
                   src={tool.logo_url}
                   alt={tool.name}
                   width={40}
                   height={40}
-                  loading="lazy"
-                  decoding="async"
                   className="w-10 h-10 object-contain flex-shrink-0"
                   onError={(e) => {
                     (e.target as HTMLImageElement).style.display = 'none';

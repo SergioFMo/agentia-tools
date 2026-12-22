@@ -1,11 +1,12 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
-import { Star, ExternalLink, Zap, CheckCircle, XCircle, ArrowLeft, MessageSquare } from 'lucide-react';
+import { ExternalLink, Zap, CheckCircle, XCircle, ArrowLeft, MessageSquare } from 'lucide-react';
 import VoteButtons from '@/components/vote-buttons';
 import { useLanguage } from '@/lib/i18n';
 import { useTranslatedTool } from '@/lib/use-translated-tool';
@@ -14,13 +15,12 @@ import type { Tool } from '@/lib/types';
 export default function ToolDetailClient({ tool }: { tool: Tool; initialLocale?: string }) {
   // Locale del LanguageContext (toggle) — la cookie agentia-lang ya llega al server,
   // pero el contenido reactivo vive en el cliente para cambiar sin recargar.
-  const { locale, t } = useLanguage();
+  const { locale } = useLanguage();
   const translated = useTranslatedTool(tool, locale);
 
   // Localized UI strings
   const backLabel = locale === 'es' ? 'Volver al directorio' : 'Back to directory';
   const featuredLabel = locale === 'es' ? 'Destacada' : 'Featured';
-  const reviewsLabel = locale === 'es' ? 'reseñas' : 'reviews';
   const apiAvailableLabel = locale === 'es' ? 'API disponible' : 'API available';
   const visitWebsiteLabel = locale === 'es' ? 'Visitar web' : 'Visit website';
   const tryNowLabel = locale === 'es' ? 'Probar ahora' : 'Try now';
@@ -58,9 +58,11 @@ export default function ToolDetailClient({ tool }: { tool: Tool; initialLocale?:
           <div className="flex flex-col md:flex-row gap-8 items-start">
             {/* Logo */}
             {tool.logo_url && (
-              <img
+              <Image
                 src={tool.logo_url}
                 alt={`${tool.name} logo`}
+                width={128}
+                height={128}
                 className="h-32 w-32 rounded-xl object-contain bg-white/10 p-2"
                 onError={(e) => {
                   (e.target as HTMLImageElement).style.display = 'none';

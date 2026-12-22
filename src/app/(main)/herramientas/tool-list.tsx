@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useRef, useEffect } from 'react';
+import Image from 'next/image';
 
 interface ToolItem {
   id: string;
@@ -40,11 +41,15 @@ function pricingLabel(p: string, isEs: boolean): string {
 
 export default function ToolList({ tools, isEs }: Props) {
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
-  const sentinelRef = useRef<HTMLDivElement | null>(null);
-
-  useEffect(() => {
+  // Track the tools array the counter was computed for, so a new catalogue
+  // resets the pagination *during render* (React's documented pattern)
+  // instead of inside an effect, which would flash the old page length.
+  const [toolsRef, setToolsRef] = useState(tools);
+  if (toolsRef !== tools) {
+    setToolsRef(tools);
     setVisibleCount(PAGE_SIZE);
-  }, [tools]);
+  }
+  const sentinelRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     const el = sentinelRef.current;
@@ -73,13 +78,11 @@ export default function ToolList({ tools, isEs }: Props) {
             className="border rounded-lg p-4 hover:shadow-md hover:border-accent/50 transition flex items-center gap-3"
           >
             {tool.logo_url ? (
-              <img
+              <Image
                 src={tool.logo_url}
                 alt={tool.name}
                 width={40}
                 height={40}
-                loading="lazy"
-                decoding="async"
                 className="w-10 h-10 object-contain flex-shrink-0"
                 onError={(e) => {
                   (e.target as HTMLImageElement).style.display = 'none';
